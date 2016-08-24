@@ -9,6 +9,6 @@ Aufwand sein die Daten wieder zu erstellen - sofern das dann noch möglich ist.
 Mag sich als Scherz anhören, aber damit sollte euch klar sein das die Daten 
 äusserst wichtig sind für eure Konsole, wobei das gilt sicherlich nicht nur dafür ^_^
      
-Einen besonderen Dank geht an jeden der es ermöglicht hat dies alles zu ermöglichen.    
+**Einen besonderen Dank geht an jeden der es ermöglicht hat dies alles zu ermöglichen.**    
      
 d0k3, Plailect, AuroraWright, Delebile, Mid-Kid, alle bei #Cakey und viele mehr.    
