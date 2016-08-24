@@ -15,8 +15,8 @@ wird eine Internetverbindung möglich und eingeschaltet ist.
 6. Wenn er fertig ist, entfernt die Speicherkarte und startet die Konsole neu    
    (Die Speicherkarte kann eingesteckt werden nach dem booten.)    
 
-1' Derzeit besteht anscheinend ein Bug im NANDmin, in meinem Test beim new3DS    
-   war es nicht möglich in eine Kopie als emuNAND zu starten! Änderung folgt sowie    
-   das Problem genau lokalisiert wurde!    
+1' Derzeit besteht anscheinend ein Bug, in meinem Test beim new3DS war es nicht möglich    
+   mit emuNAND9 einen funktionierenden emuNAND zu erstellen der von Luma3DS geladen wird!     
+   Änderung folgt sowie das Problem genau lokalisiert wurde!    
 
 Weiter geht es mit: [Part 3 - arm9loaderhax](https://github.com/liomajor/Guide-v2/wiki/Part-3-%28arm9loaderhax%29)    
