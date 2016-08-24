@@ -1,3 +1,6 @@
+**ACHTUNG!!!** Es ist wichtig das bevor hier weiter gemacht    
+wird eine Internetverbindung möglich und eingeschaltet ist.    
+
 1. Führt `HBL` aus und startet `Decrypt9`    
    (Sollte D9 einen Blackscreen anzeigen, wartet ca. 30 Sekunden, sollte dann
    D9 nicht geladen haben, startet die Konsole neu und probiert es erneut.)
