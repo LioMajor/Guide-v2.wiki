@@ -5,26 +5,32 @@ Speicherkarte!!!
 **Sichert JETZT die Daten an einen sicheren Ort!**
 
 Wer keinen emuNAND verwenden will, kann A. überspringen und    
-bei B. zum aufräumen der unbenötigten Daten weiter machen:    
+bei C. zum aufräumen der unbenötigten Daten weiter machen:    
     
-**A.** Gateway tauglichen emuNAND einsetzen in die Speicherkarte:
-    
-1. Sichert die gesammte Speicherkarte auf dem PC    
-2. Löscht den Ordner `Nintendo 3DS` auf dem PC    
-3. Legt die Speicherkarte wieder in die Konsole ein    
-4. Schaltet die Konsole mit gedrückter `SELECT` Taste ein    
-5. Geht auf `Gateway`, haltet die `L` und `SELECT` Taste fest    
-   und drückt kurz auf `A`, das Gateway Menü öffnet sich    
-6. Geht nach rechts auf `FORMAT EMUNAND`, wählt das aus und    
-   bestätigt mit `START` das formatieren und einsetzen des    
-   emuNAND's der Speicherkarte. **Ist das fertig, ist die    
-   Speicherkarte leer!!!**    
-7. Schaltet die Konsole aus    
-   
-**B.** Aufräumen der unbenötigten Daten
+**A.** emuNAND einsetzen in die Speicherkarte:
 
-Wer einen emuNAND erstellt hat, kopiert sein ausgelagertes    
-Backup zurück auf die Speicherkarte.    
+1. Startet die Konsole mit gedrückter `SELECT` Taste    
+2. Wählt emuNAND9 aus der Liste aus und startet es mit `A`     
+3. Setzt einen emuNAND ein in die Speicherkarte über `Complete EmuNAND Setup`    
+(Kommt eine Fehlermeldung, kann die ignoriert und weiter gemacht werden!)      
+**Ist das fertig, ist die Speicherkarte leer!!!**    
+4. Schaltet die Konsole aus und kopiert die Dateien   
+   vom PC zurück auf die Speicherkarte    
+
+**B.** EmuNAND aktualisieren auf die derzeit aktuelle Version    
+
+1. Schaltet die Konsole ein    
+2. Luma3DS startet beim ersten start in sein Config Menu    
+3. Macht bei folgenden Punkten Haken rein:    
+   (X) Show current NAND in System Settings    
+   (X) Show GBA boot screen in patched AGB_FIRM    
+   (X) Display splash screen before payloads    
+   New 3DS CPU Clock+L2(X)    
+4. Drückt die `START` Taste zum speichern und starten     
+5. Nach dem der emuNAND gestartet hat, updated diesen    
+   durch die Systemeinstellungen auf die neueste Version    
+      
+**C.** Aufräumen der unbenötigten Daten
 
 Folgendes wird auf der Speicherkarte nicht mehr benötigt:    
 
@@ -37,7 +43,7 @@ genommen werden von der Speicherkarte **WENN** man sich diese schon gesichert ha
 
 Es bleiben somit nur noch 4 Ordner und die Launcher.DAT auf der Speicherkarte.    
 
-**C.** FBI in die Health & Safety (Sicherheitsinformationen - Dreieck) installieren    
+**D.** FBI in die Health & Safety (Sicherheitsinformationen - Dreieck) installieren    
 
 1. Startet die Konsole mit gedrückter `START` Taste    
 2. Geht auf `SysNAND Options` > `Miscellaneous` > `Health&Safety Dump`    
