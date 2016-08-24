@@ -12,7 +12,6 @@ nicht richtig startet und Ihr es erneut probieren müsst.
    Es wird empfohlen:    
    - Die Speicherkarte zu formatieren mit dem [HP FORMATIERUNGS TOOL](http://www.pcwelt.de/downloads/HP-USB-Disk-Storage-Format-Tool-561721.html)
    - Eine Theme einzustellen (es werden Daten geschrieben beim ersten öffnen)    
-   - Das Datum auf 01.01.2000 mit Uhrzeit 00:00 einzustellen
 2. Kopiert den Inhalt von `FUER-DIE-SPEICHERKARTE` in das Hauptverzeichnis der Speicherkarte.     
 3. Legt die Speicherkarte in euere Konsole ein   
 
