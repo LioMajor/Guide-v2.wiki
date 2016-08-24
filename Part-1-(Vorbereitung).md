@@ -13,6 +13,6 @@ nicht richtig startet und Ihr es erneut probieren müsst.
    - Die Speicherkarte zu formatieren mit dem [HP FORMATIERUNGS TOOL](http://www.pcwelt.de/downloads/HP-USB-Disk-Storage-Format-Tool-561721.html)
    - Eine Theme einzustellen (es werden Daten geschrieben beim ersten öffnen)    
 2. Kopiert den Inhalt von `FUER-DIE-SPEICHERKARTE` in das Hauptverzeichnis der Speicherkarte.     
-3. Legt die Speicherkarte in euere Konsole ein   
+3. Legt die Speicherkarte in eure Konsole ein   
 
 Weiter geht es mit: [Part 2 - 2.1.0 CTRTRANSFER](https://github.com/liomajor/Guide-v2/wiki/Part-2-%282.1.0-ctrtransfer%29)
