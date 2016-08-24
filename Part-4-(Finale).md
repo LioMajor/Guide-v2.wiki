@@ -22,7 +22,7 @@ bei C. zum aufräumen der unbenötigten Daten weiter machen:
 4. Schaltet die Konsole aus und kopiert die Dateien   
    vom PC zurück auf die Speicherkarte    
 
-**B.** EmuNAND aktualisieren auf die derzeit aktuelle Version    
+**B.** Emu/RedNAND aktualisieren auf die derzeit aktuelle Version    
 
 1. Schaltet die Konsole ein    
 2. Luma3DS startet beim ersten start in sein Config Menu    
@@ -32,7 +32,7 @@ bei C. zum aufräumen der unbenötigten Daten weiter machen:
    (X) Display splash screen before payloads    
    New 3DS CPU Clock+L2(X)    
 4. Drückt die `START` Taste zum speichern und starten     
-5. Nach dem der emuNAND gestartet hat, updated diesen    
+5. Nach dem der emu/red NAND gestartet hat, updated diesen    
    durch die Systemeinstellungen auf die neueste Version    
       
 **C.** Aufräumen der unbenötigten Daten
