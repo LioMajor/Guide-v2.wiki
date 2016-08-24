@@ -4,7 +4,12 @@
 
 [HBL Starten](https://github.com/liomajor/Guide-v2/wiki/HBL-starten)    
 [FBI Troubleshot](https://github.com/liomajor/Guide-v2/wiki/Fbi-troubleshot)    
-[Tools Vorstellung](https://github.com/liomajor/Guide-v2/wiki/Tools-Vorstellung)    
+[Tools Vorstellung](https://github.com/liomajor/Guide-v2/wiki/Tools-Vorstellung)
+
+[Part 1 (Decrypt9)](https://github.com/liomajor/Guide-v2/wiki/Part-1-(Decrypt9))
+[Part 2 - 2.1.0 CTRTRANSFER](https://github.com/liomajor/Guide-v2/wiki/Part-2-(2.1.0-ctrtransfer))
+[Part 3 - arm9loaderhax)(https://github.com/liomajor/Guide-v2/wiki/Part-3-(arm9loaderhax))
+[Part 4 - Clean-UP](https://github.com/liomajor/Guide-v2/wiki/Part-4-(Clean-UP))
 
 [Der Alltagsgebrauch](https://github.com/liomajor/Guide-v2/wiki/Alltagsgebrauch)    
 [Software - Was ist was?](https://github.com/liomajor/Guide-v2/wiki/Software-Was-ist-was)    
