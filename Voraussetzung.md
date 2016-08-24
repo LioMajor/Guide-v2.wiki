@@ -1,7 +1,7 @@
 **Voraussetzung:**    
 * Einen 2/(n)3DS(xl) mit FW v9.2 (EUR)    
 * Das Netzteil eurer Konsole    
-* Eine Speicherkarte von mindestens 8GB (empfohlen 32GB)    
+* Eine leere Speicherkarte von mindestens 8GB (empfohlen 32GB)    
 * Eine Möglichkeit den Hombebrew Launcher zu starten    
 [INTERNET](http://yls8.mtheall.com/3dsbrowserhax.php)/[Cubic Ninja](https://smealum.github.io/ninjhax2/)/[Ocarina of Time](https://github.com/yellows8/oot3dhax/releases)/Sky3DS/[Homebrew Launcher](http://smealum.github.io/3ds/)    
 * Das OTP Pack - SO: [MD5 - DUMMY](DUMMY)    
