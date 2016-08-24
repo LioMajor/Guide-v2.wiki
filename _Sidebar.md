@@ -12,11 +12,11 @@
 [Software Installieren](https://github.com/liomajor/Guide-v2/wiki/Software-Installation)    
 [Speicherkarte Clonen](https://github.com/liomajor/Guide-v2/wiki/Speicherkarte-Clonen)    
 [Spiel konvertieren](https://github.com/liomajor/Guide-v2/wiki/Spiel-Konvertieren)    
-[Luma3DS Updaten](https://github.com/liomajor/Guide/wiki-v2/Luma3DS-Updaten)        
+[Luma3DS Updaten](https://github.com/liomajor/Guide-v2/wiki/Luma3DS-Updaten)        
 [CIA Savegame Ex/Import](https://github.com/LioMajor/Guide-v2/wiki/CIA-Savegame-Export-Import)        
 
-[OTP Info](https://github.com/liomajor/Guide/wiki/OTP-Info)    
-[NAND Größen](https://github.com/liomajor/Guide/wiki/NAND Größen)    
-[Geräte Info](https://github.com/liomajor/Guide/wiki/Geräte Info)    
+[OTP Info](https://github.com/liomajor/Guide-v2/wiki/OTP-Info)    
+[NAND Größen](https://github.com/liomajor/Guide-v2/wiki/NAND Größen)    
+[Geräte Info](https://github.com/liomajor/Guide-v2/wiki/Geräte Info)    
 
-[Nachworte](https://github.com/liomajor/Guide/wiki/Nachworte)    
+[Nachworte](https://github.com/liomajor/Guide-v2/wiki/Nachworte)    
