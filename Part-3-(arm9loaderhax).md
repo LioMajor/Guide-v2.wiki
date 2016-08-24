@@ -7,7 +7,7 @@
 2. Im `SafeA9LHinstaller` mit `SELECT` A9LH installieren lassen und per Tastendruck     
    die Konsole dann abschalten    
 3. Haltet die `X` Taste und schaltet die Konsole ein um `Hourglass9` zu starten    
-4. Wählt `SysNAND Backup/Restore > SysNAND Restore **(keep A9LH)**` und stellt    
-   euer Backup (NAND.BIN oder NANDmin.BIN) wieder her (ca. 10 Min.)    
+4. Wählt `SysNAND Backup/Restore > SysNAND Restore **(keep A9LH)**` und stellt euer Backup   
+   (Die Sicherheitskopie von eurem originalen NAND vor A9LH Installation) wieder her (ca. 10 Min.)    
 
 Weiter geht es mit: [Part 4 - Finale](https://github.com/liomajor/Guide-v2/wiki/Part-4-%28Finale%29)    
