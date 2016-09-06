@@ -1,16 +1,3 @@
------------------------------------------------------------------------    
-
-**DERZEIT KANN DURCH DECRYPT9 KEIN `EMU` NAND MIT LUMA3DS FUNKTIONIEREN,    
-SOWIE DECRYPT9 EINE LÖSUNG ZUM BACKUP VOM NCSD BEKOMMT, KANN DER EMU    
-NAND WIEDER VON LUMA3DS GESTARTET WERDEN. EIN RED NAND IST DAVON NICHT    
-BETROFFEN, IST ABER NICHT GATEWAY TAUGLICH.**    
-    
-**TEMPORÄR BITTE EIN BACKUP VOR ERSTELLEN VON A9LH MACHEN UND DANN ALS    
-EMU NAND EINSPIELEN, NACH DEM DIE SPEICHERKARTE MIT EMUNAND9 FORMATIERT    
-WURDE!**
-
------------------------------------------------------------------------    
-
 ###Tutorial zum extrahieren der [OTP.BIN](URL="https://3dbrew.org/wiki/OTP_Registers) zur Verwendung mit A9LH
 
 **Nur für EUR**
