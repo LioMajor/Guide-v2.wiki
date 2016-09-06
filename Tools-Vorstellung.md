@@ -14,6 +14,7 @@ Titlekey Decrypt Options
 ```no-highlight
 SysNAND Options
  - SysNAND Backup/Restore     - Den NAND sichern oder wiederherstellen
+ - SysNAND ctrTRANSFER        - Den CTR Teil vom NAND einspielen/sichern
  - Partition Dump             - Eine Partition aus dem NAND dumpen
  - Partition inject           - Eine Partition in den NAND injezieren
  - File Dump                  - Dateien aus dem NAND dumpen
