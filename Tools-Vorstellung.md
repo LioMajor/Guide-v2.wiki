@@ -14,11 +14,17 @@ Titlekey Decrypt Options
 ```no-highlight
 SysNAND Options
  - SysNAND Backup/Restore     - Den NAND sichern oder wiederherstellen
- - SysNAND ctrTRANSFER        - Den CTR Teil vom NAND einspielen/sichern
+ - CTRNAND Transfer           - Den CTR Teil vom NAND einspielen/sichern
+   - Auto CTRNAND Transfer    - Zum installieren von Firmware 2.1 für A9LH
+   - Forced CTRNAND Transfer  - Erzwungener CTR Transfer
+   - Dump transferable CTR... - Aus dem NAND seinen CTR exportieren
+   - Autofix CTRNAND          - CTRNAND fixen
  - Partition Dump             - Eine Partition aus dem NAND dumpen
  - Partition inject           - Eine Partition in den NAND injezieren
  - File Dump                  - Dateien aus dem NAND dumpen
  - File inject                - Dateien in den NAND injezieren
+ - Save Dump                  - Dumpen von seed/nag/nnid/friend/config save
+ - Save Inject                - Injecten von seed/nag/nnid/friend/config save
  - Miscellaneous
    - Health&Safety Dump       - Die Applikation der Sicherheitshinweise dumpen
    - Health&Safety inject     - Die Applikation der Sicherheitshinweise injezieren
@@ -46,6 +52,7 @@ Gamecart Dumper Options
                                 00 Bytes gedumpt (schlecht für Card 2 Games)
  - Dump & Decrypt Cart (FULL) - Wie Dump Cart (FULL) nur entschlüsselt
  - Dump & Decrypt Cart (TRIM) - Wie Dump Cart (TRIM) nur entschlüsselt
+ - Dump Cart to CIA           - Aus einer Spielekarte eine CIA erstellen
  - Dump Private Header        - Der Private Header wird gedumpt
 ```
 **EMUNAND9:**
