@@ -19,4 +19,4 @@ Solltet Ihr bereits Spielstände haben, lassen diese sich mit Tools wie SaveData
 JKSM usw. auch exportieren für ein späteres importieren. Das Tutorial sieht vor das eine    
 Leere Speicherkarte verwendet wird, etwaige Sicherungen müsst Ihr euch selbst erstellen.    
 Solange der sysNAND nicht formatiert wird, können bestehende Daten nachher weiter    
-verwendet werden.   
+verwendet werden ohne zu exportieren, dennoch empfehle ich eine Sicherung zu machen!   
