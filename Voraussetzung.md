@@ -13,6 +13,8 @@ Der _emuNAND_ muss mindestens Firmware 9.2 haben damit im Verlauf des Tutorials
 die CFW gestartet werden kann!!! Sollte der _sysNAND_ eine andere Version haben, so    
 muss dieser vor dem Start auf 9.2 gebracht werden!    
 
+**WICHTIG**    
+
 Solltet Ihr bereits Spielstände haben, lassen diese sich mit Tools wie SaveDataFiler oder    
 JKSM usw. auch exportieren für ein späteres importieren. Das Tutorial sieht vor das eine    
 Leere Speicherkarte verwendet wird, etwaige Sicherungen müsst Ihr euch selbst erstellen.    
