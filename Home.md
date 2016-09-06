@@ -4,7 +4,7 @@
 
 emuNAND kann auf 11.0 geupdated werden!
 
-**Einleitung:** (Beachtet die Vorraussetzungen!)    
+**Einleitung:** ([Beachtet die Vorraussetzungen](https://github.com/liomajor/Guide-v2/wiki/Voraussetzung)!)    
 
 **Hier eine kurze Zusammenfassung was gemacht wird:**    
 * Die Speicherkarte formatiert    
