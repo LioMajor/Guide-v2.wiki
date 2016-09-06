@@ -4,7 +4,7 @@
 
 emuNAND kann auf 11.0 geupdated werden!
 
-**Einleitung:**
+**Einleitung:** (Beachtet die Vorraussetzungen!)    
 
 **Hier eine kurze Zusammenfassung was gemacht wird:**    
 * Die Speicherkarte formatiert    
