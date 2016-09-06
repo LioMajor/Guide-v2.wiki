@@ -1,4 +1,4 @@
-###Tutorial zum extrahieren der [OTP.BIN](URL="https://3dbrew.org/wiki/OTP_Registers) zur Verwendung mit A9LH
+###Tutorial zum extrahieren der [OTP.BIN](URL="https://3dbrew.org/wiki/OTP_Registers) zur Verwendung mit A9LHv2
 
 **Nur für EUR**
 
