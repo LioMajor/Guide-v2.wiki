@@ -4,7 +4,7 @@
 * Eine leere Speicherkarte von mindestens 8GB (empfohlen 32GB)    
 * Eine Möglichkeit den Hombebrew Launcher zu starten    
 [INTERNET](http://yls8.mtheall.com/3dsbrowserhax.php)/[Cubic Ninja](https://smealum.github.io/ninjhax2/)/[Ocarina of Time](https://github.com/yellows8/oot3dhax/releases)/Sky3DS/[Homebrew Launcher](http://smealum.github.io/3ds/)    
-* Das OTP Pack - SO: [MD5 - B6A27AF3498B1024240E7F535F82BE27](https://mega.nz/#!fFcVUKLC!d3K-L3wdXTCknHLaLkXExI-OSwrgfDLUT9bASXJUlXw)    
+* Das OTP Pack - SO: [MD5 - SOON](SOON)    
 * Optional: [HardwareMod](https://boerse.to/thema/diskussionsthread-native_firm-3ds-downgrade-fuer-10-6-auf-9-2-via-hardmod-sd-karte.2177190/)    
 
 **Hinweis:**    
