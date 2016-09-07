@@ -1,7 +1,7 @@
 **ACHTUNG!!!** Es ist wichtig das bevor hier weiter gemacht    
 wird eine Internetverbindung möglich und eingeschaltet ist.    
 
-1. Führt `HBL` aus und startet `Decrypt9`    
+1. Führt `HBL` aus und startet `Decrypt9` bzw. `-old3DS` für ältere Konsolen    
    (Sollte D9 einen Blackscreen anzeigen, wartet ca. 30 Sekunden, sollte dann     
    D9 nicht geladen haben, startet die Konsole neu und probiert es erneut.)     
 2. Ist das Backup fertig, geht mit `B` zurück und wählt `CTRNAND Transfer`    
