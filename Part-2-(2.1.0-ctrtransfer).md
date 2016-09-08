@@ -4,8 +4,8 @@ wird eine Internetverbindung möglich und eingeschaltet ist.
 1. Führt `HBL` aus und startet `Decrypt9` bzw. `-old3DS` für ältere Konsolen    
    (Sollte D9 einen Blackscreen anzeigen, wartet ca. 30 Sekunden, sollte dann     
    D9 nicht geladen haben, startet die Konsole neu und probiert es erneut.)     
-2. Ist das Backup fertig, geht mit `B` zurück und wählt `CTRNAND Transfer`    
-   und dann `Auto CTRNAND Transfer` aus    
+2. Nach dem `Decrypt9` gestartet ist, geht auf `SysNAND Options`,    
+   `CTRNAND Transfer`, und dann `Auto CTRNAND Transfer`    
 3. `2.1.0-4E_ctrtransfer_o3ds.bin` ist vorausgewählt, drückt `A` zur Auswahl    
 4. Erstellt wenn er fragt das `NANDmin.bin` Backup mit `A`
 5. Wartet bis der ctrtransfer 2.1.0 eingespielt wurde    
