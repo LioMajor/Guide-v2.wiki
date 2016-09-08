@@ -63,7 +63,7 @@ Es bleiben somit nur noch 4 Ordner und die Launcher.DAT auf der Speicherkarte.
 8. Injected mit `Health&Safety Inject` die `FBI_inject_with_banner.app`   
    in den SysNAND. (Hoch / Runter zur Auswahl der Datei)
 9. Wer einen emuNAND hat, injected die Datei ebenfalls da rein    
-   (`B > B > B > SysNAND Options > Miscellaneous > Health&Safety Injekt`)    
+   (`B > B > B > EmuNAND Options > Miscellaneous > Health&Safety Injekt`)    
 
 Es wird bei A9LH immer als erstes **bootctr9.bin**    
 geladen. Die `bootctr9.ini` gehört zu `bootctr9.ini`    
