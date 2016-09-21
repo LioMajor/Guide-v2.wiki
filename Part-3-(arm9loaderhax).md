@@ -6,6 +6,7 @@
    (Wichtig - Die Speicherkarte muss dabei eingelegt sein!)
 2. Im `SafeA9LHinstaller` mit `SELECT` A9LH installieren lassen und per Tastendruck     
    die Konsole dann abschalten    
+   (Sollte das Bild verpixelt sein, 2. so durchführen, Aurora ist dies bekannt - issue #16)      
 3. Haltet die `X` Taste und schaltet die Konsole ein um `Hourglass9` zu starten    
 4. Wählt `SysNAND Backup/Restore > SysNAND Restore **(keep A9LH)**` und stellt euer Backup   
    (Die Sicherheitskopie von eurem originalen NAND vor A9LH Installation) wieder her.
