@@ -3,7 +3,7 @@
 **Nur für EUR**
 
 emuNAND kann auf 11.1 geupdated werden!      
-Gateway ist bis 11.0 ohne Fix kompatibel!         
+Für Gateway die aktuellste Launcher.DAT verwenden!      
 
 **Einleitung:** ([Beachtet die Vorraussetzungen](https://github.com/liomajor/Guide-v2/wiki/Voraussetzung)!)    
 
