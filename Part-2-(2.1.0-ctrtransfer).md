@@ -1,6 +1,8 @@
 **ACHTUNG!!!** Es ist wichtig das bevor hier weiter gemacht    
 wird eine Internetverbindung möglich und eingeschaltet ist.    
 
+**Der Downgrade:**
+
 1. Führt `HBL` aus und startet `Decrypt9` bzw. `-old3DS` für ältere Konsolen    
    (Sollte D9 einen Blackscreen anzeigen, wartet ca. 30 Sekunden, sollte dann     
    D9 nicht geladen haben, startet die Konsole neu und probiert es erneut.)     
@@ -13,4 +15,25 @@ wird eine Internetverbindung möglich und eingeschaltet ist.
 6. Wenn er fertig ist, entfernt die Speicherkarte und startet die Konsole neu    
    (Die Speicherkarte kann eingesteckt werden nach dem booten.)    
 
-Weiter geht es mit: [Part 3 - arm9loaderhax](https://github.com/liomajor/Guide-v2/wiki/Part-3-%28arm9loaderhax%29)    
+**arm9loaderhax installieren:**
+
+**LASST NIEMALS BEI FIRMWARE 2.1 BIS A9LH INSTALLIERT WURDE DIE**    
+**KONSOLE IN DEN SCHLAFMODUS GEHEN, DIES KANN DIESE BRICKEN**     
+######(Bestätigt bei New3DS, bisher noch nicht bekannt bei 2DS / old3DS)
+
+1. Startet den Browser und ruft `http://dukesrg.github.io/2xrsa.html?install.bin` auf
+   (Wichtig - Die Speicherkarte muss dabei eingelegt sein!)
+2. Im `SafeA9LHinstaller` mit `SELECT` A9LH installieren lassen und per Tastendruck     
+   die Konsole dann abschalten    
+   (Sollte das Bild verpixelt sein, 2. so durchführen, Aurora ist dies bekannt - [issue #16](https://github.com/AuroraWright/SafeA9LHInstaller/issues/16))      
+3. Haltet die `X` Taste und schaltet die Konsole ein um `Hourglass9` zu starten    
+4. Wählt `SysNAND Backup/Restore > SysNAND Restore **(keep A9LH)**` und stellt euer Backup   
+   (Die Sicherheitskopie von eurem originalen NAND vor A9LH Installation) wieder her.
+
+Es ist besonders wichtig das die Daten die erstellt wurden gesichert werden,    
+dies betrifft den `files9` Ordner und die `otp.bin` im `a9lh` Ordner auf der    
+Speicherkarte!!!    
+
+**Sichert JETZT die Daten an einen sicheren Ort!**
+
+Weiter geht es mit: [Part 3 - Update & Abschluss](https://github.com/LioMajor/Guide-v2/wiki/Part-3-%28Update&Abschluss%29)    
