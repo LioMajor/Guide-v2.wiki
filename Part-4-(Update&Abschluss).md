@@ -1,5 +1,6 @@
-Wer keinen emuNAND verwenden will, kann A. überspringen und    
-bei C. zum aufräumen der unbenötigten Daten weiter machen:    
+Wer keinen emuNAND verwenden will, kann A. überspringen und            
+bei C. zum einsetzen von FBI in den Health und Safete weiter             
+machen.           
     
 **A.** emuNAND einsetzen in die Speicherkarte:
 
@@ -29,20 +30,7 @@ bei C. zum aufräumen der unbenötigten Daten weiter machen:
 5. Nach dem der emu/red NAND gestartet hat, updated diesen    
    durch die Systemeinstellungen auf die neueste Version    
       
-**C.** Aufräumen der unbenötigten Daten
-
-Folgendes wird auf der Speicherkarte nicht mehr benötigt:    
-
-arm9.bin / arm11.bin / Decrypt9WIP.dat / Install.bin / SafeA9LH21.bin / firm0.bin    
-firm1.bin / payload_stage1.bin / payload_stage2.bin / secret_sector.bin / boot.3dsx    
-3ds Ordner   
-    
-Der Inhalt von `files9` ausser `aeskeydb.bin` kann ebenfalls runter genommen werden           
-von der Speicherkarte wenn notwendige Sicherheitskopien gemacht wurden.              
-
-Es bleiben somit nur noch 4 Ordner und die Launcher.DAT auf der Speicherkarte.    
-
-**D.** FBI in die Health & Safety (Sicherheitsinformationen - Dreieck) installieren    
+**C.** FBI in die Health & Safety (Sicherheitsinformationen - Dreieck) installieren    
 
 1. Startet die Konsole mit gedrückter `START` Taste    
 2. Geht auf `SysNAND Options` > `Miscellaneous` > `Health&Safety Dump`    
@@ -58,6 +46,18 @@ Es bleiben somit nur noch 4 Ordner und die Launcher.DAT auf der Speicherkarte.
    in den SysNAND. (Hoch / Runter zur Auswahl der Datei)
 9. Wer einen emuNAND hat, injected die Datei ebenfalls da rein    
    (`B > B > B > EmuNAND Options > Miscellaneous > Health&Safety Injekt`)    
+
+**D.** Aufräumen der unbenötigten Daten
+
+Alles ausser folgendes löschen:
+* a9lh Ordner
+* CIA Ordner
+* files9 Ordner
+* luma Ordner
+* Launcher.dat
+   
+Der Inhalt vom `files9` Ordner kann geleert werden ausser               
+die Datei `aeskeydb.bin` (wird für diverse Software benötigt).     
 
 Es wird bei A9LH immer als erstes **bootctr9.bin**    
 geladen. Die `bootctr9.ini` gehört zu `bootctr9.ini`    
