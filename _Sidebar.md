@@ -6,12 +6,12 @@
 [FBI Troubleshot](https://github.com/liomajor/Guide-v2/wiki/Fbi-troubleshot)    
 [Tools Vorstellung](https://github.com/liomajor/Guide-v2/wiki/Tools-Vorstellung)
 
-**Nur für new3DS:**         
+**Nur für new3DS:** (ohne OTP)         
 Comming soon!        
 [Part 1 - Vorbereitung](https://github.com/liomajor/Guide-v2/wiki/Part-1-new3DS-(Vorbereitung))           
 [Part 2 - arm9loaderhax](https://github.com/liomajor/Guide-v2/wiki/Part-2-new3DS-(arm9loaderhax))          
 
-**2/3DS & new3DS:**     
+**2/3DS & new3DS:** (mit OTP)     
 [Part 1 - Vorbereitung](https://github.com/liomajor/Guide-v2/wiki/Part-1-(Vorbereitung))    
 [Part 2 - 2.1.0 CTRTRANSFER](https://github.com/liomajor/Guide-v2/wiki/Part-2-(2.1.0-ctrtransfer))    
 [Part 3 - arm9loaderhax](https://github.com/liomajor/Guide-v2/wiki/Part-3-(arm9loaderhax))    
