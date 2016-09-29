@@ -17,11 +17,11 @@ wird eine Internetverbindung möglich und eingeschaltet ist.
 
 **arm9loaderhax installieren:**
 
-**LASST NIEMALS BEI FIRMWARE 2.1 BIS A9LH INSTALLIERT WURDE DIE**    
-**KONSOLE IN DEN SCHLAFMODUS GEHEN, DIES KANN DIESE BRICKEN**     
+>LASST NIEMALS BEI FIRMWARE 2.1 BIS A9LH INSTALLIERT WURDE DIE    
+KONSOLE IN DEN SCHLAFMODUS GEHEN, DIES KANN DIESE BRICKEN     
 ######(Bestätigt bei New3DS, bisher noch nicht bekannt bei 2DS / old3DS)
 
-1. Startet den Browser und ruft `http://dukesrg.github.io/2xrsa.html?install.bin` auf
+1. Startet den Browser und ruft `http://dukesrg.github.io/2xrsa.html?install.bin` auf           
    (Wichtig - Die Speicherkarte muss dabei eingelegt sein!)
 2. Im `SafeA9LHinstaller` mit `SELECT` A9LH installieren lassen und per Tastendruck     
    die Konsole dann abschalten    
