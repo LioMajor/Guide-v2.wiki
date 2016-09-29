@@ -9,8 +9,8 @@
 
 **Hinweis:**    
 
-Der _sysNAND_ muss mindestens Firmware 9.2 haben, wenn dem nicht               
-so ist, muss dieser vor dem Start auf 9.2 gebracht werden!         
+Der _sysNAND_ muss mindestens Firmware 9.2 haben, wenn dem               
+nicht so ist, muss dieser vor dem Start auf 9.2 gebracht werden!         
 
 **WICHTIG**    
 
