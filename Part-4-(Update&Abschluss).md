@@ -1,6 +1,6 @@
 Wer keinen emuNAND verwenden will, kann A. überspringen und            
-bei C. zum einsetzen von FBI in den Health und Safete weiter             
-machen.           
+bei C. zum einsetzen von FBI in den Health und Safete weiter machen.            
+(Im der Luma3DS einstellen das der sysNAND verwendet wird)           
     
 **A.** emuNAND einsetzen in die Speicherkarte:
 
