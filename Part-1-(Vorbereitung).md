@@ -15,4 +15,4 @@ nicht richtig startet und Ihr es erneut probieren müsst.
 2. Kopiert den Inhalt von `FUER-DIE-SPEICHERKARTE` in das Hauptverzeichnis der Speicherkarte.     
 3. Legt die Speicherkarte in eure Konsole ein   
 
-Weiter geht es mit: [Part 2 - 2.1.0 CTRTRANSFER](https://github.com/liomajor/Guide-v2/wiki/Part-2-%282.1.0-ctrtransfer%29)
+Weiter geht es mit: Part 2 von der Auswahl-Liste
