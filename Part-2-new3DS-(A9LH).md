@@ -5,6 +5,7 @@
 2. Startet `SafeA9LHinstaller 2.5` (nicht auf einen 2/old3DS starten!)              
 3. Drückt die `SELECT` Taste für eine volle Installation            
    (Sollte das Bild verpixelt sein, 3. so durchführen, Aurora ist dies bekannt - [issue #16](https://github.com/AuroraWright/SafeA9LHInstaller/issues/16))      
+4. Die Installation geht sehr schnell (keine 10 Sekunden), drückt eine Taste zum abschalten!            
    Die Konsole sollte sich abschalten. (ggf. nach 5 Min. warten selber abschalten)           
 
 Weiter geht es mit: [Part 3 - Update & Abschluss](https://github.com/LioMajor/Guide-v2/wiki/Part-3-%28Update&Abschluss%29)
