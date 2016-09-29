@@ -37,8 +37,8 @@ arm9.bin / arm11.bin / Decrypt9WIP.dat / Install.bin / SafeA9LH21.bin / firm0.bi
 firm1.bin / payload_stage1.bin / payload_stage2.bin / secret_sector.bin / boot.3dsx    
 3ds Ordner   
     
-Seine `OTP.BIN` und der Inhalt von `files9` ausser `aeskeydb.bin` kann ebenfalls runter   
-genommen werden von der Speicherkarte **WENN** man sich diese schon gesichert hat!!!     
+Der Inhalt von `files9` ausser `aeskeydb.bin` kann ebenfalls runter genommen werden           
+von der Speicherkarte wenn notwendige Sicherheitskopien gemacht wurden.              
 
 Es bleiben somit nur noch 4 Ordner und die Launcher.DAT auf der Speicherkarte.    
 
