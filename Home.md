@@ -8,9 +8,9 @@ Für **Gateway** die aktuellste Launcher.DAT verwenden!
 **Einleitung:** ([Beachtet die Vorraussetzungen](https://github.com/liomajor/Guide-v2/wiki/Voraussetzung)!)    
 
 **Zeitaufwand:**    
-* 2/old3DS (mit [OTP](https://3dbrew.org/wiki/OTP_Registers)) ca. eine Stunde       
-* new3DS (mit [OTP](https://3dbrew.org/wiki/OTP_Registers)) ca. 1-2 Stunden            
-* new3DS (ohne [OTP](https://3dbrew.org/wiki/OTP_Registers)) ca. 10 - 30 Minuten            
+* 2/old3DS (mit OTP) ca. eine Stunde       
+* new3DS (mit OTP) ca. 1-2 Stunden            
+* new3DS (ohne OTP) ca. 10 - 30 Minuten            
          
 **Was bringt eine A9LH basierende CFW?**    
 * Nach einschalten ist sign abgeschaltet (100% Laderate ohne Fehlboot)    
