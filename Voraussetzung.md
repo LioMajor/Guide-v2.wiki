@@ -5,6 +5,7 @@
 * Eine Möglichkeit den Hombebrew Launcher zu starten    
 [INTERNET](http://yls8.mtheall.com/3dsbrowserhax.php)/[Cubic Ninja](https://smealum.github.io/ninjhax2/)/[Ocarina of Time](https://github.com/yellows8/oot3dhax/releases)/Sky3DS/[Homebrew Launcher](http://smealum.github.io/3ds/)    
 * Das OTP Pack - SO: [MD5 - 8D145DD5B6C218549727D273A2DC69F1](https://mega.nz/#!6BMTVRrL!9HV8E7XiFCNWt94TAVMK9stE81WLzI-Rt7th4obuYuw)    
+* Falls notwendig, [Decrypt9](https://github.com/d0k3/Decrypt9WIP/releases) aktualisieren            
 * Optional: [HardwareMod](https://boerse.to/thema/diskussionsthread-native_firm-3ds-downgrade-fuer-10-6-auf-9-2-via-hardmod-sd-karte.2177190/)    
 
 **Hinweis:**    
