@@ -10,7 +10,7 @@ Für **Gateway** die aktuellste Launcher.DAT verwenden!
 **Zeitaufwand:**    
 * 2/old3DS (mit OTP) ca. eine Stunde             
 * new3DS (mit OTP) ca. 1-2 Stunden               
-* new3DS (ohne OTP) ca. 10 - 30 Minuten            
+* new3DS (ohne OTP) ca. 5 - 20 Minuten            
          
 **Was bringt eine A9LH basierende CFW?**    
 * Nach einschalten ist sign abgeschaltet (100% Laderate ohne Fehlboot)    
