@@ -7,18 +7,10 @@ Für **Gateway** die aktuellste Launcher.DAT verwenden!
 
 **Einleitung:** ([Beachtet die Vorraussetzungen](https://github.com/liomajor/Guide-v2/wiki/Voraussetzung)!)    
 
-**Hier eine kurze Zusammenfassung was gemacht wird:**    
-* Die Speicherkarte formatiert    
-* Die Speicherkarte wird mit einer CFW und anderen Daten bespielt     
-* Der Nand wird gesichert    
-* Ein vorgefertigter CTRNAND (Transfer) mit FW 2.1 wird eingespielt
-* Wir sichern die notwendige OTP binaries und stellen die Konsole wieder her    
-* A9LH wird installiert    
-* Das System wird wieder auf Firmware 9.2 zurück gespielt
-* Die Speicherkarte wird gesichert
-* Es wird ein emuNAND erstellt und upgedated
-
-Der Zeitaufwand liegt bei ca. 1-2 Stunden.
+**Zeitaufwand:**
+* 2/old3DS ca. eine Stunde.
+* new3DS (mit OTP) ca. 1-2 Stunden
+* new3DS (ohne OTP) ca. 10 - 30 Minuten
 
 **Was bringt eine A9LH basierende CFW?**    
 * Nach einschalten ist sign abgeschaltet (100% Laderate ohne Fehlboot)    
