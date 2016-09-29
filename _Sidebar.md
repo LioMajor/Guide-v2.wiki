@@ -12,10 +12,9 @@
 Comming soon!        
      
 >**2/3DS & new3DS:** (mit OTP)     
-[Part 2 - 2.1.0 CTRTRANSFER](https://github.com/liomajor/Guide-v2/wiki/Part-2-(2.1.0-ctrtransfer))    
-[Part 3 - arm9loaderhax](https://github.com/liomajor/Guide-v2/wiki/Part-3-(arm9loaderhax))    
+[Part 2 - Downgrade & A9LH](https://github.com/liomajor/Guide-v2/wiki/Part-2-(Downgrade & A9LH))    
 
->[Part 4 - Update & Abschluss](https://github.com/liomajor/Guide-v2/wiki/Part-4-(Update&Abschluss))    
+>[Part 3 - Update & Abschluss](https://github.com/liomajor/Guide-v2/wiki/Part-3-(Update&Abschluss))    
 
 [Der Alltagsgebrauch](https://github.com/liomajor/Guide-v2/wiki/Alltagsgebrauch)    
 [Software - Was ist was?](https://github.com/liomajor/Guide-v2/wiki/Software-Was-ist-was)    
