@@ -1,4 +1,4 @@
-###Tutorial zum extrahieren der [OTP.BIN](URL="https://3dbrew.org/wiki/OTP_Registers) zur Verwendung mit A9LH v2
+###Tutorial zum installieren von A9LH v2            
 
 **Nur für EUR**
 
@@ -8,7 +8,7 @@ Für **Gateway** die aktuellste Launcher.DAT verwenden!
 **Einleitung:** ([Beachtet die Vorraussetzungen](https://github.com/liomajor/Guide-v2/wiki/Voraussetzung)!)    
 
 **Zeitaufwand:**    
-* 2/old3DS (mit OTP) ca. eine Stunde       
+* 2/old3DS mit [OTP.BIN](URL="https://3dbrew.org/wiki/OTP_Registers) ca. eine Stunde       
 * new3DS (mit OTP) ca. 1-2 Stunden            
 * new3DS (ohne OTP) ca. 10 - 30 Minuten            
          
