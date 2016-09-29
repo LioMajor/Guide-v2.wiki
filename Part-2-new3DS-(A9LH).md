@@ -8,4 +8,11 @@
 4. Die Installation geht sehr schnell (keine 10 Sekunden), drückt eine Taste zum abschalten!            
    Die Konsole sollte sich abschalten. (ggf. nach 5 Min. warten selber abschalten)           
 
+**HINWEIS!**      
+
+Gateway kann bei der OTP losen Lösung nicht in den sysNAND       
+booten, weil Firm 10.0 benutzt wird. Wer das nicht möchte,         
+muss die OTP Variante installieren (Downgrade 2.1) oder nutzt           
+nur den emuNAND mit der Gateway Karte!         
+          
 Weiter geht es mit: [Part 3 - Update & Abschluss](https://github.com/LioMajor/Guide-v2/wiki/Part-3-%28Update&Abschluss%29)
