@@ -5,7 +5,8 @@
 [HBL Starten](https://github.com/liomajor/Guide-v2/wiki/HBL-starten)    
 [FBI Troubleshot](https://github.com/liomajor/Guide-v2/wiki/Fbi-troubleshot)    
 [Tools Vorstellung](https://github.com/liomajor/Guide-v2/wiki/Tools-Vorstellung)
-
+           
+> **2/3DS & new3DS:**     
 [Part 1 - Vorbereitung](https://github.com/liomajor/Guide-v2/wiki/Part-1-(Vorbereitung))    
 [Part 2 - 2.1.0 CTRTRANSFER](https://github.com/liomajor/Guide-v2/wiki/Part-2-(2.1.0-ctrtransfer))    
 [Part 3 - arm9loaderhax](https://github.com/liomajor/Guide-v2/wiki/Part-3-(arm9loaderhax))    
