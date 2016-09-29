@@ -11,7 +11,7 @@
 **HINWEIS!**      
 
 Gateway kann bei der OTP losen Lösung nicht in den sysNAND       
-booten, weil Firm 10.0 benutzt wird. Wer das nicht möchte,         
+booten weil Firm 10.0 benutzt wird. Wer das nicht möchte,         
 muss die OTP Variante installieren (Downgrade 2.1) oder nutzt           
 nur den emuNAND mit der Gateway Karte!         
           
