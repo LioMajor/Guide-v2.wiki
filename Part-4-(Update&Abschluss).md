@@ -4,9 +4,10 @@ machen.
     
 **A.** emuNAND einsetzen in die Speicherkarte:
 
-1. Startet die Konsole mit gedrückter `SELECT` Taste    
-2. Wählt emuNAND9 aus der Liste aus und startet es mit `A`  
-3. Setzt einen NAND ein in die Speicherkarte über `Complete 1'NAND Setup`    
+1. Sichert den Inhalt der Speicherkarte auf den PC          
+2. Startet die Konsole mit gedrückter `SELECT` Taste    
+3. Wählt emuNAND9 aus der Liste aus und startet es mit `A`  
+4. Setzt einen NAND ein in die Speicherkarte über `Complete 1'NAND Setup`    
 
    1'**WER GATEWAY EINSETZEN WILL, SETZT EINEN EMU NAND EIN!   
    ALLE ANDEREN VERWENDEN HIER EINEN RED NAND!**
@@ -14,7 +15,7 @@ machen.
    (Kommt eine Fehlermeldung, kann die ignoriert und weiter gemacht werden!)      
 
    **Ist das fertig, ist die Speicherkarte leer!!!**    
-4. Schaltet die Konsole aus und kopiert die Dateien   
+5. Schaltet die Konsole aus und kopiert die Dateien   
    vom PC zurück auf die Speicherkarte    
 
 **B.** Emu/RedNAND aktualisieren auf die derzeit aktuelle Version    
