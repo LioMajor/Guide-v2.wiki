@@ -5,10 +5,10 @@ Nicht jede Software startet mehr über HBL bei A9LH, als
 Alternative [SalfFW](https://github.com/RShadowhand/SaltFW/releases) suchen+starten bevor HBL genutzt wird.             
 
 Wer keinen emuNAND verwenden will, kann A. überspringen und            
-bei C. zum einsetzen von FBI in den Health und Safete weiter machen.            
+bei C. zum einsetzen von FBI in den Health und Safety weiter machen.            
 
 (Ggf. auf die letzt bekannte Version updaten vorher und in der            
-Luma3DS Config einstellen das der sysNAND verwendet wird)           
+Luma3DS Config einstellen das der sysNAND verwendet wird.)           
     
 **A.** emuNAND einsetzen in die Speicherkarte:
 
