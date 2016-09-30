@@ -18,6 +18,9 @@ auf einer alten Konsole wie 2/old3DS verwendet werden > BRICK!!!
 
 **WICHTIG**    
 
+Wenn alles richtig gemacht wird, gibt es keinen Datenverlust.      
+Alle Daten sind weiter verwendbar nach A9LH Installation!!!      
+
 Solltet Ihr bereits Spielstände haben, lassen diese sich mit Tools wie SaveDataFiler oder    
 JKSM usw. auch exportieren für ein späteres importieren. Das Tutorial sieht vor das eine    
 Leere Speicherkarte verwendet wird, etwaige Sicherungen müsst Ihr euch selbst erstellen.    
