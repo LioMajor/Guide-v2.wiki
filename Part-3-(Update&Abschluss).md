@@ -6,8 +6,9 @@ Alternative [SalfFW](https://github.com/RShadowhand/SaltFW/releases) suchen+star
 
 Wer keinen emuNAND verwenden will, kann A. überspringen und            
 bei C. zum einsetzen von FBI in den Health und Safete weiter machen.            
-(ggf. vorher auf die letzt bekannte Version updaten vorher)          
-(In der Luma3DS Config einstellen das der sysNAND verwendet wird)           
+
+(Ggf. auf die letzt bekannte Version updaten vorher und in der            
+Luma3DS Config einstellen das der sysNAND verwendet wird)           
     
 **A.** emuNAND einsetzen in die Speicherkarte:
 
