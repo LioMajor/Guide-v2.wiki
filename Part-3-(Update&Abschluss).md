@@ -1,3 +1,9 @@
+Nach dem A9LH aktiviert wurde, ist die Software für Homebrew Launcher          
+obsolet. Die Tools haben alle entweder eine A9LH oder CIA Umsetzung!!!            
+
+Nicht jede Software startet mehr über HBL bei A9LH, als            
+Alternative [SalfFW](https://github.com/RShadowhand/SaltFW/releases) suchen+starten bevor HBL genutzt wird.             
+
 Wer keinen emuNAND verwenden will, kann A. überspringen und            
 bei C. zum einsetzen von FBI in den Health und Safete weiter machen.            
 (In der Luma3DS Config einstellen das der sysNAND verwendet wird)           
