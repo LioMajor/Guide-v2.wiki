@@ -2,7 +2,7 @@
 
 **Nur für EUR**
 
-emuNAND kann auf 11.1 geupdated werden!      
+emuNAND kann auf 11.2 geupdated werden!      
 Für **Gateway** die aktuellste Launcher.DAT verwenden!      
 
 **Einleitung:** ([Beachtet die Vorraussetzungen](https://github.com/liomajor/Guide-v2/wiki/Voraussetzung)!)    
