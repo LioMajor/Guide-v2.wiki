@@ -2,7 +2,7 @@
             
 1. Startet `Homebrew Launcher`              
    - Es wird empfohlen mit Decrypt9 ein Backup vom sysNAND zu machen!            
-2. Startet `SafeA9LHinstaller 2.5` (nicht auf einen 2/old3DS starten!)              
+2. Startet `SafeA9LHinstaller`
 3. Drückt die `SELECT` Taste für eine volle Installation            
    (Sollte das Bild verpixelt sein, 3. so durchführen, Aurora ist dies bekannt - [issue #16](https://github.com/AuroraWright/SafeA9LHInstaller/issues/16))      
 4. Die Installation geht sehr schnell (keine 10 Sekunden), drückt eine Taste zum abschalten!            
