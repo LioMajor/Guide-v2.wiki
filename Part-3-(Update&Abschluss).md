@@ -31,10 +31,11 @@ Luma3DS Config einstellen das der sysNAND verwendet wird.)
 1. Schaltet die Konsole ein    
 2. Luma3DS startet beim ersten start in sein Config Menu    
 3. Macht bei folgenden Punkten Haken rein:    
-   (X) Show current NAND in System Settings    
-   (X) Show GBA boot screen in patched AGB_FIRM    
-   (X) Display splash screen before payloads    
+   (X) Use custom Path            
+   (X) Show NAND or user string in System Settings           
+   (X) Show GBA boot screen in patched AGB_FIRM              
    New 3DS CPU Clock+L2(X)    
+   Splash Before(X)    
 4. Drückt die `START` Taste zum speichern und starten     
 5. Nach dem der emu/red NAND gestartet hat, updated diesen    
    durch die Systemeinstellungen auf die neueste Version    
