@@ -15,7 +15,7 @@ wird eine Internetverbindung möglich und eingeschaltet ist.
 6. Wenn er fertig ist, entfernt die Speicherkarte und startet die Konsole neu    
    (Die Speicherkarte kann eingesteckt werden nach dem booten.)    
 
-**arm9loaderhax installieren:**
+**arm9loaderhax installieren: (OTP.BIN wird erstellt)**
 
 >LASST NIEMALS BEI FIRMWARE 2.1 BIS A9LH INSTALLIERT WURDE DIE    
 KONSOLE IN DEN SCHLAFMODUS GEHEN, DIES KANN DIESE BRICKEN     
