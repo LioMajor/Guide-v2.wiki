@@ -10,9 +10,6 @@
 
 **Hinweis:**    
 
-Der _sysNAND_ muss mindestens Firmware 9.2 haben, wenn dem               
-nicht so ist, muss dieser vor dem Start auf 9.2 gebracht werden!         
-
 **Lieber ein Backup zuviel als keins, Ihr entscheided selbst                
 wie wichtig euch eure Daten oder die Spielkonsole sind/ist!!**           
 
