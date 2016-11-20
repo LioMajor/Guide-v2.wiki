@@ -1,5 +1,5 @@
 **Voraussetzung:**    
-* Einen 2/(n)3DS(xl) mit FW v9.2 (EUR)    
+* Einen 2/(n)3DS(xl) mit FW v9.0 / 9.2 (EUR)    
 * Das Netzteil eurer Konsole    
 * Eine leere Speicherkarte von mindestens 8GB (empfohlen 32GB)    
 * Eine Möglichkeit den Hombebrew Launcher zu starten    
