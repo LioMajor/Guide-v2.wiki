@@ -20,7 +20,7 @@ Für **Gateway** die aktuellste Launcher.DAT verwenden!
 * Kein 3D / Headtracking Fehler wie bei Gateway    
 * MSET kann auf 9.2 bleiben (Gateway kann mit einer .bin gestartet werden)    
 * Decrypt9 / emuNAND9 und diverse andere Tools beim einschalten (a9lh basierend)
-* NTR kann direkt nachgeladen werden (bis FIRM 11.0)    
+* NTR kann direkt nachgeladen werden (bis FIRM 11.2)    
 * FIRM0/1 Schutz durch Luma3DS    
 * UVM.    
 
