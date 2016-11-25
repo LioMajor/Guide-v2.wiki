@@ -1,6 +1,6 @@
 **Spielkarte über die Konsole zu CIA konvertieren:**
 
-1. Hourglass9 oder Decrypt9 starten           
+1. Aktuelle [Hourglass9](https://github.com/d0k3/Hourglass9/releases) oder [Decrypt9](https://github.com/d0k3/Decrypt9WIP/releases) starten           
 2. Spielkarte einlegen                
 3. Gamecart Dumper Options > Dump Cart to CIA                
 
