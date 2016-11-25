@@ -1,4 +1,12 @@
-1. Startet UNCART oder Decrypt9 (Game Cartridge Dumper)    
+**Spielkarte über die Konsole zu CIA konvertieren:**
+
+1. Hourglass9 oder Decrypt9 starten           
+2. Spielkarte einlegen                
+3. Gamecart Dumper Options > Dump Cart to CIA                
+
+**Spielkarte oder .3DS zu CIA konvertieren:**            
+
+1. Startet UNCART oder Decrypt9 (Gamecart Dumper Options > Dump Carts)    
 2. Legt euer Spiel ein und drückt eine Taste zum dumpen    
 3. Wartet bis die Datei erstellt wurde > 'B' zum abschalten    
    (Gateway oder Sky kann diese Datei verwenden.)    
