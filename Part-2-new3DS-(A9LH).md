@@ -1,11 +1,13 @@
 **NUR FÜR new3DS - nicht geeignet für 2/old3DS!**           
-            
-1. Startet `Homebrew Launcher`              
+
+1. Ladet die aktuelle SafeA9LH Installationsdateien von hier herunter: [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases)                     
+2. Entpackt die Dateien und tauscht die .3DSX und .DAT mit der bestehenden aus             
+3. Startet `Homebrew Launcher`              
    - Es wird empfohlen mit Decrypt9 ein Backup vom sysNAND zu machen!            
-2. Startet `SafeA9LHinstaller`
-3. Drückt die `SELECT` Taste für eine volle Installation            
+4. Startet `SafeA9LHinstaller`
+5. Drückt die `SELECT` Taste für eine volle Installation            
    (Sollte das Bild verpixelt sein, 3. so durchführen, Aurora ist dies bekannt - [issue #16](https://github.com/AuroraWright/SafeA9LHInstaller/issues/16))      
-4. Die Installation geht sehr schnell (keine 10 Sekunden), drückt eine Taste zum abschalten!            
+6. Die Installation geht sehr schnell (keine 10 Sekunden), drückt eine Taste zum abschalten!            
    Die Konsole sollte sich abschalten. (ggf. nach 5 Min. warten selber abschalten)           
 
 **HINWEIS!**      
