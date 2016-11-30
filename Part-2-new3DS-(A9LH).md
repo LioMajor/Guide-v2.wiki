@@ -14,7 +14,7 @@
 
 **HINWEIS!**      
 
-Ohne Backup von sysNAND 9.2, habt Ihr keine Sicherungsdatei die               
+Ohne Backup vom sysNAND, habt Ihr keine Sicherungsdatei die               
 man wieder einspielen kann, zb. wenn ein HardMod notwendig ist!                
 
 Gateway kann bei der OTP losen Lösung nicht in den sysNAND       
