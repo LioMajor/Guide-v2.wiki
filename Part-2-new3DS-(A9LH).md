@@ -1,6 +1,6 @@
-**NUR FÜR new3DS - nicht geeignet für 2/old3DS!**           
+**BRICK-REPORTS-DAHER-NUR-AUF-EIGENES-RISIKO**
 
-**Empfohlen, macht ein Backup eures NAND's, Bricks sind SEHR seltend, aber sicher ist sicher!**              
+**NUR FÜR new3DS - nicht geeignet für 2/old3DS!**           
 
 1. Ladet die aktuelle SafeA9LH Installationsdateien von hier herunter: [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases)                     
 2. Entpackt die Dateien und tauscht die .3DSX und .DAT mit der bestehenden aus             
