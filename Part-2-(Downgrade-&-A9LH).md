@@ -3,7 +3,7 @@ wird eine Internetverbindung möglich und eingeschaltet ist.
 
 **Der Downgrade:**
 
-1. Führt `HBL` aus und startet `Decrypt9` bzw. `-old3DS` für ältere Konsolen    
+1. Führt `HBL` aus und startet `Decrypt9`
    (Sollte D9 einen Blackscreen anzeigen, wartet ca. 30 Sekunden, sollte dann     
    D9 nicht geladen haben, startet die Konsole neu und probiert es erneut.)     
 2. Nach dem `Decrypt9` gestartet ist, geht auf `SysNAND Options`,    
