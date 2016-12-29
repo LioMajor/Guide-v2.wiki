@@ -16,6 +16,16 @@ Optional: _Cubic Ninja_/_Ocarina of Time_ (Karte oder Sky3DS).
 _Homebrew Launcher_ als CIA kann nur verwenden werden wenn    
 eine CFW gestartet wird die sign abschaltet. z.B. _Luma3DS_    
 
+Offline ohne Browser ist mit [Soundhax](https://github.com/nedwill/soundhax) möglich:            
+
+1. Die richtige `soundhax-eur- X 3ds.m4a` in das Hauptverzeichnis der       
+   internen Speicherkarte kopieren (X > n für new3ds oder o für old3ds/2ds).                
+2. Dazu für eure Firmware die passende `otherapp.bin` dazu kopieren.             
+   Diese kann von [Smealum](https://smealum.github.io/3ds/#otherapp) geladen werden.             
+   (Die geladene .bin muss nach `otherapp.bin` umbenannt werden!)        
+3. Zum öffnen von Homebrew Launcher die Soundapp starten und die m4a            
+   abspielen von der Speicherkarte. (<3 nedwill 2016)                     
+
 Wer nicht immer die URL aufrufen will, kann Menuhax/Themehax    
 verwenden: [ThemeHAX offline](https://gbatemp.net/threads/tutorial-how-to-install-2-5-on-themehax-manually.400784/)    
 
