@@ -16,7 +16,7 @@ Optional: _Cubic Ninja_/_Ocarina of Time_ (Karte oder Sky3DS).
 _Homebrew Launcher_ als CIA kann nur verwenden werden wenn    
 eine CFW gestartet wird die sign abschaltet. z.B. _Luma3DS_    
 
-Offline ohne Browser ist mit [Soundhax](https://github.com/nedwill/soundhax) möglich:            
+Offline ohne Browser ist mit [Soundhax](https://github.com/nedwill/soundhax) möglich (FW 9.0 - 11.2):            
 
 1. Die richtige `soundhax-eur- X 3ds.m4a` in das Hauptverzeichnis der       
    internen Speicherkarte kopieren (X > n für new3ds oder o für old3ds/2ds).                
