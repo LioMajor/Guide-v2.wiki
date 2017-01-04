@@ -1,6 +1,6 @@
 **Was wird benötigt?**
 - Die aktuelle Version von [Decrypt9Wip](https://github.com/d0k3/Decrypt9WIP/releases/latest/)          
-- Eine aktuelle Version von [SafeHax+Waithax](https://gbatemp.net/attachments/safehax-fasthax-cb6a1bc-zip.73592/)              
+- Eine aktuelle Version von [SafeHax+FastHax](https://gbatemp.net/attachments/safehax-fasthax-cb6a1bc-zip.73592/)              
 - Irgendeine 3ds/NDS Spielkarte (wegen aktuellen Bug in SafeHax)                   
 
 **Anleitung:**
