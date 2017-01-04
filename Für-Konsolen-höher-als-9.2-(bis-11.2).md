@@ -16,7 +16,7 @@
 4. Startet HBL mit SoundHax wie hier beschrieben: [HBL starten](https://github.com/liomajor/Guide-v2/wiki/HBL-starten)                    
    (Speicherkarte muss sich nach kopieren benötigter Dateien in der Konsole befinden)                 
 5. Startet SafeHax              
-6. Es sollte sich jetzt Decrypt9 starten, wenn nicht versucht es erneut!                
+6. Es sollte sich jetzt Decrypt9 öffnen, wenn nicht, versucht es erneut!                
               
 Weiter geht es mit Punkt 2: [Part 2 (Downgrade & A9LH) - Der Downgrade](https://github.com/liomajor/Guide-v2/wiki/Part-2-%28Downgrade%20&%20A9LH%29)                
 
