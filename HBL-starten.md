@@ -22,8 +22,8 @@ Offline ohne Browser ist mit [Soundhax](https://github.com/nedwill/soundhax) mö
    internen Speicherkarte kopieren (X > n für new3ds oder o für old3ds/2ds).                
 2. Dazu für eure Firmware die passende `otherapp.bin` dazu kopieren.             
    Diese kann von [Smealum](https://smealum.github.io/3ds/#otherapp) geladen werden.             
-   (Die geladene .bin muss nach `otherapp.bin` umbenannt werden.
-    D.H. die .m4a und otherapp.bin liegen im Hauptverzeichnis!)        
+   (Die geladene .bin muss nach `otherapp.bin` umbenannt werden.                     
+    D.H. die .m4a und otherapp.bin liegen im Hauptverzeichnis!)                             
 3. Zum öffnen von Homebrew Launcher die Soundapp starten und die m4a            
    abspielen von der Speicherkarte. (<3 nedwill 2016)                     
 
