@@ -5,7 +5,7 @@
 
 **Anleitung:**
 
-1. Nachdem die Daten bereits auf der Speicherkarte sind (siehe Vorraussetzungen),                    
+1. Nachdem die Daten bereits auf der Speicherkarte sind (siehe [Vorraussetzungen](https://github.com/liomajor/Guide-v2/wiki/Voraussetzung)),                    
    entpackt die `safehax-fasthax zip` in das Hauptverzeichnis.                             
 2. Überschreibt die bestehende `arm9.bin` mit der aktuellen `Decrypt9WIP.bin`                    
    (Aktuelle [Decrypt9WIP.bin](https://github.com/d0k3/Decrypt9WIP/releases/latest/) umbenannt als arm9.bin) auf der Speicherkarte.
