@@ -28,3 +28,5 @@ JKSM usw. auch exportieren für ein späteres importieren. Das Tutorial sieht vo
 Leere Speicherkarte verwendet wird, etwaige Sicherungen müsst Ihr euch selbst erstellen.    
 Solange der sysNAND nicht formatiert wird, können bestehende Daten nachher weiter    
 verwendet werden ohne zu exportieren, dennoch empfehle ich eine Sicherung zu machen!   
+
+Weiter geht es mit: [Part1 - Vorbereitungen](https://github.com/liomajor/Guide-v2/wiki/Part-1-(Vorbereitung))
