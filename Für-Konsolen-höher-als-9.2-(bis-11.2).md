@@ -1,0 +1,19 @@
+**Was wird benötigt?**
+- Die aktuelle Version von [Decrypt9Wip](https://github.com/d0k3/Decrypt9WIP/releases/latest/)          
+- Eine aktuelle Version von [SafeHax+Waithax](https://gbatemp.net/attachments/safehax-fasthax-cb6a1bc-zip.73592/)              
+- Irgendeine 3ds/NDS Spielkarte (wegen aktuellen Bug in SafeHax)                   
+
+**Anleitung:**
+
+1. Nachdem die Daten bereits auf der Speicherkarte sind (siehe Vorraussetzungen),                    
+   entpackt die `safehax-fasthax zip` in das Hauptverzeichnis.                             
+2. Überschreibt die bestehende `arm9.bin` mit der aktuellen `Decrypt9WIP.bin`                    
+   (Aktuelle [Decrypt9WIP.bin](https://github.com/d0k3/Decrypt9WIP/releases/latest/) umbenannt als arm9.bin) auf der Speicherkarte.
+3. Legt eine X belibige Spielkarte in die Konsole ein              
+4. Startet HBL mit SoundHax wie hier beschrieben: [HBL starten](https://github.com/liomajor/Guide-v2/wiki/HBL-starten)                    
+   (Speicherkarte muss sich nach kopieren benötigter Dateien in der Konsole befinden)                 
+5. Startet aus HBL SafeHax              
+6. Es sollte sich jetzt Decrypt9 starten, wenn nicht versucht es erneut!                
+              
+Weiter geht es mit Punkt 2: [Part 2 (Downgrade & A9LH) - Der Downgrade](https://github.com/liomajor/Guide-v2/wiki/Part-2-%28Downgrade%20&%20A9LH%29)                
+
