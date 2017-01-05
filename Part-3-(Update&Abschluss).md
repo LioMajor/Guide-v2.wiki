@@ -117,3 +117,13 @@ Tauscht man per Config das er immer in den sysNAND starten
 soll, dreht sich die Funktion zum für Einschalten und L.    
 
 Alle Erklärungen und Features zu `Luma3DS` gibt es hier: [Luma3DS](http://gbatemp.net/threads/411110/)
+
+Für Gateway Nutzer:       
+
+Wenn Ihr wollt das Gateway immer als erstes ladet, könnt ihr die            
+Default einstellung in der Config vom BootManager ändern/tauschen.           
+
+Bevor ein Update des emuNAND's gemacht wird, sichert euch die alte Version       
+falls die neue inkompatibel ist, und/oder prüft die Gateway Webseite ob eine           
+neue Launcher.DAT verfügbar ist.           
+
