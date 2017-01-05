@@ -8,7 +8,7 @@ Alternative [SalfFW](https://github.com/RShadowhand/SaltFW/releases) suchen+star
 
   1. Um den Abschluss zu machen, müsst Ihr euch entscheiden ob ein emuNAND             
      eingesetzt werden soll oder nicht. Wer eine Gateway Karte nutzt, muss einen             
-     emuNAND erstellen!           
+     emuNAND erstellen! Wer keinen emuNAND will, macht weiter bei Punkt B.           
   2. FBI einsetzen in Health&Safety mit Spiele installiert werden können etc.             
   3. Die Speicherkarte aufräumen (nicht benötigtes löschen)              
   4. Die Konsole updaten            
