@@ -4,6 +4,7 @@
     kannst du [Safe+Waithax](https://github.com/LioMajor/Guide-v2/wiki/F%C3%BCr-Konsolen-h%C3%B6her-als-9.2-%28bis-11.2%29) benutzen um A9LH zu installieren                         
   - Ist dein 2/old3DS niedriger als Firmware 9.0, kannst du mit einem Spiel updaten zum               
     einsetzen von SoundHax etc., siehe `3dsdb.com` für Details zur mitgelieferten Firmware                
+    (maximal bis Firmware 11.2)
 * Das Netzteil eurer Konsole    
 * Eine leere Speicherkarte von mindestens 8GB (empfohlen 32GB)    
 * Eine Möglichkeit den Hombebrew Launcher zu starten    
