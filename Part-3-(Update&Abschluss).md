@@ -64,7 +64,7 @@ Alles ausser folgendes löschen auf der Spielkonsole:
 Der Inhalt vom `files9` Ordner kann geleert werden ausser               
 die Datei `aeskeydb.bin` (wird für diverse Software benötigt).     
 
-**D.) Die Konsole updaten:**
+**D.) Die Konsole updaten:** (Luma3DS confen!)
 
 Je nach dem ein emu oder sysNAND vewendet wird, muss                   
 das Update in dem jeweiligen NAND gemacht werden zum               
@@ -73,7 +73,7 @@ aktualisieren der Konsole!
 Verwendung mit emu/redNAND:            
 
   1. Schaltet die Konsole ein    
-  2. Luma3DS startet beim ersten start in sein Config Menu    
+  2. Luma3DS startet beim ersten mal in sein Config Menu    
   3. Macht bei folgenden Punkten Haken rein:    
      `(X) Use custom Path`            
      `(X) Show NAND or user string in System Settings`           
