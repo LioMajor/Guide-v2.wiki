@@ -2,72 +2,97 @@ Nach dem A9LH aktiviert wurde, ist die Software für Homebrew Launcher
 obsolet. Die Tools haben alle entweder eine A9LH oder CIA Umsetzung!!!            
 
 Nicht jede Software startet mehr über HBL bei A9LH, als            
-Alternative [SalfFW](https://github.com/RShadowhand/SaltFW/releases) suchen+starten bevor HBL genutzt wird.             
+Alternative [SalfFW](https://github.com/RShadowhand/SaltFW/releases) suchen+starten bevor HBL genutzt wird. 
 
-Wer keinen emuNAND verwenden will, kann A. überspringen und            
-bei C. zum einsetzen von FBI in den Health und Safety weiter machen.            
+***Was noch gemacht werden muss:***            
 
-(Ggf. auf die letzt bekannte Version updaten vorher und in der            
-Luma3DS Config einstellen das der sysNAND verwendet wird.)           
-    
-**A.** emuNAND einsetzen in die Speicherkarte:
+  1. Um den Abschluss zu machen, müsst Ihr euch entscheiden ob ein emuNAND             
+     eingesetzt werden soll oder nicht. Wer eine Gateway Karte nutzt, muss einen             
+     emuNAND erstellen!           
+  2. FBI einsetzen in Health&Safety mit Spiele installiert werden können etc.             
+  3. Die Speicherkarte aufräumen (nicht benötigtes löschen)              
+  4. Die Konsole updaten            
 
-1. Sichert den Inhalt der Speicherkarte auf den PC          
-2. Startet die Konsole mit gedrückter `SELECT` Taste    
-3. Wählt emuNAND9 aus der Liste aus und startet es mit `A`  
-4. Setzt einen NAND ein in die Speicherkarte über `Complete 1'NAND Setup`    
+**A.) emuNAND erstellen (z.B. für Gateway Nutzer):**                
 
-   1'**WER GATEWAY EINSETZEN WILL, SETZT EINEN EMU NAND EIN!   
+  1. Sichert den Inhalt der Speicherkarte auf den PC          
+  2. Startet die Konsole mit gedrückter `SELECT` Taste    
+  3. Wählt emuNAND9 aus der Liste aus und startet es mit `A`  
+  4. Setzt einen NAND ein in die Speicherkarte über `Complete 1'NAND Setup`    
+
+   **WER GATEWAY EINSETZEN WILL, SETZT EINEN EMU NAND EIN!   
    ALLE ANDEREN VERWENDEN HIER EINEN RED NAND!**
 
    (Kommt eine Fehlermeldung, kann die ignoriert und weiter gemacht werden!)      
 
    **Ist das fertig, ist die Speicherkarte leer!!!**    
-5. Schaltet die Konsole aus und kopiert die Dateien   
-   vom PC zurück auf die Speicherkarte    
+  5. Schaltet die Konsole aus und kopiert die Dateien   
+     vom PC zurück auf die Speicherkarte    
 
-**B.** Emu/RedNAND aktualisieren auf die derzeit aktuelle Version    
+**Wer keinen emuNAND einsetzen will, macht hier weiter!**
 
-1. Schaltet die Konsole ein    
-2. Luma3DS startet beim ersten start in sein Config Menu    
-3. Macht bei folgenden Punkten Haken rein:    
-   (X) Use custom Path            
-   (X) Show NAND or user string in System Settings           
-   (X) Show GBA boot screen in patched AGB_FIRM              
-   New 3DS CPU Clock+L2(X)    
-   Splash Before(X)    
-4. Drückt die `START` Taste zum speichern und starten     
-5. Nach dem der emu/red NAND gestartet hat, updated diesen    
-   durch die Systemeinstellungen auf die neueste Version    
-      
-**C.** FBI in die Health & Safety (Sicherheitsinformationen - Dreieck) installieren    
+**B.) FBI in die Health & Safety (Sicherheitsinformationen - Dreieck) installieren:**    
 
-1. Startet die Konsole mit gedrückter `START` Taste    
-2. Geht auf `SysNAND Options` > `Miscellaneous` > `Health&Safety Dump`    
-3. Speichert die `hs.app` durch drücken der `A` Taste   
-4. Drückt `B` und dann `SELECT` zum unmounten der Speicherkarte   
-5. Kopiert die `hs.app` aus dem `files9` Ordner auf den PC    
-   nach `Tools\Universal-Inject-Generator\input`    
-6. Führt die `go.bat` aus und kopiert die erstellte    
-   `FBI_inject_with_banner.app` in den `files9` Ordner    
-   auf der Speicherkarte    
-7. Legt die Speicherkarte wieder in die Konsole und drückt `B`    
-8. Injected mit `Health&Safety Inject` die `FBI_inject_with_banner.app`   
-   in den SysNAND. (Hoch / Runter zur Auswahl der Datei)
-9. Wer einen emuNAND hat, injected die Datei ebenfalls da rein    
-   (`B > B > B > EmuNAND Options > Miscellaneous > Health&Safety Injekt`)    
+  1. Startet die Konsole mit gedrückter `START` Taste    
+  2. Geht auf `SysNAND Options` > `Miscellaneous` > `Health&Safety Dump`    
+  3. Speichert die `hs.app` durch drücken der `A` Taste   
+  4. Drückt `B` und dann `SELECT` zum unmounten der Speicherkarte   
+  5. Kopiert die `hs.app` aus dem `files9` Ordner auf den PC    
+     nach `Tools\Universal-Inject-Generator\input`    
+  6. Führt die `go.bat` aus und kopiert die erstellte    
+     `FBI_inject_with_banner.app` in den `files9` Ordner    
+     auf der Speicherkarte    
+  7. Legt die Speicherkarte wieder in die Konsole und drückt `B`    
+  8. Injected mit `Health&Safety Inject` die `FBI_inject_with_banner.app`   
+     in den SysNAND. (Hoch / Runter zur Auswahl der Datei)
+  9. Wer einen emuNAND hat, injected die Datei ebenfalls da rein    
+     (`B > B > B > EmuNAND Options > Miscellaneous > Health&Safety Injekt`)    
 
-**D.** Aufräumen der unbenötigten Daten
+**C.) Aufräumen der unbenötigten Daten:**
 
-Alles ausser folgendes löschen:
-* a9lh Ordner
-* CIA Ordner
-* files9 Ordner
-* luma Ordner
-* Launcher.dat
-   
+**Wichtig**, es müssen auf den PC der Inhalt vom `files9` Ordner               
+und die `otp.bin` aus dem `A9LH` Ordner gesichert werden. Diese                  
+Dateien dürft Ihr niemals verlieren!!!                 
+
+Alles ausser folgendes löschen auf der Spielkonsole:
+  * a9lh Ordner
+  * CIA Ordner
+  * files9 Ordner
+  * luma Ordner
+  * Launcher.dat (Wer keine Gateway nutzt, kann diese löschen)             
+
 Der Inhalt vom `files9` Ordner kann geleert werden ausser               
 die Datei `aeskeydb.bin` (wird für diverse Software benötigt).     
+
+**D.) Die Konsole updaten:**
+
+Je nach dem ein emu oder sysNAND vewendet wird, muss                   
+das Update in dem jeweiligen NAND gemacht werden zum               
+aktualisieren der Konsole!              
+
+Verwendung mit emu/redNAND:            
+
+  1. Schaltet die Konsole ein    
+  2. Luma3DS startet beim ersten start in sein Config Menu    
+  3. Macht bei folgenden Punkten Haken rein:    
+     `(X) Use custom Path`            
+     `(X) Show NAND or user string in System Settings`           
+     `(X) Show GBA boot screen in patched AGB_FIRM`              
+     New 3DS CPU Clock+L2(X)    
+     Splash Before(X)    
+  4. Drückt die `START` Taste zum speichern und starten     
+  5. Nach dem der emu/red NAND gestartet hat, updated diesen    
+     durch die Systemeinstellungen auf die neueste Version    
+
+Verwendung mit sysNAND:             
+
+  1. Macht wie bei emu/redNAND Punkt 1-3          
+  2. Setzt ZUSÄTZLICH `(X) Autoboot Sysnand`
+  3. Drückt die `START` Taste zum speichern und starten     
+  4. Nach dem der emu/red NAND gestartet hat, updated diesen    
+     durch die Systemeinstellungen auf die neueste Version              
+
+***Die Installation ist somit abgeschlossen***
 
 Es wird bei A9LH immer als erstes **bootctr9.bin**    
 geladen. Die `bootctr9.ini` gehört zu `bootctr9.ini`    
