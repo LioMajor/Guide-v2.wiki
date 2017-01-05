@@ -8,7 +8,7 @@
     siehe `3dsdb.com` für Details zur mitgelieferten Firmware                
     (maximal bis Firmware 11.2 - 9.2 empfohlen)                 
 * Das Netzteil eurer Konsole    
-* Eine leere Speicherkarte von mindestens 8GB (empfohlen 32GB)    
+* Eine Speicherkarte von mindestens 8GB (empfohlen 32GB)    
 * Eine Möglichkeit den Hombebrew Launcher zu starten    
 [INTERNET](http://yls8.mtheall.com/3dsbrowserhax.php)/[Cubic Ninja](https://smealum.github.io/ninjhax2/)/[Ocarina of Time](https://github.com/yellows8/oot3dhax/releases)/Sky3DS/[Homebrew Launcher](http://smealum.github.io/3ds/)    
 * Das A9LH/OTP Pack - M: [MD5 - A23504D3BC0464E01EB5BC15A8F41EA3](https://mega.nz/#!bNkBkB7B!VDS7TKhrxAkFbTzy5luHyUvzaVSGtVPX90e__iXmXrQ)    
