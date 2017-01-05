@@ -20,7 +20,7 @@ Alternative [SalfFW](https://github.com/RShadowhand/SaltFW/releases) suchen+star
   3. Wählt emuNAND9 aus der Liste aus und startet es mit `A`  
   4. Setzt einen NAND ein in die Speicherkarte über `Complete 1'NAND Setup`    
 
-   **WER GATEWAY EINSETZEN WILL, SETZT EINEN EMU NAND EIN!   
+   1'**WER GATEWAY EINSETZEN WILL, SETZT EINEN EMU NAND EIN!   
    ALLE ANDEREN VERWENDEN HIER EINEN RED NAND!**
 
    (Kommt eine Fehlermeldung, kann die ignoriert und weiter gemacht werden!)      
