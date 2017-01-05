@@ -10,7 +10,8 @@ nicht richtig startet und Ihr es erneut probieren müsst.
    
 1. Entpackt das OTP Pack (RAR5!) nach 'C:\' (Siehe: [Voraussetzung](https://github.com/liomajor/Guide-v2/wiki/Voraussetzung))    
    Es wird empfohlen:    
-   - Die Speicherkarte zu formatieren mit dem [HP FORMATIERUNGS TOOL](http://www.pcwelt.de/downloads/HP-USB-Disk-Storage-Format-Tool-561721.html)
+   - Die Speicherkarte zu formatieren mit dem [HP FORMATIERUNGS TOOL](http://www.pcwelt.de/downloads/HP-USB-Disk-Storage-Format-Tool-561721.html)               
+     D.h. sofern Dateien darauf enthalten sind, diese auf den PC zwischen zu sichern!            
    - Eine Theme einzustellen (es werden Daten geschrieben beim ersten öffnen)    
 2. Kopiert den Inhalt von `FUER-DIE-SPEICHERKARTE` in das Hauptverzeichnis der Speicherkarte.     
 3. Legt die Speicherkarte in eure Konsole ein   
