@@ -78,8 +78,8 @@ Verwendung mit emu/redNAND:
      `(X) Use custom Path`            
      `(X) Show NAND or user string in System Settings`           
      `(X) Show GBA boot screen in patched AGB_FIRM`              
-     New 3DS CPU Clock+L2(X)    
-     Splash Before(X)    
+     `New 3DS CPU Clock+L2(X)` (Nur bei einem new3DS!)    
+     `Splash Before(X)`    
   4. Drückt die `START` Taste zum speichern und starten     
   5. Nach dem der emu/red NAND gestartet hat, updated diesen    
      durch die Systemeinstellungen auf die neueste Version    
