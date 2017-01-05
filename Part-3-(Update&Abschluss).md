@@ -92,7 +92,7 @@ Verwendung mit sysNAND:
   4. Nach dem der emu/red NAND gestartet hat, updated diesen    
      durch die Systemeinstellungen auf die neueste Version              
 
-***Die Installation ist somit abgeschlossen***
+##Die Installation ist somit abgeschlossen
 
 Es wird bei A9LH immer als erstes **bootctr9.bin**    
 geladen. Die `bootctr9.ini` gehört zu `bootctr9.ini`    
