@@ -2,8 +2,8 @@
 
 **Nur für EUR**
 
-emuNAND kann auf 11.2 geupdated werden!      
-Für **Gateway** die aktuellste Launcher.DAT verwenden!      
+Will man einen emuNAND verwenden, kann dieser auf FW 11.2 geupdated werden!         
+Wer **Gateway** einsetzen möche, bitte die aktuellste Launcher.DAT verwenden.      
 
 **Einleitung:** ([Beachtet die Vorraussetzungen](https://github.com/liomajor/Guide-v2/wiki/Voraussetzung)!)    
 
@@ -15,9 +15,9 @@ Für **Gateway** die aktuellste Launcher.DAT verwenden!
 * Nach einschalten ist sign abgeschaltet (100% Laderate ohne Fehlboot)    
 * Alle CIA's funktionieren ohne starten von Gateway oder laden von zusätzlicher CFW    
 (.3ds/z kann nur verwendet werden mit Flashkarte oder Ihr wandelt es um zu einer .cia)    
-* Der Kartenslot ist nicht durch Gateway's Software blockiert (mounten)
+* Der Kartenslot ist nicht durch Software blockiert (mounten wie für Gateway)           
 * Kein 3D / Headtracking Fehler wie bei Gateway    
-* MSET kann auf 9.2 bleiben (Gateway kann mit einer .bin gestartet werden)    
+* MSET muss nicht Downgegradet werden (Gateway kann mit einer .bin gestartet werden)    
 * Decrypt9 / emuNAND9 und diverse andere Tools beim einschalten (a9lh basierend)
 * NTR kann direkt nachgeladen werden (bis FIRM 11.2)    
 * FIRM0/1 Schutz durch Luma3DS    
