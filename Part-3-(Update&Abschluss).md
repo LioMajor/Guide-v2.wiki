@@ -4,7 +4,7 @@ obsolet. Die Tools haben alle entweder eine A9LH oder CIA Umsetzung!!!
 Nicht jede Software startet mehr über HBL bei A9LH, als            
 Alternative [SalfFW](https://github.com/RShadowhand/SaltFW/releases) suchen+starten bevor HBL genutzt wird. 
 
-***Was noch gemacht werden muss:***            
+##Was noch gemacht werden muss:           
 
   1. Um den Abschluss zu machen, müsst Ihr euch entscheiden ob ein emuNAND             
      eingesetzt werden soll oder nicht. Wer eine Gateway Karte nutzt, muss einen             
