@@ -5,7 +5,7 @@
   - Ist dein 2/old3DS niedriger als Firmware 9.0, kannst du                       
     mit einem Spiel updaten zum einsetzen von SoundHax etc.,                  
     siehe `3dsdb.com` für Details zur mitgelieferten Firmware                
-    (maximal bis Firmware 11.2)                 
+    (maximal bis Firmware 11.2 - 9.2 empfohlen)                 
 * Das Netzteil eurer Konsole    
 * Eine leere Speicherkarte von mindestens 8GB (empfohlen 32GB)    
 * Eine Möglichkeit den Hombebrew Launcher zu starten    
