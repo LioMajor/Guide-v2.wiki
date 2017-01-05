@@ -15,4 +15,8 @@ nicht richtig startet und Ihr es erneut probieren müsst.
 2. Kopiert den Inhalt von `FUER-DIE-SPEICHERKARTE` in das Hauptverzeichnis der Speicherkarte.     
 3. Legt die Speicherkarte in eure Konsole ein   
 
+Sollte deine Konsole höher als FW 9.2 sein, musst du
+vorher bei [für Konsolen FW 9.3 - 11.2](https://github.com/LioMajor/Guide-v2/wiki/F%C3%BCr-Konsolen-h%C3%B6her-als-9.2-%28bis-11.2%29) weiter machen,
+ansonsten geht es weiter zu Part 2 von der Auswahl-Liste.
+
 Weiter geht es mit: Part 2 von der Auswahl-Liste
