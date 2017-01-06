@@ -31,7 +31,7 @@ Alternative [SalfFW](https://github.com/RShadowhand/SaltFW/releases) suchen+star
 
 **Wer keinen emuNAND einsetzen will, macht hier weiter!**
 
-###B.) FBI in die Health & Safety (Sicherheitsinformationen - Dreieck) installieren:
+###B.) FBI in die Health & Safety installieren:
 
   1. Startet die Konsole mit gedrückter `START` Taste    
   2. Geht auf `SysNAND Options` > `Miscellaneous` > `Health&Safety Dump`    
@@ -47,6 +47,8 @@ Alternative [SalfFW](https://github.com/RShadowhand/SaltFW/releases) suchen+star
      in den SysNAND. (Hoch / Runter zur Auswahl der Datei)
   9. Wer einen emuNAND hat, injected die Datei ebenfalls da rein    
      (`B > B > B > EmuNAND Options > Miscellaneous > Health&Safety Injekt`)    
+
+Ist das abgeschlossen, wurden die Sicherheitsinformationen (Dreieck) mit FBI getauscht.
 
 ###C.) Aufräumen der unbenötigten Daten:
 
