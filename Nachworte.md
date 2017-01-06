@@ -1,6 +1,6 @@
 Ich kann jedem empfehlen seinen kompletten OTP Ordner mit dem er gearbeitet
 hat, zu sichern und gut aufzubewahren für etwaige spätere Änderungen oder zum
-wiederherstellen der Konsole!
+wiederherstellen der Konsole! (OTP.BIN und NAND Backups!)
 
 Brennt euch eure Backups 10000x, benutzt dutzende Speichersticks, versteckt diese
 überall und legt eins in den Safe. Verliert Ihr eure Sicherung, kann das ein grosser
