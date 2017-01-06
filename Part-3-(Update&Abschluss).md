@@ -13,7 +13,7 @@ Alternative [SalfFW](https://github.com/RShadowhand/SaltFW/releases) suchen+star
   3. Die Speicherkarte aufräumen (nicht benötigtes löschen)              
   4. Die Konsole updaten            
 
-**A.) emuNAND erstellen (z.B. für Gateway Nutzer):**                
+###A.) emuNAND erstellen (z.B. für Gateway Nutzer):            
 
   1. Sichert den Inhalt der Speicherkarte auf den PC          
   2. Startet die Konsole mit gedrückter `SELECT` Taste    
@@ -31,7 +31,7 @@ Alternative [SalfFW](https://github.com/RShadowhand/SaltFW/releases) suchen+star
 
 **Wer keinen emuNAND einsetzen will, macht hier weiter!**
 
-**B.) FBI in die Health & Safety (Sicherheitsinformationen - Dreieck) installieren:**    
+###B.) FBI in die Health & Safety (Sicherheitsinformationen - Dreieck) installieren:
 
   1. Startet die Konsole mit gedrückter `START` Taste    
   2. Geht auf `SysNAND Options` > `Miscellaneous` > `Health&Safety Dump`    
@@ -48,7 +48,7 @@ Alternative [SalfFW](https://github.com/RShadowhand/SaltFW/releases) suchen+star
   9. Wer einen emuNAND hat, injected die Datei ebenfalls da rein    
      (`B > B > B > EmuNAND Options > Miscellaneous > Health&Safety Injekt`)    
 
-**C.) Aufräumen der unbenötigten Daten:**
+###C.) Aufräumen der unbenötigten Daten:
 
 **Wichtig**, es müssen auf den PC der Inhalt vom `files9` Ordner               
 und die `otp.bin` aus dem `A9LH` Ordner gesichert werden. Diese                  
@@ -64,7 +64,7 @@ Alles ausser folgendes löschen auf der Spielkonsole:
 Der Inhalt vom `files9` Ordner kann geleert werden ausser               
 die Datei `aeskeydb.bin` (wird für diverse Software benötigt).     
 
-**D.) Die Konsole updaten:** (Luma3DS confen!)
+###D.) Die Konsole updaten: (Luma3DS confen!)
 
 Je nach dem ein emu oder sysNAND vewendet wird, muss                   
 das Update in dem jeweiligen NAND gemacht werden zum               
