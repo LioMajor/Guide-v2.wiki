@@ -1,4 +1,4 @@
-**DECRYPT9WIP:**
+###DECRYPT9WIP:
 ```no-highlight
 XORpad Generator Options      - Erstellen von XORpads zum entschlüsseln
  - NCCH Padgen                - XORpads für Spiele erstellen
@@ -55,7 +55,7 @@ Gamecart Dumper Options
  - Dump Cart to CIA           - Aus einer Spielekarte eine CIA erstellen
  - Dump Private Header        - Der Private Header wird gedumpt
 ```
-**EMUNAND9:**
+###EMUNAND9:
 ```no-highlight
 Complete EmuNAND Setup        - Ersteinrichtung falls noch keine Partition
                                 für den EmuNAND (Gateway nutzt diesen) in
@@ -85,7 +85,7 @@ EmuNAND Manager Options...    - Eine Partition muss bereits vorhanden sein dafü
  - Convert EmuNAND -> RedNAND - Aus den EmuNAND ein RedNAND machen
  - Convert RedNAND -> EmuNAND - Aus den RedNAND ein EmuNAND machen
 ```
-**OTPHelper:**
+###OTPHelper:
 ```no-highlight
 One Click Setup               - Eine Komplettlösung zum unbrick/validieren/einsetzen als SysNAND
 Unbrick FW 2.1 EmuNAND        - Den downgegradeten EmuNAND für new3DS umrechnen auf old3DS Verschlüsselung
@@ -98,7 +98,7 @@ NAND XORpads...               - XORpads erstellen für FAT16 / FAT16 mit old3DS 
 ```
 Nur in der ARM (ARM11 / 9 .BIN) Version gibt es die Dump Funktion für OTP&OTP0x108.BIN!
 
-**GodMode9:**    
+###GodMode9:    
 
 ![GODMODE9](http://abload.de/img/snap0008gjjs.jpg)    
 Das ist ein einfacher Dateibrowser der erlaubt direkt    
