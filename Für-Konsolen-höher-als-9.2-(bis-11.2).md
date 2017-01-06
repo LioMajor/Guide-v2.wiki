@@ -18,5 +18,5 @@
 5. Startet SafeHax              
 6. Es sollte sich jetzt Decrypt9 öffnen, wenn nicht, versucht es erneut!                
               
-Weiter geht es mit Punkt 2: [Part 2 (Downgrade & A9LH) - Der Downgrade](https://github.com/liomajor/Guide-v2/wiki/Part-2-%28Downgrade%20&%20A9LH%29)                
+Weiter geht es mit Punkt 2: [Part 2 (Downgrade & A9LH) - Der Downgrade](https://github.com/LioMajor/Guide-v2/wiki/Part-2-%28Downgrade-%26-A9LH%29/_edit#der-downgrade)                
 
