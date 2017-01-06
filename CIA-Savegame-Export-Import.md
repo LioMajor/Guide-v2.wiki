@@ -3,7 +3,7 @@
 Export: ExtData > TitleID Low (000400[00001870](http://3dsdb.com/)​00) > Y > A > A    
 Import: SD > DATUMUHRZEIT > A > A > A    
     
-Dateien liegen damm im FILER Ordner auf der Speicherkarte.    
+Dateien liegen dann im FILER Ordner auf der Speicherkarte.    
     
 **FBI 2.x:**    
     
