@@ -10,8 +10,8 @@
 * Das Netzteil eurer Konsole    
 * Eine Speicherkarte mit mindestens 5 GB freien Speicher                   
   Es wird empfohlen mindestens eine ***leere*** frisch formatierte                    
-  8 GB Speicherkarte zu verwenden (max. 32 GB SD***HC***) um Fehler beim                
-  arbeiten mit dem NAND zu vermeiden!                     
+  8 GB Speicherkarte zu verwenden (max. 32 GB SD***HC***) um Fehler                 
+  beim arbeiten mit dem NAND zu vermeiden!                     
 * Eine Möglichkeit den Hombebrew Launcher zu starten    
 [INTERNET](http://yls8.mtheall.com/3dsbrowserhax.php)/[Cubic Ninja](https://smealum.github.io/ninjhax2/)/[Ocarina of Time](https://github.com/yellows8/oot3dhax/releases)/Sky3DS/[Homebrew Launcher](http://smealum.github.io/3ds/)/[SoundHax](http://soundhax.com/)    
 * Das A9LH/OTP Pack - M: [MD5 - A23504D3BC0464E01EB5BC15A8F41EA3](https://mega.nz/#!bNkBkB7B!VDS7TKhrxAkFbTzy5luHyUvzaVSGtVPX90e__iXmXrQ)    
