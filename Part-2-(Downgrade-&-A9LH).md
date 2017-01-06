@@ -35,6 +35,7 @@ Eine OTP.BIN wird in dem Vorgang ***nur*** auf Firmware 2.1 erstellt!
    Eine `OTP.BIN` wird jetzt im Ordner A9LH während man auf FW 2.1 ist erstellt.              
    Es darf sich ***KEINE*** fremde OTP.BIN dabei auf der Speicherkarte befinden!                  
 3. Haltet die `X` Taste und schaltet die Konsole ein um `Hourglass9` zu starten    
+   Sollte die Konsole nicht booten wollen, entfernt vorher den `Nintendo3DS` Ordner!
 4. Wählt `SysNAND Backup/Restore > SysNAND Restore **(keep A9LH)**` und stellt euer Backup   
    (Die Sicherheitskopie von eurem originalen NAND vor A9LH Installation) wieder her.
 
