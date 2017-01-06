@@ -1,7 +1,7 @@
 **ACHTUNG!!!** Es ist wichtig das bevor hier weiter gemacht    
 wird eine Internetverbindung möglich und eingeschaltet ist.    
 
-**Der Downgrade:**
+###Der Downgrade:
 
 1. Führt `HBL` aus und startet `Decrypt9`          
    (Sollte D9 einen Blackscreen anzeigen, wartet ca. 30 Sekunden, sollte dann     
@@ -15,7 +15,9 @@ wird eine Internetverbindung möglich und eingeschaltet ist.
 6. Wenn er fertig ist, entfernt die Speicherkarte und startet die Konsole neu    
    (Die Speicherkarte kann eingesteckt werden nach dem booten.)    
 
-**arm9loaderhax installieren: (OTP.BIN wird erstellt)**
+***Die Konsole befindet sich ab jetzt auf Firmware 2.1***
+
+###arm9loaderhax installieren: (OTP.BIN wird erstellt)
 
 >LASST NIEMALS BEI FIRMWARE 2.1 BIS A9LH INSTALLIERT WURDE DIE    
 KONSOLE IN DEN SCHLAFMODUS GEHEN, DIES KANN DIESE BRICKEN     
@@ -35,6 +37,13 @@ Eine OTP.BIN wird in dem Vorgang ***nur*** auf Firmware 2.1 erstellt!
 3. Haltet die `X` Taste und schaltet die Konsole ein um `Hourglass9` zu starten    
 4. Wählt `SysNAND Backup/Restore > SysNAND Restore **(keep A9LH)**` und stellt euer Backup   
    (Die Sicherheitskopie von eurem originalen NAND vor A9LH Installation) wieder her.
+
+###Es ist normal das auf 2.1 mit A9LH:
+
+1. Die Konsole nicht in die 2/3DS Software bootet           
+2. Ohne Speicherkarte die Konsole sich abschaltet        
+
+Im Abschluss wird die Konsole ge-updated mit man diese mit A9LH + CFW booten kann!
 
 Es ist besonders wichtig das die Daten die erstellt wurden gesichert werden,    
 dies betrifft den `files9` Ordner und die `otp.bin` im `a9lh` Ordner auf der    
