@@ -43,6 +43,8 @@ Eine OTP.BIN wird in dem Vorgang ***nur*** auf Firmware 2.1 erstellt!
 
 1. Die Konsole nicht in die 2/3DS Software bootet           
 2. Ohne Speicherkarte die Konsole sich abschaltet        
+3. Mit Firmware Versions fremden Nintendo3DS Ordner            
+   ein starten der Konsole fehlschlägt (entfernen!)           
 
 Im Abschluss wird die Konsole ge-updated mit man diese mit A9LH + CFW booten kann!
 
