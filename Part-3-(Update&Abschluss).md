@@ -123,9 +123,10 @@ Sicherheitsinformationen aktualisiert. GGF. erneut installieren!
 
 ##Die Installation ist somit abgeschlossen
 
-Es wird bei A9LH immer als erstes **bootctr9.bin**    
-geladen. Die `bootctr9.ini` gehört zu `bootctr9.ini`    
-und `ctr.cfg` zu `CTR BootManager`.    
+Es wird bei A9LH immer als erstes **bootctr9.bin** geladen.         
+
+Die `bootctr9.ini` gehört zu `BootCTR` und `ctr.cfg` zu `CTR BootManager`.                   
+BootCTR entscheidet was gebootet werden soll und CTR ist das Auswahlmenü.                 
 
 A9LH hat eine 100% Bootrate! Jetzt könnt Ihr CIA Spiele installieren und spielen.    
 
@@ -147,10 +148,10 @@ soll, dreht sich die Funktion zum für Einschalten und L.
 
 Alle Erklärungen und Features zu `Luma3DS` gibt es hier: [Luma3DS](http://gbatemp.net/threads/411110/)
 
-Für Gateway Nutzer:       
+###Für Gateway Nutzer:       
 
 Wenn Ihr wollt das Gateway immer als erstes ladet, könnt ihr die            
-Default Einstellung in der Config vom BootManager ändern/tauschen.           
+Default Einstellung in der Config von BootCTR ändern/tauschen.           
 
 Bevor ein Update des emuNAND's gemacht wird, sichert euch die alte Version       
 falls die neue inkompatibel ist, und/oder prüft die Gateway Webseite ob eine           
