@@ -81,7 +81,7 @@ Verwendung mit emu/redNAND:
   5. Nach dem der emu/red NAND gestartet hat, updated diesen    
      durch die Systemeinstellungen auf die neueste Version    
 
-Verwendung mit sysNAND:             
+Verwendung mit sysNAND: (Es wird kein emuNAND genutzt)             
 
   1. Macht wie bei emu/redNAND Punkt 1-3          
   2. Setzt ZUSÄTZLICH `(X) Autoboot Sysnand`
