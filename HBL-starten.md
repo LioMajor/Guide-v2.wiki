@@ -14,6 +14,8 @@ verwendet eure bevorzugte Methode diesen zu starten.
     D.h. die .m4a und otherapp.bin liegen im Hauptverzeichnis!)                             
 3. Zum öffnen von Homebrew Launcher die Soundapp starten und die m4a            
    abspielen von der Speicherkarte. (<3 nedwill 2016)   
+
+Für FW 9.2 und 11.2 liegt bereits SoundHax mit im Pack dabei!)            
  
 **Mit Browser:** ist mit BrowserHax möglich
 
