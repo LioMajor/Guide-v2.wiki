@@ -39,6 +39,7 @@ Alternative [SalfFW](https://github.com/RShadowhand/SaltFW/releases) suchen+star
   4. Drückt `B` und dann `SELECT` zum unmounten der Speicherkarte   
   5. Kopiert die `hs.app` aus dem `files9` Ordner auf den PC    
      nach `Tools\Universal-Inject-Generator\input`    
+     (Eine aktuelle FBI.CIA kann immer von hier bezogen werden: [FBI](https://github.com/Steveice10/FBI/releases))            
   6. Führt die `go.bat` aus und kopiert die erstellte    
      `FBI_inject_with_banner.app` in den `files9` Ordner    
      auf der Speicherkarte    
