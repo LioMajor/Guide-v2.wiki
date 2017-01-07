@@ -1,10 +1,13 @@
 **Stellt sicher das eine Internetverbindung möglich ist bevor Ihr startet!**
 
-**Was wird benötigt?**
+**Was wird benötigt?** 
 - Die aktuelle Version von [Decrypt9Wip](https://github.com/d0k3/Decrypt9WIP/releases/latest/)          
 - Eine aktuelle Version von [SafeHax+FastHax](https://gbatemp.net/attachments/safehax-zip.74069/)              
   (Die [alte Version](https://gbatemp.net/attachments/safehax-fasthax-cb6a1bc-zip.73592/) hatte eine eingelegte Spielekarte benötigt, diese startet auch ohne)          
 - Die [Voraussetzungen](https://github.com/liomajor/Guide-v2/wiki/Voraussetzung) müssen eingehalten werden             
+
+Im OTP-Pack ist eine Version bereits enthalten, Version            
+abhängig vom Zeitstempel der Erstellung des Packs!        
 
 **Anleitung:**
 
