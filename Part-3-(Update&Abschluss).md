@@ -10,8 +10,8 @@ Alternative [SalfFW](https://github.com/RShadowhand/SaltFW/releases) suchen+star
   2. Um den Abschluss zu machen, müsst Ihr euch entscheiden ob ein emuNAND             
      eingesetzt werden soll oder nicht. Wer eine Gateway Karte nutzt, muss einen             
      emuNAND erstellen! Wer keinen emuNAND will, kann Punkt B überspringen.           
-  3. FBI einsetzen in Health&Safety mit Spiele installiert werden können etc.             
-  4. Die Konsole updaten            
+  3. Die Konsole updaten            
+  4. FBI einsetzen in Health&Safety mit Spiele installiert werden können etc.             
 
 ###A.) Aufräumen der unbenötigten Daten:
 
@@ -61,31 +61,7 @@ Wer Gateway nicht nutzt, kann den `GW Ordner` löschen.
   5. Schaltet die Konsole aus und kopiert die Dateien   
      vom PC zurück auf die Speicherkarte    
 
-###C.) FBI in die Health & Safety installieren:
-
-  1. Startet die Konsole mit gedrückter `START` Taste    
-  2. Geht auf `SysNAND Options` > `Miscellaneous` > `Health&Safety Dump`    
-  3. Speichert die `hs.app` durch drücken der `A` Taste   
-  4. Drückt `B` und dann `SELECT` zum unmounten der Speicherkarte   
-  5. Kopiert die `hs.app` aus dem `files9` Ordner auf den PC    
-     nach `Tools\Universal-Inject-Generator\input`    
-     (Eine aktuelle FBI.CIA kann immer von hier bezogen werden: [FBI](https://github.com/Steveice10/FBI/releases))            
-  6. Führt die `go.bat` aus und kopiert die erstellte    
-     `FBI_inject_with_banner.app` in den `files9` Ordner    
-     auf der Speicherkarte    
-  7. Legt die Speicherkarte wieder in die Konsole und drückt `B`    
-  8. Injected mit `Health&Safety Inject` die `FBI_inject_with_banner.app`   
-     in den SysNAND. (Hoch / Runter zur Auswahl der Datei)
-  9. Wer einen emuNAND hat, injected die Datei ebenfalls da rein    
-     (`B > B > B > EmuNAND Options > Miscellaneous > Health&Safety Injekt`)    
-
-Ist das abgeschlossen, wurden die Sicherheitsinformationen (Dreieck) mit FBI getauscht.
-
-Sichert euch die `hs.app`!!! sollte ein FBI Update bestehen, könnt Ihr              
-mit der aktuellen FBI.CIA eine neue `FBI_inject_with_banner.app`                  
-erzeugen und installieren wie hier erklärt.         
-
-###D.) Die Konsole updaten: (Luma3DS confen!)
+###C.) Die Konsole updaten: (Luma3DS confen!)
 
 Je nach dem ein emu oder sysNAND vewendet wird, muss                   
 das Update in dem jeweiligen NAND gemacht werden zum               
@@ -117,6 +93,30 @@ Verwendung mit sysNAND:
 man noch auf ***FW 2.1*** ist! Wer keine aktuellere Firmware oder Backup davon               
 besitzt, kann mit `9.2.0-20E_ctrtransfer` jeweils für 2/old3DS oder new3DS                
 den sysNAND auf FW 9.2 bringen genauso wie beim Downgrade erklärt.          
+
+###D.) FBI in die Health & Safety installieren:
+
+  1. Startet die Konsole mit gedrückter `START` Taste    
+  2. Geht auf `SysNAND Options` > `Miscellaneous` > `Health&Safety Dump`    
+  3. Speichert die `hs.app` durch drücken der `A` Taste   
+  4. Drückt `B` und dann `SELECT` zum unmounten der Speicherkarte   
+  5. Kopiert die `hs.app` aus dem `files9` Ordner auf den PC    
+     nach `Tools\Universal-Inject-Generator\input`    
+     (Eine aktuelle FBI.CIA kann immer von hier bezogen werden: [FBI](https://github.com/Steveice10/FBI/releases))            
+  6. Führt die `go.bat` aus und kopiert die erstellte    
+     `FBI_inject_with_banner.app` in den `files9` Ordner    
+     auf der Speicherkarte    
+  7. Legt die Speicherkarte wieder in die Konsole und drückt `B`    
+  8. Injected mit `Health&Safety Inject` die `FBI_inject_with_banner.app`   
+     in den SysNAND. (Hoch / Runter zur Auswahl der Datei)
+  9. Wer einen emuNAND hat, injected die Datei ebenfalls da rein    
+     (`B > B > B > EmuNAND Options > Miscellaneous > Health&Safety Injekt`)    
+
+Ist das abgeschlossen, wurden die Sicherheitsinformationen (Dreieck) mit FBI getauscht.
+
+Sichert euch die `hs.app`!!! sollte ein FBI Update bestehen, könnt Ihr              
+mit der aktuellen FBI.CIA eine neue `FBI_inject_with_banner.app`                  
+erzeugen und installieren wie hier erklärt.         
 
 ##Die Installation ist somit abgeschlossen
 
