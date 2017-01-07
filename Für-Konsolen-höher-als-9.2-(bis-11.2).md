@@ -4,7 +4,7 @@
 - Die aktuelle Version von [Decrypt9Wip](https://github.com/d0k3/Decrypt9WIP/releases/latest/)          
 - Eine aktuelle Version von [SafeHax+FastHax](https://gbatemp.net/attachments/safehax-fasthax-cb6a1bc-zip.73592/)              
 - Irgendeine 3DS/NDS etc. Spielkarte wegen aktuellen Bug in SafeHax               
-  Sky3DS ist inkompatibel, aber eine X beliebige NDS Flashkare funktioniert                               
+  Sky3DS ist inkompatibel, aber eine X beliebige NDS Flashkarte funktioniert                               
 - Die [Voraussetzungen](https://github.com/liomajor/Guide-v2/wiki/Voraussetzung) müssen eingehalten werden             
 
 **Anleitung:**
