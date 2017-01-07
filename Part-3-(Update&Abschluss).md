@@ -6,14 +6,32 @@ Alternative [SalfFW](https://github.com/RShadowhand/SaltFW/releases) suchen+star
 
 ##Was noch gemacht werden muss:           
 
-  1. Um den Abschluss zu machen, müsst Ihr euch entscheiden ob ein emuNAND             
+  1. Die Speicherkarte aufräumen (nicht benötigtes löschen)              
+  2. Um den Abschluss zu machen, müsst Ihr euch entscheiden ob ein emuNAND             
      eingesetzt werden soll oder nicht. Wer eine Gateway Karte nutzt, muss einen             
-     emuNAND erstellen! Wer keinen emuNAND will, macht weiter bei Punkt B.           
-  2. FBI einsetzen in Health&Safety mit Spiele installiert werden können etc.             
-  3. Die Speicherkarte aufräumen (nicht benötigtes löschen)              
+     emuNAND erstellen! Wer keinen emuNAND will, kann Punkt B überspringen.           
+  3. FBI einsetzen in Health&Safety mit Spiele installiert werden können etc.             
   4. Die Konsole updaten            
 
-###A.) emuNAND erstellen (z.B. für Gateway Nutzer):            
+###A.) Aufräumen der unbenötigten Daten:
+
+**Wichtig**, es müssen auf den PC der Inhalt vom `files9` Ordner               
+und die `otp.bin` aus dem `A9LH` Ordner gesichert werden. Diese                  
+Dateien dürft Ihr niemals verlieren!!!                 
+
+Alles ausser folgendes löschen auf der Spielkonsole:
+  * a9lh Ordner
+  * CIA Ordner
+  * files9 Ordner
+  * luma Ordner
+  * Launcher.dat (Wer keine Gateway nutzt, kann diese löschen)             
+
+Der Inhalt vom `files9` Ordner kann geleert werden ausser               
+die Datei `aeskeydb.bin` (wird für diverse Software benötigt).     
+
+###B.) emuNAND erstellen (z.B. für Gateway Nutzer):            
+
+**Wer keinen emuNAND einsetzen will, kann diesen Punkt überspringen!**
 
   1. Sichert den Inhalt der Speicherkarte auf den PC          
   2. Startet die Konsole mit gedrückter `SELECT` Taste    
@@ -29,9 +47,7 @@ Alternative [SalfFW](https://github.com/RShadowhand/SaltFW/releases) suchen+star
   5. Schaltet die Konsole aus und kopiert die Dateien   
      vom PC zurück auf die Speicherkarte    
 
-**Wer keinen emuNAND einsetzen will, macht hier weiter!**
-
-###B.) FBI in die Health & Safety installieren:
+###C.) FBI in die Health & Safety installieren:
 
   1. Startet die Konsole mit gedrückter `START` Taste    
   2. Geht auf `SysNAND Options` > `Miscellaneous` > `Health&Safety Dump`    
@@ -50,22 +66,6 @@ Alternative [SalfFW](https://github.com/RShadowhand/SaltFW/releases) suchen+star
      (`B > B > B > EmuNAND Options > Miscellaneous > Health&Safety Injekt`)    
 
 Ist das abgeschlossen, wurden die Sicherheitsinformationen (Dreieck) mit FBI getauscht.
-
-###C.) Aufräumen der unbenötigten Daten:
-
-**Wichtig**, es müssen auf den PC der Inhalt vom `files9` Ordner               
-und die `otp.bin` aus dem `A9LH` Ordner gesichert werden. Diese                  
-Dateien dürft Ihr niemals verlieren!!!                 
-
-Alles ausser folgendes löschen auf der Spielkonsole:
-  * a9lh Ordner
-  * CIA Ordner
-  * files9 Ordner
-  * luma Ordner
-  * Launcher.dat (Wer keine Gateway nutzt, kann diese löschen)             
-
-Der Inhalt vom `files9` Ordner kann geleert werden ausser               
-die Datei `aeskeydb.bin` (wird für diverse Software benötigt).     
 
 ###D.) Die Konsole updaten: (Luma3DS confen!)
 
@@ -124,7 +124,7 @@ Alle Erklärungen und Features zu `Luma3DS` gibt es hier: [Luma3DS](http://gbate
 Für Gateway Nutzer:       
 
 Wenn Ihr wollt das Gateway immer als erstes ladet, könnt ihr die            
-Default einstellung in der Config vom BootManager ändern/tauschen.           
+Default Einstellung in der Config vom BootManager ändern/tauschen.           
 
 Bevor ein Update des emuNAND's gemacht wird, sichert euch die alte Version       
 falls die neue inkompatibel ist, und/oder prüft die Gateway Webseite ob eine           
