@@ -15,19 +15,33 @@ Alternative [SalfFW](https://github.com/RShadowhand/SaltFW/releases) suchen+star
 
 ###A.) Aufräumen der unbenötigten Daten:
 
-**Wichtig**, es müssen auf den PC der Inhalt vom `files9` Ordner               
-und die `otp.bin` aus dem `A9LH` Ordner gesichert werden. Diese                  
+**Wichtig**, es müssen auf den PC der Inhalt von `files9` und               
+die `otp.bin` aus dem `A9LH` Ordner gesichert werden. Diese                  
 Dateien dürft Ihr niemals verlieren!!!                 
+
+Wer die Tools aus dem `CIA Ordner` nicht benötigt, kann diesen entfernen.
 
 Alles ausser folgendes löschen auf der Spielkonsole:
   * a9lh Ordner
-  * CIA Ordner
   * files9 Ordner
   * luma Ordner
   * Launcher.dat (Wer keine Gateway nutzt, kann diese löschen)             
 
-Der Inhalt vom `files9` Ordner kann geleert werden ausser               
-die Datei `aeskeydb.bin` (wird für diverse Software benötigt).     
+Der Inhalt vom `files9` Ordner kann geleert werden wenn ein Backup              
+gemacht wurde ausser `aeskeydb.bin` (wird für diverse Software benötigt).
+
+Aus dem a9lh Ordner kann entfernt werden:
+  * firm0.bin
+  * firm0_100.bin
+  * firm1.bin
+  * payload_stage1.bin
+  * payload_stage1.bin.sha
+  * payload_stage2.bin
+  * payload_stage2.bin.sha
+  * secret_sector.bin
+  * OTP.BIN (nur wenn ein Backup besteht!)
+
+Wer Gateway nicht nutzt, kann den `GW Ordner` löschen.     
 
 ###B.) emuNAND erstellen (z.B. für Gateway Nutzer):            
 
