@@ -6,7 +6,7 @@
 
 ###3DS ROM über die Konsole zu CIA konvertieren:            
 
-Es wird alles was sich im files9 Ordner wird konvertiert, **doppelter Speicherplatz** wird                   
+Alles was sich im files9 Ordner befindet wird konvertiert. **Doppelter Speicherplatz** wird                   
 benötigt zum erstellen der Dateien! Die neue Datei heist dann <name>.3ds.cia im files9 Ordner.              
 
 1. Kopiert eure .3DS Spieldatei nach `SPEICHERKARTE:/files9`          
