@@ -9,6 +9,7 @@ wird eine Internetverbindung möglich und eingeschaltet ist.
 2. Nach dem `Decrypt9` gestartet ist, geht auf `SysNAND Options`,    
    `CTRNAND Transfer`, und dann `Auto CTRNAND Transfer`    
 3. `2.1.0-4E_ctrtransfer_o3ds.bin` ist vorausgewählt, drückt `A` zur Auswahl    
+   (2.1.0 ist für alle 2/(n)3DS gleich, da OTP.BIN nur dort erstellt werden kann!)             
 4. Erstellt wenn er fragt das `NANDmin.bin` Backup mit `A`
 5. Wartet bis der ctrtransfer 2.1.0 eingespielt wurde    
    (Das kan einiges an Zeit dauern - SHA Prüfung und diverse Fixes!)    
