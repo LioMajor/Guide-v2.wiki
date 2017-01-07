@@ -52,4 +52,4 @@ Speicherkarte!!!
 
 **Sichert JETZT die Daten an einen sicheren Ort!**
 
-Weiter geht es mit: [Part 3 - Update & Abschluss](https://github.com/LioMajor/Guide-v2/wiki/Part-3-%28Update&Abschluss%29)    
+Weiter geht es mit: [Part 3 - Update & Abschluss](https://github.com/LioMajor/Guide-v2/wiki/Part-3-%28Update&Abschluss%29)     
