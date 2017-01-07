@@ -17,7 +17,7 @@ verwendet eure bevorzugte Methode diesen zu starten.
    Dazu die Hinweise bestätigen wenn die Soundapp zum ersten mal               
    gestartet wird, nach kurzen einlesen auf SD klicken zur Auswahl.                 
 
-Für FW 9.2 und 11.2 liegt bereits SoundHax im Pack dabei!)            
+Für FW 9.2 und 11.2 liegt bereits SoundHax im Pack dabei!            
  
 **Mit Browser:** ist mit BrowserHax möglich
 
