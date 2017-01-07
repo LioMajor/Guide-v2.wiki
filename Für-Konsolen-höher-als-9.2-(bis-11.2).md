@@ -17,9 +17,10 @@
 4. Startet HBL mit SoundHax wie hier beschrieben: [HBL starten](https://github.com/liomajor/Guide-v2/wiki/HBL-starten)                    
    (Speicherkarte muss sich nach kopieren benötigter Dateien in der Konsole befinden)                 
 5. Startet SafeHax              
-6. Es sollte sich jetzt Decrypt9 öffnen. Sollte bei FW 9.2 Decrypt9 nicht automaitsch starten,           
-   kehrt mit der `START` Taste zurück in HBL und führt es dort manuell aus. Sollte Decrypt9        
-   nicht laden nach 30 Sekunden, startet die Konsole neu und versucht es nochmal.           
+6. Es sollte sich jetzt Decrypt9 öffnen. Sollte Decrypt9 nicht automatisch nach bis             
+   zu 30 Sekunden erscheinen, startet die Konsole neu und versucht es nochmal.           
+   Hängt Decryp9 bei `Initialiazing SD...`, versucht eine andere Speicherkarte         
+   wenn formatieren mit 32/64 KB Clustersize nicht hilft.
                  
 Weiter geht es mit Punkt 2: [Part 2 (Downgrade & A9LH) - Der Downgrade](https://github.com/liomajor/Guide-v2/wiki/Part-2-(Downgrade%20&%20A9LH)#der-downgrade)                
 
