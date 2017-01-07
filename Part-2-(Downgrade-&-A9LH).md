@@ -17,6 +17,8 @@ wird eine Internetverbindung möglich und eingeschaltet ist.
 
 ***Die Konsole befindet sich ab jetzt auf Firmware 2.1***
 
+**WICHTIG:** Niemals auf FW 2.1 das System formatieren!
+
 ###arm9loaderhax installieren: (OTP.BIN wird erstellt)
 
 >LASST NIEMALS BEI FIRMWARE 2.1 BIS A9LH INSTALLIERT WURDE DIE    
