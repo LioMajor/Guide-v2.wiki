@@ -1,3 +1,10 @@
+###GitHub aktuelle Releases:          
+1. [Decrypt9Wip](https://github.com/d0k3/Decrypt9WIP/releases)               
+2. [Hourglass9](https://github.com/d0k3/Hourglass9/releases)               
+3. [emuNAND9](https://github.com/d0k3/EmuNAND9/releases)                 
+4. [GodMode9](https://github.com/d0k3/GodMode9/releases)                
+5. [FBI](https://github.com/Steveice10/FBI/releases)            
+
 ###DECRYPT9WIP:
 ```no-highlight
 XORpad Generator Options      - Erstellen von XORpads zum entschlüsseln
@@ -117,9 +124,3 @@ Als Sicherheitsfunktion müssen Sys oder EmuNAND erst dafür entsperrt werden.
 Die Tools sind in der Entwicklung von d0k3 und können jederzeit verändert werden. Dies soll    
 euch lediglich einen Überblick der Grundfunktionen bringen und das verwenden erleichtern.    
 
-###GitHub aktuelle Releases:          
-1. [Decrypt9Wip](https://github.com/d0k3/Decrypt9WIP/releases)               
-2. [Hourglass9](https://github.com/d0k3/Hourglass9/releases)               
-3. [emuNAND9](https://github.com/d0k3/EmuNAND9/releases)                 
-4. [GodMode9](https://github.com/d0k3/GodMode9/releases)                
-5. [FBI](https://github.com/Steveice10/FBI/releases)            
