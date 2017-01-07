@@ -116,8 +116,7 @@ Verwendung mit sysNAND:
 **Hinweis:** Ein Update online über Nintendo darf nicht gemacht werden wenn              
 man noch auf ***FW 2.1*** ist! Wer keine aktuellere Firmware oder Backup davon               
 besitzt, kann mit `9.2.0-20E_ctrtransfer` jeweils für 2/old3DS oder new3DS                
-für den sysNAND auf FW 9.2 wechseln und dann eine aktuellere Firmware                    
-einspielen.                  
+den sysNAND auf FW 9.2 bringen genauso wie beim Downgrade erklärt.          
 
 ##Die Installation ist somit abgeschlossen
 
