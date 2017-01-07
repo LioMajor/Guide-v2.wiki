@@ -81,6 +81,10 @@ Wer Gateway nicht nutzt, kann den `GW Ordner` löschen.
 
 Ist das abgeschlossen, wurden die Sicherheitsinformationen (Dreieck) mit FBI getauscht.
 
+Sichert euch die `hs.app`!!! sollte ein FBI Update bestehen, könnt Ihr              
+mit der aktuellen FBI.CIA eine neue `FBI_inject_with_banner.app`                  
+erzeugen und installieren wie hier erklärt.         
+
 ###D.) Die Konsole updaten: (Luma3DS confen!)
 
 Je nach dem ein emu oder sysNAND vewendet wird, muss                   
