@@ -116,11 +116,10 @@ Ist das abgeschlossen, wurden die Sicherheitsinformationen (Dreieck) mit FBI get
 
 Sichert euch die `hs.app`!!! sollte ein FBI Update bestehen, könnt Ihr              
 mit der aktuellen FBI.CIA eine neue `FBI_inject_with_banner.app`                  
-erzeugen und installieren wie hier erklärt.        
+erzeugen.                  
 
-Eine neue Firmware kann FBI wieder entfernen wenn das Update                        
-die Sicherheitsinformationen aktualisiert. GGF. wie hier erklärt FBI            
-erneut installieren!               
+Eine neue Firmware kann FBI wieder entfernen wenn das Update die                        
+Sicherheitsinformationen aktualisiert. GGF. erneut installieren!               
 
 ##Die Installation ist somit abgeschlossen
 
