@@ -2,9 +2,8 @@
 
 **Was wird benötigt?**
 - Die aktuelle Version von [Decrypt9Wip](https://github.com/d0k3/Decrypt9WIP/releases/latest/)          
-- Eine aktuelle Version von [SafeHax+FastHax](https://gbatemp.net/attachments/safehax-fasthax-cb6a1bc-zip.73592/)              
-- Irgendeine 3DS/NDS etc. Spielkarte wegen aktuellen Bug in SafeHax               
-  Sky3DS ist inkompatibel, aber eine X beliebige NDS Flashkarte funktioniert                               
+- Eine aktuelle Version von [SafeHax+FastHax](https://gbatemp.net/attachments/safehax-zip.74069/)              
+  (Die [alte Version](https://gbatemp.net/attachments/safehax-fasthax-cb6a1bc-zip.73592/) hatte eine eingelegte Spielekarte benötigt, diese startet auch ohne)          
 - Die [Voraussetzungen](https://github.com/liomajor/Guide-v2/wiki/Voraussetzung) müssen eingehalten werden             
 
 **Anleitung:**
@@ -13,11 +12,10 @@
    `safehax-fasthax zip` in das Hauptverzeichnis.                             
 2. Überschreibt die bestehende `arm9.bin` mit der aktuellen `Decrypt9WIP.bin`                    
    (Aktuelle [Decrypt9WIP.bin](https://github.com/d0k3/Decrypt9WIP/releases/latest/) umbenannt als arm9.bin) auf der Speicherkarte.
-3. Legt eine X belibige Spielkarte in die Konsole ein              
-4. Startet HBL mit SoundHax wie hier beschrieben: [HBL starten](https://github.com/liomajor/Guide-v2/wiki/HBL-starten)                    
+3. Startet HBL mit SoundHax wie hier beschrieben: [HBL starten](https://github.com/liomajor/Guide-v2/wiki/HBL-starten)                    
    (Speicherkarte muss sich nach kopieren benötigter Dateien in der Konsole befinden)                 
-5. Startet SafeHax              
-6. Es sollte sich jetzt Decrypt9 öffnen. Sollte Decrypt9 nicht automatisch nach bis             
+4. Startet SafeHax              
+5. Es sollte sich jetzt Decrypt9 öffnen. Sollte Decrypt9 nicht automatisch nach bis             
    zu 30 Sekunden erscheinen, startet die Konsole neu und versucht es nochmal.           
    Hängt Decryp9 bei `Initialiazing SD...`, versucht eine andere Speicherkarte         
    wenn formatieren mit 32/64 KB Clustersize nicht hilft.
