@@ -9,6 +9,7 @@
     (maximal bis Firmware 11.2 - 9.2 empfohlen)                 
 * Das Netzteil eurer Konsole    
 * Eine Speicherkarte mit mindestens 5 GB freien Speicher                   
+  (Bei einem new3DS kann der Platz sonst zu knapp werden)           
   Es wird empfohlen mindestens eine ***leere*** frisch formatierte                    
   8 GB Speicherkarte zu verwenden (max. 32 GB SD***HC***) um Fehler                 
   beim arbeiten mit dem NAND zu vermeiden!                     
