@@ -22,6 +22,9 @@ eine aktuellere Version existieren, könnt Ihr die derzeitige überschreiben.
    zu 30 Sekunden erscheint, startet die Konsole neu und versucht es nochmal.           
    Hängt Decryp9 bei `Initialiazing SD...`, versucht eine andere Speicherkarte         
    wenn formatieren mit 32/64 KB Clustersize nicht hilft.        
+   
+   Bei dem eine aktuelle FastHax + SafeHax nicht funktionieren will, kann an dessen            
+   Stelle versuchen direkt `SafeFast` zu starten.               
 
 Weiter geht es mit Punkt 2: [Part 2 (Downgrade & A9LH) - Der Downgrade](https://github.com/liomajor/Guide-v2/wiki/Part-2-(Downgrade%20&%20A9LH)#der-downgrade)                
 
