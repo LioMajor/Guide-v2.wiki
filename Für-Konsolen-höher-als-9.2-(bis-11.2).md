@@ -18,8 +18,8 @@ eine aktuellere Version existieren, könnt Ihr die derzeitige überschreiben.
 3. Startet FastHax und kehrt mit `START` zu HBL zurück
 4. Wenn FastHax funktioniert hat startet SafeHax (wenn nicht, startet die Konsole neu)              
    SafeHax lädt dann aus dem Hauptverzeichnis (Decrypt9) safehaxpayload.bin.                  
-5. Es sollte sich jetzt Decrypt9 öffnen. Sollte Decrypt9 nicht automatisch nach bis             
-   zu 30 Sekunden erscheinen, startet die Konsole neu und versucht es nochmal.           
+5. Es sollte sich jetzt Decrypt9 öffnen. Wenn Decrypt9 nicht automatisch bis nach             
+   zu 30 Sekunden erscheint, startet die Konsole neu und versucht es nochmal.           
    Hängt Decryp9 bei `Initialiazing SD...`, versucht eine andere Speicherkarte         
    wenn formatieren mit 32/64 KB Clustersize nicht hilft.
           
