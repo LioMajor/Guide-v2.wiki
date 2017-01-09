@@ -4,7 +4,6 @@
 - Die aktuelle Version von [Decrypt9Wip](https://github.com/d0k3/Decrypt9WIP/releases/latest/)          
 - Eine aktuelle Version von [FastHax](https://github.com/nedwill/fasthax/releases)              
 - Eine aktuelle Version von [SafeHax](https://github.com/TiniVi/safehax/releases)              
-  (Die [alte (kombinierte) Version](https://gbatemp.net/attachments/safehax-zip.74069/)
 - Die [Voraussetzungen](https://github.com/liomajor/Guide-v2/wiki/Voraussetzung) müssen eingehalten werden             
 
 Im OTP-Pack ist eine Version bereits enthalten, Version            
