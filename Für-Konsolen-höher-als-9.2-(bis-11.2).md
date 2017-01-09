@@ -17,7 +17,7 @@ eine aktuellere Version existieren, könnt Ihr die derzeitige überschreiben.
    (Die Speicherkarte muss sich nach kopieren benötigter Dateien in der Konsole befinden)                 
 3. Startet FastHax und kehrt zum Homebrew Channel zurück                
 4. Wenn FastHax funktioniert hat startet SafeHax (wenn nicht, startet die Konsole neu)              
-   SafeHax startet aus dem Hauptverzeichnis (Decrypt9) safehaxpayload.bin.                  
+   SafeHax lädt dann aus dem Hauptverzeichnis (Decrypt9) safehaxpayload.bin.                  
 5. Es sollte sich jetzt Decrypt9 öffnen. Sollte Decrypt9 nicht automatisch nach bis             
    zu 30 Sekunden erscheinen, startet die Konsole neu und versucht es nochmal.           
    Hängt Decryp9 bei `Initialiazing SD...`, versucht eine andere Speicherkarte         
