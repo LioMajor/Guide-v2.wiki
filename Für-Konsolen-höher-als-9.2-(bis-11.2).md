@@ -15,7 +15,7 @@ eine aktuellere Version existieren, könnt Ihr die derzeitige überschreiben.
     im Pack vorliegt: `safehax.3dsx` nach `3ds\safehax` & `fasthax.3dsx` nach `3ds\fasthax`                             
 2. Startet HBL mit SoundHax wie hier beschrieben: [HBL starten](https://github.com/liomajor/Guide-v2/wiki/HBL-starten)                    
    (Die Speicherkarte muss sich nach kopieren benötigter Dateien in der Konsole befinden)                 
-3. Startet FastHax und kehrt zum Homebrew Channel zurück                
+3. Startet FastHax und kehrt mit `START` zu HBL zurück
 4. Wenn FastHax funktioniert hat startet SafeHax (wenn nicht, startet die Konsole neu)              
    SafeHax lädt dann aus dem Hauptverzeichnis (Decrypt9) safehaxpayload.bin.                  
 5. Es sollte sich jetzt Decrypt9 öffnen. Sollte Decrypt9 nicht automatisch nach bis             
