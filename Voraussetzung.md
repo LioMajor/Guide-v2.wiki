@@ -25,6 +25,10 @@
 **Lieber ein Backup zuviel als keins, Ihr entscheided selbst                
 wie wichtig euch eure Daten oder die Spielkonsole sind/ist!!**           
 
+Um Dateiendungen im Windows richtig dargestellt zu bekommen,              
+muss dies erst aktiviert werden, ansonsten können Fehler beim                  
+umbenennen von Dateien stattfinden!                 
+
 **WICHTIG**    
 
 Wenn alles richtig gemacht wird, gibt es keinen Datenverlust.      
