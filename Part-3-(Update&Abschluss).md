@@ -153,6 +153,9 @@ Alle Erklärungen und Features zu `Luma3DS` gibt es hier: [Luma3DS](http://gbate
 Wenn Ihr wollt das Gateway immer als erstes ladet, könnt ihr die            
 Default Einstellung in der Config von BootCTR ändern/tauschen.           
 
+Dazu `a9lh/bootmanager/bootctr9.ini` editieren                   
+und `[DEFAULT]` mit `[KEY_Y]` untereinander tauschen.                       
+
 Bevor ein Update des emuNAND's gemacht wird, sichert euch die alte Version       
 falls die neue inkompatibel ist, und/oder prüft die Gateway Webseite ob eine           
 neue Launcher.DAT verfügbar ist.           
