@@ -8,5 +8,6 @@ einfachsten Weg.
 .3ds  ist untauglich für CFW, kann aber umgewandelt werden nach .cia
 .dat  wird über einen mset Exploit aufgerufen
 ```
-Wer .3DSX verwenden will, kann sich dafür HBL offline installieren. Die boot.3dsx ist    
-das Menü von dem Homebrew Launcher (liegt im Hauptverzeichnis, siehe OTP-Pack).
+Wer .3DSX verwenden will, kann passend zu seiner Firmware SoundHax verwenden.            
+Ettliches ist bei a9lh nicht mehr kompatibel wenn man es dort ausführen will,             
+es gibt normal eine arm9 Binary oder eine CIA Umsetzung für die Tools.            
