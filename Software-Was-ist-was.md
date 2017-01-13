@@ -9,5 +9,5 @@ einfachsten Weg.
 .dat  wird über einen mset Exploit aufgerufen
 ```
 Wer .3DSX verwenden will, kann passend zu seiner Firmware SoundHax verwenden.            
-Ettliches ist bei a9lh nicht mehr kompatibel wenn man es dort ausführen will,             
-es gibt normal eine arm9 Binary oder eine CIA Umsetzung für die Tools.            
+Ettliches ist bei a9lh nicht mehr kompatibel wenn man es dort ausführen will, es gibt            
+normal eine arm9 Binary oder eine CIA Umsetzung für die Tools.            
