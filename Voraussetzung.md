@@ -25,6 +25,9 @@
 **Lieber ein Backup zuviel als keins, Ihr entscheided selbst                
 wie wichtig euch eure Daten oder die Spielkonsole sind/ist!!**           
 
+Das gilt für die Speicherkarte oder wenn Ihr decrypt9 aufrufen             
+könnt um ein Backup eures sysNANDS zu erstellen!          
+
 Um Dateiendungen im Windows richtig dargestellt zu bekommen,              
 muss dies erst aktiviert werden, ansonsten können Fehler beim                  
 umbenennen von Dateien stattfinden!                 
