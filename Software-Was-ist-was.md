@@ -11,3 +11,8 @@ einfachsten Weg.
 Wer .3DSX verwenden will, kann passend zu seiner Firmware SoundHax verwenden.            
 Ettliches ist bei a9lh nicht mehr kompatibel wenn man es dort ausführen will, es gibt            
 normal eine arm9 Binary oder eine CIA Umsetzung für die Tools.            
+
+Es ist damit zu rechnen das HBL künftig den Support verlieren wird auf höherer Firmware,          
+wer unbedingt nach A9LH Installation HBL benötigt, sollte diesen im sysNAND z.B. mit 9.2                
+benutzen. Wenn Luma3DS hier nur einen roten Bildschirm anzeigt, kann man es mit [saltFW](https://github.com/RShadowhand/SaltFW/releases)                 
+probieren.
