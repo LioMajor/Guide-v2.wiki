@@ -1,7 +1,7 @@
 **ACHTUNG!!!** Es ist wichtig das bevor hier weiter gemacht    
 wird eine Internetverbindung möglich und eingeschaltet ist.    
 
-###Der Downgrade:
+###A.) Der Downgrade:
 
 1. Führt `HBL` aus und startet `Decrypt9`          
    (Sollte D9 einen Blackscreen anzeigen, wartet ca. 30 Sekunden, sollte dann     
@@ -20,7 +20,7 @@ wird eine Internetverbindung möglich und eingeschaltet ist.
 
 **WICHTIG:** Niemals auf FW 2.1 das System formatieren!
 
-###arm9loaderhax installieren: (OTP.BIN wird erstellt)
+###B.) arm9loaderhax installieren: (OTP.BIN wird erstellt)
 
 >LASST NIEMALS BEI FIRMWARE 2.1 BIS A9LH INSTALLIERT WURDE DIE    
 KONSOLE IN DEN SCHLAFMODUS GEHEN, DIES KANN DIESE BRICKEN     
