@@ -15,7 +15,7 @@
   beim arbeiten mit dem NAND zu vermeiden!                     
 * Eine Möglichkeit den Hombebrew Launcher zu starten    
 [INTERNET](http://yls8.mtheall.com/3dsbrowserhax.php)/[Cubic Ninja](https://smealum.github.io/ninjhax2/)/[Ocarina of Time](https://github.com/yellows8/oot3dhax/releases)/Sky3DS/[Homebrew Launcher](http://smealum.github.io/3ds/)/[SoundHax](http://soundhax.com/)    
-* Das A9LH/OTP Pack - 3.1: [MD5 - F44C8306584E2DF4ACAF814D2A920C22](https://mega.nz/#!fVdWAJKL!5kYOyXyK_-QXa5dgwOlhVyANjodW3HSZcicTYI-N6hM)    
+* Das A9LH/OTP Pack - 3.11: [MD5 - 11D7ECB09FC12BEFB0F9D5FDFCE98BCF](https://mega.nz/#!CNsRzRwI!otoGCuVKr9CGrk5SKlhnICG1_cki7TDXiQnUGR_D7PU)    
   (Es wird zum entpacken eine aktuelle RAR5 benötigt)               
 * Falls notwendig, [Decrypt9](https://github.com/d0k3/Decrypt9WIP/releases) aktualisieren            
 * Optional: [HardwareMod](https://boerse.to/thema/diskussionsthread-native_firm-3ds-downgrade-fuer-10-6-auf-9-2-via-hardmod-sd-karte.2177190/)    
