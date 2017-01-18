@@ -21,6 +21,7 @@ Wer **Gateway** einsetzen möche, bitte die aktuellste Launcher.DAT verwenden.
 * Decrypt9 / emuNAND9 und diverse andere Tools beim einschalten (a9lh basierend)
 * NTR kann direkt nachgeladen werden (bis FIRM 11.2)    
 * FIRM0/1 Schutz durch Luma3DS    
+* Die Konsole kann Software aller Regionen abspielen      
 * UVM.    
 
 _Ohne eingelegte Speicherkarte und bootctr9.bin in a9lh/bootmanager_    
