@@ -3,10 +3,11 @@ mit z.B. [GuiFormat](http://www.ridgecrop.demon.co.uk/index.htm?guiformat.htm) (
 
 1. Über eine in der Konsole funktionierende Speicherkarte emuNAND9 starten
 2. Zum auswerfen der bisherigen Speicherkarte die `SELECT` Taste drücken
-3. Die neue leere zu formatierende Speicherkarte einlegen
+3. Die **neue** zu formatierende Speicherkarte einlegen
 4. `Zurück in das Hauptmenü > SD Format Options... > Format SD`                           
 (Wenn notwendig kann ein emuNAND gleich mit eingesetzt werden.)          
-- Die Software hat jetzt die Speicherkarte passend formatiert -
+
+emuNAND9 hat jetzt die Speicherkarte passend formatiert!      
 
 Keine Gewährleistung das grössere Speicherkarten dauerhaft funktionieren in der Konsole,             
 es ist ratsam seine Spielstände als Kopie mit z.B. SaveDataFiler oder JKSM zu sichern. Falls              
