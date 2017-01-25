@@ -1,5 +1,5 @@
-Nintendo supported offiziell nur 32 GB SDHC, grössere SD***X***C können durchaus funktionieren wenn                 
-mit z.B. [GuiFormat](http://www.ridgecrop.demon.co.uk/index.htm?guiformat.htm) (PC - 32/64KB Clustersize) oder über emuNAND9 (Konsole) diese formatiert wird.        
+Nintendo supported offiziell nur 32 GB SDHC, grössere SD***X***C können durchaus funktionieren          
+wenn mit z.B. [GuiFormat](http://www.ridgecrop.demon.co.uk/index.htm?guiformat.htm) (32/64KB Clustersize) oder über emuNAND9 formatiert wird.        
 
 1. Über eine in der Konsole funktionierende Speicherkarte emuNAND9 starten
 2. Zum auswerfen der bisherigen Speicherkarte die `SELECT` Taste drücken
@@ -16,3 +16,7 @@ eine Speicherkarte Ihren Dienst verweigert, muss ggf. eine Formatierung gemacht 
 Spielstände in einem unverschlüsselten Format (durch SDF/JKSM) lassen sich           
 später wieder importieren oder können auf einer anderen Konsole eingesetzt          
 werden (Unverschlüsselte Spielstände haben keine Konsolenbindung!).           
+
+Mehrere Speicherkarten können verwendet werden, wenn mindestens die notwendigen         
+Dateien zum Betrieb der Konsole vorhanden sind. Z.B. Mehrere Benutzer die sich eine             
+Konsole teilen und die selben Spiele spielen.            
