@@ -19,6 +19,7 @@
 [Software - Was ist was?](https://github.com/liomajor/Guide-v2/wiki/Software-Was-ist-was)    
 [NAND voneinander trennen](https://github.com/liomajor/Guide-v2/wiki/NAND-Trennen)    
 [Software Installieren](https://github.com/liomajor/Guide-v2/wiki/Software-Installation)    
+[Speicherkarte formatieren](https://github.com/LioMajor/Guide-v2/wiki/Speicherkarte-formatieren)        
 [Speicherkarte Clonen](https://github.com/liomajor/Guide-v2/wiki/Speicherkarte-Clonen)    
 [Spiel konvertieren](https://github.com/liomajor/Guide-v2/wiki/Spiel-Konvertieren)    
 [Luma3DS Updaten](https://github.com/liomajor/Guide-v2/wiki/Luma3DS-Updaten)        
