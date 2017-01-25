@@ -12,5 +12,6 @@ Keine Gewährleistung das grössere Speicherkarten dauerhaft funktionieren in de
 es ist ratsam seine Spielstände als Kopie mit z.B. SaveDataFiler oder JKSM zu sichern. Falls              
 eine Speicherkarte Ihren Dienst verweigert, muss ggf. eine Formatierung gemacht werden!         
 
-Spielstände in einem unverschlüsselten Format (durch SDF/JKSM) lassen sich später problemlos wieder     
-importieren oder können auf einer anderen Konsole eingesetzt werden (Keine Konsolenbindung!).           
+Spielstände in einem unverschlüsselten Format (durch SDF/JKSM) lassen sich           
+später wieder importieren oder können auf einer anderen Konsole eingesetzt          
+werden (Unverschlüsselte Spielstände haben keine Konsolenbindung!).           
