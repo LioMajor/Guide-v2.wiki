@@ -12,7 +12,7 @@ wird eine Internetverbindung möglich und eingeschaltet ist.
    (2.1.0 ist für alle 2/(n)3DS gleich, da OTP.BIN nur dort erstellt werden kann!)             
 4. Erstellt wenn er fragt das `NANDmin.bin` Backup mit `A`
 5. Wartet bis der ctrtransfer 2.1.0 eingespielt wurde    
-   (Das kan einiges an Zeit dauern - SHA Prüfung und diverse Fixes!)    
+   (Das kann einiges an Zeit dauern - SHA Prüfung und diverse Fixes!)    
 6. Wenn er fertig ist, entfernt die Speicherkarte und startet die Konsole neu    
    (Die Speicherkarte kann eingesteckt werden nach dem booten.)    
 
