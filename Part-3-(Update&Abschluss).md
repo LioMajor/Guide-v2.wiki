@@ -130,7 +130,7 @@ BootCTR entscheidet was gebootet werden soll und CTR ist das Auswahlmenü.
 
 A9LH hat eine 100% Bootrate! Jetzt könnt Ihr CIA Spiele installieren und spielen.    
 
-**Vordefinierte Tastenbelegung (halten beim einschalten):**
+###Vordefinierte Tastenbelegung (halten beim einschalten):
 ```
 Einschalten = Luma3DS (emuNAND)
 L           = Luma3DS (sysNAND)
