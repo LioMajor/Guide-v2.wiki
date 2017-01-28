@@ -41,7 +41,7 @@ Eine OTP.BIN wird in dem Vorgang ***nur*** auf Firmware 2.1 erstellt!
    Sollte die Konsole hängen bleiben, entfernt vorher den `Nintendo3DS` Ordner!
 4. Wählt `SysNAND Backup/Restore > SysNAND Restore (keep A9LH)` und stellt euer Backup   
    (Die Sicherheitskopie von eurem originalen NAND vor A9LH Installation) wieder her.              
-   ***Es darf unter keinen Umstand von 2.1 die Konsolen geupdated werden über dessen
+   ***Es darf unter keinen Umstand von 2.1 die Konsolen geupdated werden über dessen             
    System!!!*** Das würde die Konsole bricken > HardwareMod notwendig zum beheben!!!         
 
 ###Es ist normal das auf 2.1 mit A9LH:
