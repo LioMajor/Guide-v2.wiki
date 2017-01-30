@@ -1,3 +1,7 @@
+Decrypt9 lässt sich ohne A9LH über den Homebrew Launcher starten,           
+oder wer bereits A9LH hat, kann Decrypt9Wip.bin direkt ausführen.            
+z.B. über einen BootManager wie hier im Tutorial verwendet wird!             
+
 ###Spielkarte über die Konsole zu CIA konvertieren:
 
 1. Aktuelle [Hourglass9](https://github.com/d0k3/Hourglass9/releases) oder [Decrypt9](https://github.com/d0k3/Decrypt9WIP/releases) starten           
