@@ -86,7 +86,7 @@ Verwendung mit sysNAND: (Es wird kein emuNAND genutzt)
   1. Macht wie bei emu/redNAND Punkt 1-3          
   2. Setzt ZUSÄTZLICH `(X) Autoboot Sysnand`
   3. Drückt die `START` Taste zum speichern und starten     
-  4. Nach dem der emu/red NAND gestartet hat, updated diesen    
+  4. Nach dem die Konsole gestartet hat, updated diese    
      durch die Systemeinstellungen auf die neueste Version              
 
 **Hinweis:** Ein Update online über Nintendo darf nicht gemacht werden wenn              
