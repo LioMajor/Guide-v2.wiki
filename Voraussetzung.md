@@ -1,6 +1,6 @@
 ###Voraussetzung:               
 * Einen 2/(n)3DS(xl) bis maximal FW 11.2 (***EUR***)    
-  - Ist dein old/new3DS höher als 9.2 (bis aktuell 11.2)          
+  - Ist dein 2/(n)3DS(xl) höher als 9.2 (bis aktuell 11.2)          
     kannst du [Safe+FastHax](https://github.com/LioMajor/Guide-v2/wiki/F%C3%BCr-Konsolen-h%C3%B6her-als-9.2-%28bis-11.2%29) benutzen um A9LH zu installieren                         
     ohne einen HardwareMod/FIRM Downgrade machen zu müssen!
 
