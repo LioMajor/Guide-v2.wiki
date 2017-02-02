@@ -4,7 +4,7 @@ wird eine Internetverbindung möglich und eingeschaltet ist.
 ###A.) Der Downgrade:
 
 1. Führt `HBL` aus und startet `Decrypt9`          
-   Ist dein old3DS auf FW 4.0-4.5 kannst du ohne HBL Decryp9         
+   Ist dein old3DS auf FW 4.0-4.5 kannst du ohne HBL Decrypt9         
    starten über: `https://dukesrg.github.io/?Decrypt9WIP.dat`                 
    (Sollte D9 einen Blackscreen anzeigen, wartet ca. 30 Sekunden, sollte dann     
    D9 nicht geladen haben, startet die Konsole neu und probiert es erneut.)     
