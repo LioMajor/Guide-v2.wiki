@@ -1,6 +1,10 @@
 **ACHTUNG!!!** Es ist wichtig das bevor hier weiter gemacht    
 wird eine Internetverbindung möglich und eingeschaltet ist.    
 
+Im Tutorial wird nicht jedesmal beschrieben wie Ihr in den             
+Homebrew Launcher kommt. Wenn der [HBL](https://github.com/liomajor/Guide-v2/wiki/HBL-starten) erwähnt wird,                  
+verwendet eure bevorzugte Methode diesen zu starten.                
+
 ###A.) Der Downgrade:
 
 1. Startet `Decrypt9`            
