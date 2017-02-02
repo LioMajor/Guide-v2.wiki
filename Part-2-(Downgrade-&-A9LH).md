@@ -3,7 +3,7 @@ wird eine Internetverbindung möglich und eingeschaltet ist.
 
 ###A.) Der Downgrade:
 
-1. Ist deine Konsole auf FW 9.0-9.2, startet `HBL` und öffnet `Decrypt9`          
+1. Ist deine Konsole auf FW 9.0-9.2, startet [HBL](https://github.com/liomajor/Guide-v2/wiki/HBL-starten) und öffnet `Decrypt9`          
    Ist deine Konsole über FW 9.2, siehe hier: [Für Firmware 9.3 - 11.2](https://github.com/LioMajor/Guide-v2/wiki/F%C3%BCr-Konsolen-h%C3%B6her-als-9.2-%28bis-11.2%29)                 
    Ist dein old3DS auf FW 4.0-4.5 kannst du ohne HBL Decrypt9         
    starten über: `https://dukesrg.github.io/?Decrypt9WIP.dat`                 
