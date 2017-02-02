@@ -1,8 +1,6 @@
 **ACHTUNG!!!** Es ist wichtig das bevor hier weiter gemacht    
 wird eine Internetverbindung möglich und eingeschaltet ist.    
 
-Stellt sicher das eure Konsole aufgeladen ist (ggf. aufladen)!                
-
 ###A.) Der Downgrade:
 
 1. Führt `HBL` aus und startet `Decrypt9`          
