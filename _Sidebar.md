@@ -13,7 +13,7 @@
 
 >[Part 3 - Update & Abschluss](https://github.com/liomajor/Guide-v2/wiki/Part-3-(Update&Abschluss))    
 
-[Für Konsolen FW 9.3 - 11.2](https://github.com/LioMajor/Guide-v2/wiki/F%C3%BCr-Konsolen-h%C3%B6her-als-9.2-%28bis-11.2%29)  
+[Für Firmware 9.3 - 11.2](https://github.com/LioMajor/Guide-v2/wiki/F%C3%BCr-Konsolen-h%C3%B6her-als-9.2-%28bis-11.2%29)  
 
 [Der Alltagsgebrauch](https://github.com/liomajor/Guide-v2/wiki/Alltagsgebrauch)    
 [Software - Was ist was?](https://github.com/liomajor/Guide-v2/wiki/Software-Was-ist-was)    
