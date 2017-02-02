@@ -4,13 +4,13 @@
     kannst du [Safe+FastHax](https://github.com/LioMajor/Guide-v2/wiki/F%C3%BCr-Konsolen-h%C3%B6her-als-9.2-%28bis-11.2%29) benutzen um A9LH zu installieren                         
     ohne einen HardwareMod/FIRM Downgrade machen zu müssen!
 
-  - Hat dein old3DS Firmware 4.0-4.5 kannst du folgende                     
-    Url zum starten von Decrypt9 verwenden:                   
+  - Hat dein old3DS Firmware 4.0-4.5 kannst du folgende Url zum                     
+    starten von Decrypt9 verwenden wenn der Browser funktioniert:                   
     `https://dukesrg.github.io/?Decrypt9WIP.dat`                  
 
-  - Ist dein 2/old3DS niedriger als Firmware 9.0, kannst du                       
-    mit einem Spiel updaten zum einsetzen von SoundHax etc.,                  
-    siehe `3dsdb.com` für Details zur mitgelieferten Firmware                
+  - Ist dein 2/old3DS niedriger als Firmware 9.0, kannst du mit einem                       
+    Spiel updaten zum einsetzen von SoundHax etc. ohne Browser.                  
+    Siehe `3dsdb.com` für Details zur mitgelieferten Firmware im Spiel.                
     (maximal bis Firmware 11.2 - 9.2 empfohlen)                 
 
 * Das Netzteil eurer Konsole    
