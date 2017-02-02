@@ -1,26 +1,34 @@
-**Voraussetzung:**    
+###Voraussetzung:               
 * Einen 2/(n)3DS(xl) bis maximal FW 11.2 (***EUR***)    
   - Ist dein old/new3DS höher als 9.2 (bis aktuell 11.2)          
     kannst du [Safe+FastHax](https://github.com/LioMajor/Guide-v2/wiki/F%C3%BCr-Konsolen-h%C3%B6her-als-9.2-%28bis-11.2%29) benutzen um A9LH zu installieren                         
     ohne einen HardwareMod/FIRM Downgrade machen zu müssen!
+
   - Hat dein old3DS Firmware 4.0-4.5 kannst du folgende                     
     Url zum starten von Decrypt9 verwenden:                   
     `https://dukesrg.github.io/?Decrypt9WIP.dat`                  
+
   - Ist dein 2/old3DS niedriger als Firmware 9.0, kannst du                       
     mit einem Spiel updaten zum einsetzen von SoundHax etc.,                  
     siehe `3dsdb.com` für Details zur mitgelieferten Firmware                
     (maximal bis Firmware 11.2 - 9.2 empfohlen)                 
+
 * Das Netzteil eurer Konsole    
+
 * Eine Speicherkarte mit mindestens 5 GB freien Speicher                   
   (Bei einem new3DS kann der Platz sonst zu knapp werden)           
   Es wird empfohlen mindestens eine ***leere*** frisch formatierte                    
   8 GB Speicherkarte zu verwenden (max. 32 GB SD***HC***) um Fehler                 
   beim arbeiten mit dem NAND zu vermeiden!                     
+
 * Eine Möglichkeit den Hombebrew Launcher zu starten    
 [INTERNET](http://yls8.mtheall.com/3dsbrowserhax.php)/[Cubic Ninja](https://smealum.github.io/ninjhax2/)/[Ocarina of Time](https://github.com/yellows8/oot3dhax/releases)/Sky3DS/[Homebrew Launcher](http://smealum.github.io/3ds/)/[SoundHax](http://soundhax.com/)    
+
 * Das A9LH/OTP Pack - 3.11: [MD5 - 11D7ECB09FC12BEFB0F9D5FDFCE98BCF](https://mega.nz/#!CNsRzRwI!otoGCuVKr9CGrk5SKlhnICG1_cki7TDXiQnUGR_D7PU)    
   (Es wird zum entpacken eine aktuelle RAR5 benötigt)               
+
 * Falls notwendig, [Decrypt9](https://github.com/d0k3/Decrypt9WIP/releases) aktualisieren            
+
 * Optional: [HardwareMod](https://boerse.to/thema/diskussionsthread-native_firm-3ds-downgrade-fuer-10-6-auf-9-2-via-hardmod-sd-karte.2177190/)    
 
 **Hinweis:**    
