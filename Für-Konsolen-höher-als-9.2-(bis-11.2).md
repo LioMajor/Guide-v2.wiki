@@ -11,7 +11,7 @@ eine aktuellere Version existieren, könnt Ihr die derzeitige überschreiben.
 
 **Anleitung:**
 
-1. Nach dem Ihr [Part 1 - Vorbereitungen](https://github.com/liomajor/Guide-v2/wiki/Part-1-(Vorbereitung)) erfüllt habt, kopiert wenn eine neuere Version als               
+1. Nach dem Ihr [Part 1 - Vorbereitungen](https://github.com/liomajor/Guide-v2/wiki/Part-1-(Vorbereitung)) erfüllt habt, kopiert ***wenn*** eine neuere Version als               
     im Pack vorliegt: `safehax.3dsx` nach `3ds\safehax` & `fasthax.3dsx` nach `3ds\fasthax`                             
 2. Startet HBL mit SoundHax wie hier beschrieben: [HBL starten](https://github.com/liomajor/Guide-v2/wiki/HBL-starten)                    
    (Die Speicherkarte muss sich nach kopieren benötigter Dateien in der Konsole befinden)                 
