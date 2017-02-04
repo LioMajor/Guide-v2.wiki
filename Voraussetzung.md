@@ -24,6 +24,8 @@
 * Eine Möglichkeit den Hombebrew Launcher zu starten    
 [INTERNET](http://yls8.mtheall.com/3dsbrowserhax.php)/[Cubic Ninja](https://smealum.github.io/ninjhax2/)/[Ocarina of Time](https://github.com/yellows8/oot3dhax/releases)/Sky3DS/[Homebrew Launcher](http://smealum.github.io/3ds/)/[SoundHax](http://soundhax.com/)    
 
+* Internet muss konfiguriert und einsatzbereit sein
+
 * Das A9LH/OTP Pack - 3.11: [MD5 - 11D7ECB09FC12BEFB0F9D5FDFCE98BCF](https://mega.nz/#!CNsRzRwI!otoGCuVKr9CGrk5SKlhnICG1_cki7TDXiQnUGR_D7PU)    
   (Es wird zum entpacken eine aktuelle RAR5 benötigt)               
 
