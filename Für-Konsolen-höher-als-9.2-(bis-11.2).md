@@ -5,6 +5,7 @@
 - Die aktuelle Version von [FastHax](https://github.com/nedwill/fasthax/releases)              
 - Die aktuelle Version von [SafeHax](https://github.com/TiniVi/safehax/releases)              
 - Die [Voraussetzungen](https://github.com/liomajor/Guide-v2/wiki/Voraussetzung) müssen eingehalten werden             
+  (Internet muss eingerichtet und eingeschaltet sein!)
 
 Es liegt bereits eine Decrypt9 / FastHax / SafeHax im Pack mit dabei, sollte                
 eine aktuellere Version existieren, könnt Ihr die derzeitige überschreiben.                
