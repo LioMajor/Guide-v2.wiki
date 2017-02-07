@@ -2,8 +2,9 @@
 
 **Nur für EUR**
 
-Will man einen emuNAND verwenden, kann dieser auf FW 11.2 geupdated werden!         
-Wer **Gateway** einsetzen möche, bitte die aktuellste Launcher.DAT verwenden.      
+Will man A9LH verwenden, kann die Konsole auf FW 11.3 geupdated werden!         
+Wer ***Gateway*** einsetzen möche, bitte die aktuellste Launcher.DAT verwenden      
+und den emuNAND maximal bis Firmware ***11.2*** updaten.           
 
 **Einleitung:** ([Beachtet die Vorraussetzungen](https://github.com/liomajor/Guide-v2/wiki/Voraussetzung)!)    
 
