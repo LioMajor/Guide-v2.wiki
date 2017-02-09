@@ -25,8 +25,8 @@ und den emuNAND maximal bis Firmware ***11.2*** updaten.
 * Die Konsole kann Software aller Regionen abspielen      
 * UVM.    
 
-_Ohne eingelegte Speicherkarte und bootctr9.bin in a9lh/bootmanager_    
-_startet die Konsole in den sysNAND mit sign abgeschaltet!!!_
+_**Ohne eingelegte Speicherkarte** und bootctr9.bin in a9lh/bootmanager_    
+_**startet die Konsole in den sysNAND mit sign abgeschaltet**!!!_
 
 **Risiken:**    
 > Sowie mit dem _sysNAND_ gearbeitet wird besteht die Chance zu bricken    
