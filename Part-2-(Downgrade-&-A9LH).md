@@ -59,7 +59,7 @@ Eine OTP.BIN wird in dem Vorgang ***nur*** auf Firmware 2.1 erstellt!
    System!!!*** Das würde die Konsole bricken > HardwareMod notwendig zum beheben!!!         
 
 Wer kein Backup hat von der Firmware bevor auf 2.1 gedowngraded wurde,               
-kann ein CTR Transfer passend für seine Konsole auf 9.2 machen <[KLICK](https://github.com/LioMajor/Guide-v2/wiki/Upgrade-CTR-Transfer-auf-9.2)>               
+kann ein CTR Transfer passend für seine Konsole auf 9.2 machen <[KLICK](https://github.com/LioMajor/Guide-v2/wiki/CTR-Transfer-auf-9.2)>               
 
 ###Es ist normal das auf 2.1 mit A9LH:
 
