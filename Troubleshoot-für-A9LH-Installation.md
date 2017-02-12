@@ -1,6 +1,6 @@
 ###SafeA9LHInstaller startet auf FW 2.1 nicht / Konsole schaltet sich ab          
 
-***Nennt den `Nintendo3DS` Ordner um oder löscht diesen!***
+***Nennt den `Nintendo3DS` Ordner um, z.B. nach n3DS***
 
 1. Ladet euch die aktuellste [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases) Version herunter                    
 2. Entpackt die Datei und benennt `arm9loaderhax.bin` um in `SafeA9LH21.bin`     
@@ -31,3 +31,4 @@ Alternativ OTPHelper:
 15. Startet die Konsole mit gedrückter `START` Taste Decrypt9               
 16. Geht auf `sysNAND Options > sysNAND Backup/Restore > NAND Restore (keep A9LH)`          
 17. Stellt eure ursprüngliche Firmware mit `NANDmin.bin` wieder her           
+18. Stellt euren `Nintendo3DS` Ordner mit den Käufen wieder her                
