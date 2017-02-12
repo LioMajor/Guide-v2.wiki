@@ -6,13 +6,13 @@ Alternative [SalfFW](https://github.com/RShadowhand/SaltFW/releases) suchen+star
 
 ##Was noch gemacht werden muss:           
 
-  1. Die Speicherkarte aufräumen (nicht benötigtes löschen)              
-  2. Um den Abschluss zu machen, müsst Ihr euch entscheiden ob ein emuNAND             
+  A. Die Speicherkarte aufräumen (nicht benötigtes löschen)              
+  B. Um den Abschluss zu machen, müsst Ihr euch entscheiden ob ein emuNAND             
      eingesetzt werden soll oder nicht. Wer eine Gateway Karte nutzt, muss einen             
      emuNAND erstellen! Wer keinen emuNAND will, kann Punkt B überspringen.           
-  3. Die Konsole updaten            
-  4. FBI einsetzen in Health&Safety mit Spiele installiert werden können etc.             
-  5. Die Konsole bootbar machen ohne Speicherkarte         
+  C. Die Konsole updaten            
+  D. FBI einsetzen in Health&Safety mit Spiele installiert werden können etc.             
+  E. Die Konsole bootbar machen ohne Speicherkarte         
 
 ###A.) Aufräumen der unbenötigten Daten:
 
