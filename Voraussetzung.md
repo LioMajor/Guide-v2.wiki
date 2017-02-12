@@ -26,7 +26,7 @@
 
 * Internet muss konfiguriert und einsatzbereit sein
 
-* Das A9LH/OTP Pack - 3.11: [MD5 - 11D7ECB09FC12BEFB0F9D5FDFCE98BCF](https://mega.nz/#!CNsRzRwI!otoGCuVKr9CGrk5SKlhnICG1_cki7TDXiQnUGR_D7PU)    
+* Das A9LH/OTP Pack - 3.12: [MD5 - 8FCF203391E5BB0EF362E914BD051CD6](uploading in progress...)    
   (Es wird zum entpacken eine aktuelle RAR5 benötigt)               
 
 * Falls notwendig, [Decrypt9](https://github.com/d0k3/Decrypt9WIP/releases) aktualisieren            
