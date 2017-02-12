@@ -20,7 +20,7 @@
 6. Löscht `2.1.0-4E_ctrtransfer_o3ds` (.bin und .sha) auf der Speicherkarte                
 7. Sichert euch eure `NANDmin.bin` auf den PC!              
 8. Kopiert aus `A9LH\Decrypt9WIP` `Decrypt9WIP.bin` in das Hauptverzeichnis                       
-9. Nennt `Decrypt9WIP.bin` um nach `Decrypt9WIP.bin`              
+9. Nennt `Decrypt9WIP.bin` um nach `SafeA9LH21.bin`              
 10. Startet Decrypt9 über `http://dukesrg.github.io/2xrsa.html?install.bin`           
 11. Macht einen CTR Transfer nach Firmware 9.2 über:              
    `sysNAND Options > CTRNAND Transfer > Auto CTRNAND Transfer`              
