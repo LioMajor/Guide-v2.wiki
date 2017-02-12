@@ -128,7 +128,7 @@ Sicherheitsinformationen aktualisiert. GGF. erneut installieren!
 3. Geht in den Pfad `SDCARD > luma` (`A` zum wechseln und `B` für zurück)               
 4. Stellt den Cursor auf luma's `arm9loaderhax.bin` und drückt `Y`               
 5. Geht mit `B` ganz zurück und wählt dann `SYSNAND CTRNAND` aus             
-6. Drückt erneut `Y` und dann `Copy path(s)`           
+6. Drückt erneut `Y` und wählt dann `Copy path(s)` aus              
 7. Bestätigt das unlocken mit `A` und gebt die verlangte Tastenfolge ein            
 8. Haltet den `R` Trigger fest und drückt `START` (Konsole schaltet sich ab)            
 9. Entfernt die Speicherkarte und schaltet die Konsole mit gedrückter `SELECT`                 
