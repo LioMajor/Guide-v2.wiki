@@ -7,7 +7,7 @@
 3. Tauscht die derzeitige ``` mit der neuen aus auf der Speicherkarte                   
 4. Versucht erneut A9LH zu aktivieren über `http://dukesrg.github.io/2xrsa.html?install.bin`
 
-Alternativ OTPHelper:
+###Alternative OTPHelper
 
 1. Ladet die aktuelle Version von [OTPHelper](https://github.com/d0k3/OTPHelper/releases) herunter          
 2. Entpackt die Datei und kopiert `arm11.bin` und `arm9.bin` auf die Speicherkarte            
