@@ -32,3 +32,9 @@ Alternativ OTPHelper:
 16. Geht auf `sysNAND Options > sysNAND Backup/Restore > NAND Restore (keep A9LH)`          
 17. Stellt eure ursprüngliche Firmware mit `NANDmin.bin` wieder her           
 18. Stellt euren `Nintendo3DS` Ordner mit den Käufen wieder her                
+
+**Hinweis:**              
+Ein CTR Transfer kennt keine bisherigen Käufe oder Spieldaten,          
+wenn diese bereits bestanden haben vor dem Start vom Tutorial,             
+muss vor dem verwenden das NAND Backup mit (keep A9LH) zurück                 
+gespielt werden!                    
