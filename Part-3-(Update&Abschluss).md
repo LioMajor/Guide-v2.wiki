@@ -12,6 +12,7 @@ Alternative [SalfFW](https://github.com/RShadowhand/SaltFW/releases) suchen+star
      emuNAND erstellen! Wer keinen emuNAND will, kann Punkt B überspringen.           
   3. Die Konsole updaten            
   4. FBI einsetzen in Health&Safety mit Spiele installiert werden können etc.             
+  5. Die Konsole bootbar machen ohne Speicherkarte         
 
 ###A.) Aufräumen der unbenötigten Daten:
 
@@ -120,6 +121,27 @@ erzeugen.
 Eine neue Firmware kann FBI wieder entfernen wenn das Update die                        
 Sicherheitsinformationen aktualisiert. GGF. erneut installieren!               
 
+###E.) Die Konsole bootbar machen ohne Speicherkarte           
+
+1. Haltet `SELECT` beim einschalten gedrückt um das Bootmenü zu öffnen                 
+2. Startet `GodMode9`            
+3. Geht in den Pfad `SDCARD > luma` (`A` zum wechseln und `B` für zurück)               
+4. Stellt den Cursor auf luma's `arm9loaderhax.bin` und drückt `Y`               
+5. Geht mit `B` ganz zurück und wählt dann `SYSNAND CTRNAND` aus             
+6. Drückt erneut `Y` und dann `Copy path(s)`           
+7. Bestätigt das unlocken mit `A` und gebt die verlangte Tastenfolge ein            
+8. Haltet den `R` Trigger fest und drückt `START` (Konsole schaltet sich ab)            
+9. Entfernt die Speicherkarte und schaltet die Konsole mit gedrückter `SELECT`                 
+   wieder Taste ein (Luma's Konfigurationsmenü öffnet sich)                                 
+10. Legt folgende Konfiguration fest:             
+    `(X) Enable game patching`          
+    `(X) Show NAND or user string in System Settings`              
+    `New 3DS CPU Clock+L2(X) (Nur bei einem new3DS!)`                  
+11. Speichert mit `START` die Einstellungen (Konsole bootet)                
+
+Die Speicherkarte kann jetzt wieder eingelegt werden,              
+und ab jetzt kann mit oder ohne die Konsole booten!             
+
 ##Die Installation ist somit abgeschlossen
 
 Es wird bei A9LH immer als erstes **bootctr9.bin** geladen.         
@@ -144,6 +166,11 @@ Luma3DS Config öffnen = Mit `SELECT` in den CTR BootManager starten,
 
 Tauscht man per Config das er immer in den sysNAND starten    
 soll, dreht sich die Funktion zum für Einschalten und L.    
+
+Wird `SELECT` beim einschalten gehalten ohne eingelegte Speicherkarte            
+öffnet sich das Konfigurations Menü für Luma3DS das im NAND abgelegt            
+wurde. Die zum NAND Luma3DS gehörige config.bin liegt in:               
+`SYSNAND CTRNAND > rw > luma`               
 
 Alle Erklärungen und Features zu `Luma3DS` gibt es hier: [Luma3DS](http://gbatemp.net/threads/411110/)
 
