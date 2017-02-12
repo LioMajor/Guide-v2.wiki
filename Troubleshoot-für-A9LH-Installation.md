@@ -1,0 +1,33 @@
+**SafeA9LHInstaller startet auf FW 2.1 nicht / Konsole schaltet sich ab**           
+
+***Nennt den `Nintendo3DS` Ordner um oder löscht diesen!***
+
+1. Ladet euch die aktuellste [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases) Version herunter                    
+2. Entpackt die Datei und benennt `arm9loaderhax.bin` um in `SafeA9LH21.bin`     
+3. Tauscht die derzeitige ``` mit der neuen aus auf der Speicherkarte                   
+4. Versucht erneut A9LH zu aktivieren über `http://dukesrg.github.io/2xrsa.html?install.bin`
+
+Alternativ OTPHelper:
+
+1. Ladet die aktuelle Version von [OTPHelper](https://github.com/d0k3/OTPHelper/releases) herunter          
+2. Entpackt die Datei und kopiert `arm11.bin` und `arm9.bin` auf die Speicherkarte            
+3. Startet OTPHelper über `http://dukesrg.github.io/2xrsa.html?arm11.bin`           
+4. Erstellt die `OTP.BIN` über OTPHelper legt diese in den `A9LH` Ordner             
+5. Kopiert aus dem `TOOLS\9.2E CTR-Transfer` Ordner die passende                   
+   `9.2.0-20E_ctrtransfer` (.bin und .sha) nach `files9` auf der Speicherkarte                
+   (n3ds = new3DS | o3ds = 2DS / old3DS | E = Europe)                      
+6. Löscht `2.1.0-4E_ctrtransfer_o3ds` (.bin und .sha) auf der Speicherkarte                
+7. Sichert euch eure `NANDmin.bin` auf den PC!              
+8. Kopiert aus `A9LH\Decrypt9WIP` `Decrypt9WIP.bin` in das Hauptverzeichnis                       
+9. Nennt `Decrypt9WIP.bin` um nach `Decrypt9WIP.bin`              
+10. Startet Decrypt9 über `http://dukesrg.github.io/2xrsa.html?install.bin`           
+11. Macht einen CTR Transfer nach Firmware 9.2 über:              
+   `sysNAND Options > CTRNAND Transfer > Auto CTRNAND Transfer`              
+   Erstellt dabei ***keine neue NANDmin.bin*** als Backup!!!            
+12. Wenn die Konsole auf Firmware 9.2 ist, startet `HBL`             
+13. Startet über HBL aus dem Menü `SafeA9LHInstaller`            
+14. Installiert mit `START` A9LH            
+    ---OPTIONAL FALLS KÄUFE ODER INSTALLATIONEN SCHON GEMACHT WURDEN---                   
+15. Startet die Konsole mit gedrückter `START` Taste Decrypt9               
+16. Geht auf `sysNAND Options > sysNAND Backup/Restore > NAND Restore (keep A9LH)`          
+17. Stellt eure ursprüngliche Firmware mit `NANDmin.bin` wieder her           
