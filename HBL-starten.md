@@ -6,12 +6,13 @@ verwendet eure bevorzugte Methode diesen zu starten.
 
 Wenn HBL mit einem schwarzen Bild hängen bleibt wenn             
 eine Homebrew gestartet wird, kann diese inkompatibel            
-sein oder ein Exploit (z.B. Safe/FastHax) hat nicht funktioniert.            
+sein, ein Programmablauf oder ein Exploit (z.B. Safe/FastHax)            
+hat nicht funktioniert.            
 
-Wenn HBL nach starten einer Homebrew mit roten Bild                
-wieder zurück im Menü landet, kann das an fehlenden                   
-Rechten des Exploits liegen, oder die Homebrew ist                  
-inkompatibel zur verwendeten Firmware.                  
+Wenn HBL nach starten einer Homebrew mit roten Bild wieder               
+zurück im Menü landet, kann das an fehlenden Rechten des                   
+Exploits liegen, oder die Homebrew ist inkompatibel zur                 
+verwendeten Firmware.                  
               
 **Offline ohne Browser:** ist mit [Soundhax](https://github.com/nedwill/soundhax) möglich (FW 9.0 - 11.2)            
 
