@@ -15,7 +15,7 @@
 1. Ladet die aktuelle Version von [OTPHelper](https://github.com/d0k3/OTPHelper/releases) herunter          
 2. Entpackt die Datei und kopiert `arm11.bin` und `arm9.bin` auf die Speicherkarte            
 3. Startet OTPHelper über `http://dukesrg.github.io/2xrsa.html?arm11.bin`           
-4. Erstellt die `OTP.BIN` über OTPHelper und legt diese in den `A9LH` Ordner             
+4. Erstellt die `OTP.BIN (0x100)` über OTPHelper und legt diese in den `A9LH` Ordner             
 5. Kopiert aus dem `TOOLS\9.2E CTR-Transfer` Ordner die passende                   
    `9.2.0-20E_ctrtransfer` (.bin und .sha) nach `files9` auf der Speicherkarte                
    (n3ds = new3DS | o3ds = 2DS / old3DS | E = Europe)                      
