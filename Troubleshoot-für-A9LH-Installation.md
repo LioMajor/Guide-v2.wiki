@@ -30,6 +30,11 @@
 12. Wenn die Konsole auf Firmware 9.2 ist, startet `HBL`             
 13. Startet über HBL aus dem Menü `SafeA9LHInstaller`            
 14. Installiert mit `START` A9LH            
+    **Hinweis:**              
+    Ein CTR Transfer kennt keine bisherigen Käufe oder Spieldaten,          
+    wenn diese bereits bestanden haben vor dem Start vom Tutorial,             
+    muss vor dem verwenden das NAND Backup mit (keep A9LH)                 
+    zurück gespielt werden!                    
     ---OPTIONAL FALLS KÄUFE ODER INSTALLATIONEN SCHON GEMACHT WURDEN---                   
 15. Startet die Konsole mit gedrückter `START` Taste Decrypt9               
 16. Geht auf `sysNAND Options > sysNAND Backup/Restore > NAND Restore (keep A9LH)`          
@@ -38,8 +43,3 @@
 
 Sowie A9LH aktiviert wurde, könnt Ihr weiter im Tutorial machen!                   
 
-**Hinweis:**              
-Ein CTR Transfer kennt keine bisherigen Käufe oder Spieldaten,          
-wenn diese bereits bestanden haben vor dem Start vom Tutorial,             
-muss vor dem verwenden das NAND Backup mit (keep A9LH) zurück                 
-gespielt werden!                    
