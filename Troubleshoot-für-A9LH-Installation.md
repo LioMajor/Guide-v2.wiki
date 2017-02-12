@@ -5,7 +5,8 @@
 1. Ladet euch die aktuellste [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases) Version herunter                    
 2. Entpackt die Datei und benennt `arm9loaderhax.bin` um in `SafeA9LH21.bin`     
 3. Tauscht die derzeitige ``` mit der neuen aus auf der Speicherkarte                   
-4. Versucht erneut A9LH zu aktivieren über `http://dukesrg.github.io/2xrsa.html?install.bin`
+4. Versucht erneut A9LH zu aktivieren über                   
+   `http://dukesrg.github.io/2xrsa.html?install.bin`
 
 ###Alternative OTPHelper
 
