@@ -19,7 +19,7 @@
 5. Kopiert aus dem `TOOLS\9.2E CTR-Transfer` Ordner die passende                   
    `9.2.0-20E_ctrtransfer` (.bin und .sha) nach `files9` auf der Speicherkarte                
    (n3ds = new3DS | o3ds = 2DS / old3DS | E = Europe)                      
-6. Löscht `2.1.0-4E_ctrtransfer_o3ds` (.bin und .sha) auf der Speicherkarte                
+6. Löscht `files9\2.1.0-4E_ctrtransfer_o3ds` (.bin und .sha) auf der Speicherkarte                
 7. Sichert euch eure `files9` `NANDmin.bin` auf den PC!              
 8. Kopiert aus `A9LH\Decrypt9WIP` `Decrypt9WIP.bin` in das Hauptverzeichnis                       
 9. Nennt `Decrypt9WIP.bin` um nach `SafeA9LH21.bin`              
