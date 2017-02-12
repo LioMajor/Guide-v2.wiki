@@ -3,7 +3,7 @@ Ladet sofern vorhanden die neue Luma3DS Version von:
 
 ###Luma3DS auf der Speicherkarte aktualisieren
 
-1. Tauscht die arm9loaderhax.bin im luma Verzeichniss mit der neuen Datei aus.
+1. Tauscht die arm9loaderhax.bin im luma Verzeichniss mit der neuen Datei aus
 
 ###Luma3DS im NAND aktualisieren
 
