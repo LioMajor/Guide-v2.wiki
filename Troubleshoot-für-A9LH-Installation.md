@@ -1,4 +1,4 @@
-**SafeA9LHInstaller startet auf FW 2.1 nicht / Konsole schaltet sich ab**           
+###SafeA9LHInstaller startet auf FW 2.1 nicht / Konsole schaltet sich ab          
 
 ***Nennt den `Nintendo3DS` Ordner um oder löscht diesen!***
 
