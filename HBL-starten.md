@@ -32,7 +32,7 @@ aktiviert sein mit man nicht versehentlich die Datei z.B. otherapp***.bin***.bin
 
 Für FW 9.2 und 11.2 liegt bereits SoundHax im Pack dabei!            
  
-**Mit Browser:** ist mit BrowserHax möglich
+**Mit Browser:** kann BrowserHax verwendet werden
 
 z.B. `http://yls8.mtheall.com/3dsbrowserhax_auto.php` aufrufen                    
                
