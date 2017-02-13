@@ -68,6 +68,7 @@ geht es hier weiter: [A9LH Installations Troubleshoot](https://github.com/LioMaj
 
 1. Die Konsole nicht in die 2/3DS Software bootet           
 2. Ohne Speicherkarte die Konsole sich abschaltet        
+3. Ohne [notwendige Dateien](https://github.com/LioMajor/Guide-v2/wiki/PWR---LED-GEHT-AUS---KONSOLE-SCHALTET-AB) die Konsole sich abschaltet                        
 
 Im Abschluss wird die Konsole ge-updated mit man diese mit A9LH + CFW booten kann!
 
