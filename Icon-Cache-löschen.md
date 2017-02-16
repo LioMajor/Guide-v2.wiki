@@ -12,6 +12,9 @@ FBI installiert wurde, macht folgendes:
 7. Nach dem die Konsole gestartet ist,
 wieder eine Theme festlegen
 
+Es wird nur die Icon Cache gelöscht für              
+den NAND den man aktuell gestartet hat!             
+
 Sollte ein Fehler auftreten, lässt sich diese
 alternativ auch so löschen:
 
