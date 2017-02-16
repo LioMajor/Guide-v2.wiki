@@ -6,8 +6,8 @@ FBI installiert wurde, macht folgendes:
 1. FBI starten
 2. Auf `Ext Save Data` gehen
 3. `0000000000000098` auswählen
-4. `Browse User Save Data`
-5. `CacheD.dat` löschen und bestätigen
+4. `Browse User Save Data` auswählen
+5. `CacheD.dat` löschen und bestätigen (ca. 5 MB)
 6. Konsole neu starten
 7. Nach dem die Konsole gestartet ist,
 wieder eine Theme festlegen
@@ -29,7 +29,7 @@ Löschen am PC:
 
 1. In folgenden Ordner gehen:                 
    `Nintendo3DS\ID1\ID2\extdata\00000000\00000098\00000000\`
-2. Löscht `00000005` mit `X` (ca. 5 MB)
+2. Löscht folgende Datei `00000005` (ca. 5 MB)
 
 ID1 & ID2 ist eine lange Zahlen und Buchstabenkette die bei               
 jedem unterschiedlich ist. Wer sys und emuNAND getrennt hat,              
