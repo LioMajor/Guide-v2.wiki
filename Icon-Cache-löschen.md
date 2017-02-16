@@ -33,4 +33,4 @@ Löschen am PC:
 
 ID1 & ID2 ist eine lange Zahlen und Buchstabenkette die bei               
 jedem unterschiedlich ist. Wer sys und emuNAND getrennt hat,              
-hat zwei verschiedene ID1.                
+hat zwei verschiedene ID1 etc.                
