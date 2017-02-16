@@ -17,14 +17,14 @@ alternativ auch so löschen:
 
 1. GodMode9 starten
 2. SDCARD auswählen mit `A`
-3. In folgenden Ordner gehen:
+3. In folgenden Ordner gehen:             
    `Nintendo3DS\ID1\ID2\extdata\00000000\00000098\00000000\`
 4. Löscht `00000005` mit `X` (ca. 5 MB)
 5. Startet die Konsole neu
 
 Löschen am PC:
 
-1. In folgenden Ordner gehen:
+1. In folgenden Ordner gehen:                 
    `Nintendo3DS\ID1\ID2\extdata\00000000\00000098\00000000\`
 2. Löscht `00000005` mit `X` (ca. 5 MB)
 
