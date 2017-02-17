@@ -24,7 +24,7 @@ Die ***alte*** Speicherkarte hat noch den 'emuNAND',
 mit 'HP USB SD FORMAT TOOL' lässt sich dieser    
 entfernen!   
 
-**WICHTIG!**
+**WICHTIG wenn man sys und emuNAND trennen will!**
 
 Beim System formatieren des 3DS wird die ID die in den Ordnernamen steckt neu ausgewürfelt.    
 Also das ->`Nintendo 3DS\ Ordner mit langer Zeichenkette \ Ordner mit langer Zeichenkette`<-    
