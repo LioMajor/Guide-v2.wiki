@@ -24,13 +24,13 @@ Definitiv nicht, entgegen einer Nightly Version zum Release wird
 Programmcode geändert, temporär gefixt, Funktionen verändert und                     
 kann schon bei dem nächsten commit wieder komplett anders sein.                     
 
-Ein Release wird in Abständen erfolgen wenn es stabil läuft, so                   
-lange bis Fehler erkannt werden oder neue Funktionen entwickelt              
-werden.              
+Ein Release wird in Abständen erfolgen wenn es stabil läuft,                   
+solange bis Fehler/Verbesserungen erkannt oder neue Funktionen                     
+entwickelt werden.              
                      
-Es empfiehlt sich nur Updates zu machen nach einer Sicherung und                     
-wenn notwendige neue Funktionen oder Bugfixes gemacht wurden. Ein                     
-Nightly kann Fehler mit einbringen und gleichzeitig andere beheben.                     
+Es empfiehlt sich nur Updates zu machen **nach einer Sicherung** wenn                
+es notwendige neue Funktionen gibt oder Bugfixes gemacht wurden. **Ein                     
+Nightly kann Fehler mit einbringen und gleichzeitig andere beheben**.                     
 
 `Resultate`
                      
