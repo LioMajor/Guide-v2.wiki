@@ -3,9 +3,15 @@
 `Ist ein Update gut oder schlecht?`              
 
 Viele gehen immer davon aus das ein Update unbeding sein muss,                     
-ob es gut ist oder nicht kommt auf den Standpunkt des Betrachters                     
-an. Ein Update ist wie eine Schachtel Pralinen, es kann gut und                     
-schlecht zu gleich sein, man weis nicht was man bekommt.                     
+ob es gut ist oder nicht kommt auf den Standpunkt des Betrachters an.                     
+Ein Update ist wie eine Schachtel Pralinen, es kann gut und schlecht                    
+zu gleich sein, man weis nicht was man bekommt.                     
+
+Leider werden Updates nie ins Detail erläutert. **Stabilität und                  
+Verbesserungen der Nutzererfahrungen ist lediglich ein               
+Platzhalter der gefixte Vuln's umschreibt**. Oft gibt es im selben                  
+Update auch Veränderungen darüber hinaus und können sehr                    
+ärgerlich sein.                      
                      
 Bei dem Nintendo ist es pflicht die Firmware für Online/Nintendo                     
 Dienste die Konsole aktuell zu halten. Bei Spielen ist es nicht                     
@@ -17,6 +23,10 @@ spielen wird lediglich die gleiche Spielversion benötigt.
 Definitiv nicht, entgegen einer Nightly Version zum Release wird                     
 Programmcode geändert, temporär gefixt, Funktionen verändert und                     
 kann schon bei dem nächsten commit wieder komplett anders sein.                     
+
+Ein Release wird in Abständen erfolgen wenn es stabil läuft, so                   
+lange bis Fehler erkannt werden oder neue Funktionen entwickelt              
+werden.              
                      
 Es empfiehlt sich nur Updates zu machen nach einer Sicherung und                     
 wenn notwendige neue Funktionen oder Bugfixes gemacht wurden. Ein                     
