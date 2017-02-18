@@ -31,4 +31,13 @@ werden.
 Es empfiehlt sich nur Updates zu machen nach einer Sicherung und                     
 wenn notwendige neue Funktionen oder Bugfixes gemacht wurden. Ein                     
 Nightly kann Fehler mit einbringen und gleichzeitig andere beheben.                     
+
+`Resultate`
                      
+Ein Update von Firmware oder Homebrew kann Einwirkungen haben auf                   
+die Funktion. Z.B. alte Luma3DS + neue Payload für HBL aufgrund               
+Firmware Update > ausbleiben der Funktion oder reduzierte Rechte.             
+
+Bei dem Update auf 11.3 wurde von Nintendo nahe zu jede bekannte                      
+Lücke geschlossen, unter anderem auch FastHax welches für 2/old3DS                 
+Performance verschlechtert (siehe Moflex Codec und diverse Spiele).                
