@@ -13,7 +13,7 @@ Platzhalter der gefixte Vuln's umschreibt**. Oft gibt es im selben
 Update auch Veränderungen darüber hinaus und können sehr                    
 ärgerlich sein.                      
                      
-Bei dem Nintendo ist es pflicht die Firmware für Online/Nintendo                     
+Bei Nintendo ist es pflicht die Firmware für Online/Nintendo                     
 Dienste die Konsole aktuell zu halten. Bei Spielen ist es nicht                     
 immer notwendig wenn man offline bleibt. Zum lokalen zusammen                     
 spielen wird lediglich die gleiche Spielversion benötigt.                     
