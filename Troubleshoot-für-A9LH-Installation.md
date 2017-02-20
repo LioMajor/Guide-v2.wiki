@@ -24,6 +24,9 @@
 8. Kopiert aus `A9LH\Decrypt9WIP` `Decrypt9WIP.bin` in das Hauptverzeichnis                       
 9. Nennt `Decrypt9WIP.bin` um nach `arm9.bin`              
 10. Startet Decrypt9 über `http://dukesrg.github.io/2xrsa.html?arm11.bin`           
+    ***Hinweis!*** Wessen NANDmin.bin ein Backup von FW 9.2 ist,                  
+    kann den CTR Transfer überspringen und dieses wiederherstellen!                      
+    Siehe Punkt 16 & 17.
 11. Macht einen CTR Transfer nach Firmware 9.2 über:              
    `sysNAND Options > CTRNAND Transfer > Auto CTRNAND Transfer`              
    Erstellt dabei ***keine neue NANDmin.bin*** als Backup!!!            
