@@ -25,6 +25,7 @@
 [Luma3DS Updaten](https://github.com/liomajor/Guide-v2/wiki/Luma3DS-Updaten)        
 [CIA Savegame Ex/Import](https://github.com/LioMajor/Guide-v2/wiki/CIA-Savegame-Export-Import)        
 [Icon Cache löschen](https://github.com/LioMajor/Guide-v2/wiki/Icon-Cache-l%C3%B6schen)                
+[Installation als CIA sichern](https://github.com/LioMajor/Guide-v2/wiki/Installation-sichern)             
 
 [OTP Info](https://github.com/liomajor/Guide-v2/wiki/OTP-Info)    
 [NAND Größen](https://github.com/liomajor/Guide-v2/wiki/NAND Größen)    
