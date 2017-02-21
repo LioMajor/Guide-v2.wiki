@@ -1,7 +1,7 @@
 ***Wie kann ich mein Original sichern für eine spätere Installation?***
 
-Wer seine gekaufte Software für eine spätere Installation                  
-sichern möchte, kann daraus einen CIA Installer erstellen.           
+Wer seine gekaufte download Software für eine spätere Installation                  
+sichern möchte, kann daraus einen CIA Installer erstellen (für z.B. FBI).           
 
 1. Startet `Decrypt9`                   
 2. `Content Decrypter Options > CIA Builder Options... > CIA Builder xxxNAND...`               
