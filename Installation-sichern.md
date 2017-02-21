@@ -7,8 +7,8 @@ sichern möchte, kann daraus einen CIA Installer erstellen.
 2. `Content Decrypter Options > CIA Builder Options... > CIA Builder xxxNAND...`               
    (Wurde in den `sys`NAND installiert oder in den `emu`NAND - jeweiligen verwenden)              
 3. Die `ID0` wird erkannt und mit den Cursortasten lässt sich jetzt anhand der `TitleID` browsen.                    
-   Die Spiele wären in `/Title` > rechts drücken > `00040000` > rechts drücken, dann die jeweilige                      
-   `TitleID LOW`. z.B. `0018f200` für `Dragon Quest VIII`                      
+   Die Spiele wären in `/Title` > rechts drücken > `00040000` > rechts drücken, dann die                      
+   jeweilige `TitleID LOW`. z.B. `0018f200` für `Dragon Quest VIII` siehe `http://3dsdb.com/`                     
 4. Mit `A` startet dann die Umwandlung in eine entschlüsselte (ohne Seed) `CIA Datei`                   
    (Startet man bereits ab 00040000, werden alle Spiele in eine CIA umgewandelt)                
    Der Vorgang dauert je nach Spiel lange, 3GB ca. 45 Minuten. Haltet also genug Akkuleistung              
