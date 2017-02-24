@@ -1,0 +1,12 @@
+Für Firmware 4.0-4.5 / 5.0 /5.1 / 6.0-6.3 / 7.0-8.1
+
+Es lässt sich Decrypt 9 über eine der folgenden URL's starten:                   
+
+`https://dukesrg.github.io/?Decrypt9WIP.dat`                                  
+`http://www.reboot.ms/3ds/load.html?Launcher.dat`                       
+`http://dukesrg.dynu.net/3ds/rop?GW17567.dat&Launcher.dat`                      
+`http://go.gateway-3ds.com/`                    
+
+Die Launcher.dat von Decrypt9 bekommt Ihr hier: [Decrypt9WIP](https://github.com/d0k3/Decrypt9/releases)              
+
+Die bestehende Launcher.dat von Gateway muss temporär dafür umbenannt werden!          
