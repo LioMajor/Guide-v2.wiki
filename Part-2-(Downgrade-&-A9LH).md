@@ -55,8 +55,9 @@ Eine OTP.BIN wird in dem Vorgang ***nur*** auf Firmware 2.1 erstellt!
    ***Es darf unter keinen Umstand von 2.1 die Konsolen geupdated werden über dessen             
    System!!!*** Das würde die Konsole bricken > HardwareMod notwendig zum beheben!!!         
 
-Wer kein Backup hat von der Firmware bevor auf 2.1 gedowngraded wurde,               
-kann ein CTR Transfer passend für seine Konsole auf 9.2 machen <[KLICK](https://github.com/LioMajor/Guide-v2/wiki/CTR-Transfer-auf-9.2)>          
+Wer kein Backup hat von der Firmware bevor auf 2.1 gedowngraded wurde                    
+oder die Firmware war kleiner als 9.X, kann ein CTR Transfer passend für                      
+seine Konsole auf 9.2 machen <[CTR Transfer auf 9.2](https://github.com/LioMajor/Guide-v2/wiki/CTR-Transfer-auf-9.2)>          
 
 Sollte SafeA9LHInstaller nicht funktionieren,           
 geht es hier weiter: [A9LH Installations Troubleshoot](https://github.com/LioMajor/Guide-v2/wiki/Troubleshoot-f%C3%BCr-A9LH-Installation)     
