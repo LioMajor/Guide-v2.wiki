@@ -1,9 +1,5 @@
 **Homebrew Launcher starten (HBL):**   
 
-Im Tutorial wird nicht jedesmal beschrieben wie Ihr in den    
-Homebrew Launcher kommt. Wenn der _HBL_ erwähnt wird,    
-verwendet eure bevorzugte Methode diesen zu starten.    
-
 Wenn HBL mit einem schwarzen Bild hängen bleibt wenn             
 eine Homebrew gestartet wird, kann diese inkompatibel            
 sein, ein Programmablauf oder ein Exploit (z.B. Safe/FastHax)            
