@@ -2,6 +2,7 @@
 * Einen 2/(n)3DS(xl) bis maximal FW 11.2 (***EUR***)    
 
 * Der Browser oder SoundHax muss funktioniern              
+  (Alternativ ein Exploitspiel zum starten von HBL)               
                
 * Das Netzteil eurer Konsole    
 
