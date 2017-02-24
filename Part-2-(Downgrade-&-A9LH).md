@@ -10,11 +10,7 @@ verwendet eure bevorzugte Methode diesen zu starten.
 1. Startet `Decrypt9`            
    - Ist deine Konsole auf FW 9.0-9.2, startet [HBL](https://github.com/liomajor/Guide-v2/wiki/HBL-starten) und öffnet `Decrypt9`          
    - Ist deine Konsole über FW 9.2, siehe hier: [Für Firmware 9.3 - 11.2](https://github.com/LioMajor/Guide-v2/wiki/F%C3%BCr-Konsolen-h%C3%B6her-als-9.2-%28bis-11.2%29)                 
-   - Ist dein old3DS auf FW 4.0-4.5 kannst du ohne HBL Decrypt9         
-     starten über `https://dukesrg.github.io/?Decrypt9WIP.dat`                 
-     wenn dein Browser funktioniert, ansonsten musst du updaten             
-     auf mindestens Firmware 9.0 bis max. 11.2! (9.2 empfohlen)             
-     z.B. mit einem Spiel der Wahl.                
+   - Ist dein old3DS auf FW 4.0-8.1 siehe hier: [Für Firmware 4.0 - 8.1](https://github.com/LioMajor/Guide-v2/wiki/F%C3%BCr-Firmware-4.0-bis-8.1)                            
 
     Sollte D9 einen Blackscreen anzeigen, wartet ca. 30 Sekunden, sollte dann     
     D9 nicht geladen haben, startet die Konsole neu und probiert es erneut.     
