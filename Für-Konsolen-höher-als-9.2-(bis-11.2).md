@@ -12,17 +12,11 @@ eine aktuellere Version existieren, könnt Ihr die derzeitige überschreiben.
 
 **Anleitung:**
 
-1. Nach dem Ihr [Part 1 - Vorbereitungen](https://github.com/liomajor/Guide-v2/wiki/Part-1-(Vorbereitung)) erfüllt habt, kopiert ***wenn*** eine neuere Version als               
-    im Pack vorliegt: `safehax.3dsx` nach `3ds\safehax` & `fasthax.3dsx` nach `3ds\fasthax`                             
-2. Startet HBL mit SoundHax wie hier beschrieben: [HBL starten](https://github.com/liomajor/Guide-v2/wiki/HBL-starten)                    
+1. Startet HBL mit SoundHax wie hier beschrieben: [HBL starten](https://github.com/liomajor/Guide-v2/wiki/HBL-starten)                    
    (Die Speicherkarte muss sich nach kopieren benötigter Dateien in der Konsole befinden)                 
-3. Startet FastHax und kehrt mit `START` zu HBL zurück
-4. Wenn FastHax funktioniert hat startet SafeHax (wenn nicht, startet die Konsole neu)              
+2. Startet FastHax und kehrt mit `START` zu HBL zurück
+3. Wenn FastHax funktioniert hat startet SafeHax (wenn nicht, startet die Konsole neu)              
    SafeHax lädt dann aus dem Hauptverzeichnis (Decrypt9) safehaxpayload.bin.                  
-5. Es sollte sich jetzt Decrypt9 öffnen. Wenn Decrypt9 nicht automatisch bis nach             
-   zu 30 Sekunden erscheint, startet die Konsole neu und versucht es nochmal.           
-   Hängt Decryp9 bei `Initialiazing SD...`, versucht eine andere Speicherkarte         
-   wenn formatieren mit 32/64 KB Clustersize nicht hilft.        
    
    Bei dem eine aktuelle FastHax + SafeHax nicht funktionieren will, kann an dessen            
    Stelle versuchen direkt `SafeFast` zu starten.               
