@@ -6,13 +6,18 @@
 
   - Hat dein old3DS Firmware 4.0-4.5 kannst du folgende Url zum                     
     starten von Decrypt9 verwenden wenn der Browser funktioniert:                   
-    `https://dukesrg.github.io/?Decrypt9WIP.dat`                  
+    `https://dukesrg.github.io/?Decrypt9WIP.dat`                                  
+    Bei Firmware 5.0/5.1/6.0-6.3/7.0-8.1 kann Decrypt9 über eine                           
+    der folgenden URLS gestartet werden:                           
+    `http://www.reboot.ms/3ds/load.html?Launcher.dat`                       
+    `http://dukesrg.dynu.net/3ds/rop?GW17567.dat&Launcher.dat`                      
+    `http://go.gateway-3ds.com/`                    
+    Die Launcher.dat von Decrypt9 bekommt Ihr hier: [Decrypt9WIP](https://github.com/d0k3/Decrypt9/releases)              
 
-  - Ist dein 2/old3DS niedriger als Firmware 9.0, kannst du mit einem                       
-    Spiel updaten zum einsetzen von SoundHax etc. ohne Browser.                  
-    Siehe `3dsdb.com` für Details zur mitgelieferten Firmware im Spiel.                
-    (maximal bis Firmware 11.2 - 9.2 empfohlen)                 
-
+   - Hat deine Konsole Firmware 9.0 oder 9.2, kannst du BrowserHax                  
+     oder SoundHax einsetzen um Decrypt9 über den Homebrew Launcher             
+     zu starten.              
+               
 * Das Netzteil eurer Konsole    
 
 * Eine Speicherkarte mit mindestens 5 GB freien Speicher                   
