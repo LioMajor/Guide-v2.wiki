@@ -1,8 +1,8 @@
 ###Voraussetzung:               
 * Einen 2/(n)3DS(xl) bis maximal FW 11.2 (***EUR***)    
 
-* Der Browser oder SoundHax muss funktioniern              
-  (Alternativ ein Exploitspiel zum starten von HBL)               
+* Ihr müsst Decrypt9 starten können                         
+  (Über Homebrew Launcher oder SoundHax)                      
                
 * Das Netzteil eurer Konsole    
 
@@ -11,9 +11,6 @@
   Es wird empfohlen mindestens eine ***leere*** frisch formatierte                    
   8 GB Speicherkarte zu verwenden (max. 32 GB SD***HC***) um Fehler                 
   beim arbeiten mit dem NAND zu vermeiden!                     
-
-* Eine Möglichkeit den Hombebrew Launcher zu starten    
-[INTERNET](http://yls8.mtheall.com/3dsbrowserhax.php)/[Cubic Ninja](https://smealum.github.io/ninjhax2/)/[Ocarina of Time](https://github.com/yellows8/oot3dhax/releases)/Sky3DS/[Homebrew Launcher](http://smealum.github.io/3ds/)/[SoundHax](http://soundhax.com/)    
 
 * Internet muss konfiguriert und einsatzbereit sein
 
