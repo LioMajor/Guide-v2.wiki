@@ -10,6 +10,6 @@ Es lässt sich Decrypt 9 über eine der folgenden URL's starten:
 Die Launcher.dat von Decrypt9 bekommt Ihr hier: [Decrypt9WIP](https://github.com/d0k3/Decrypt9/releases)              
 
 Die bestehende Launcher.dat von Gateway muss temporär dafür                    
-umbenannt bzw. ausgetauscht werden werden auf der Speicherkarte!                 
+umbenannt bzw. ausgetauscht werden auf der Speicherkarte!                 
 
 Weiter geht es mit Punkt 2: [Part 2 (Downgrade & A9LH) - Der Downgrade](https://github.com/liomajor/Guide-v2/wiki/Part-2-(Downgrade%20&%20A9LH)#der-downgrade)                
