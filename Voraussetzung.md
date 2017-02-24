@@ -1,23 +1,7 @@
 ###Voraussetzung:               
 * Einen 2/(n)3DS(xl) bis maximal FW 11.2 (***EUR***)    
-  (Funktionierender Browser oder SoundHax ab 9.X)              
-  - Ist dein 2/(n)3DS(xl) höher als 9.2 (bis aktuell 11.2)          
-    kannst du [Safe+FastHax](https://github.com/LioMajor/Guide-v2/wiki/F%C3%BCr-Konsolen-h%C3%B6her-als-9.2-%28bis-11.2%29) benutzen um A9LH zu installieren                         
-    ohne einen HardwareMod/FIRM Downgrade machen zu müssen!
 
-  - Hat dein old3DS Firmware 4.0-4.5 kannst du folgende Url zum                     
-    starten von Decrypt9 verwenden wenn der Browser funktioniert:                   
-    `https://dukesrg.github.io/?Decrypt9WIP.dat`                                  
-    Bei Firmware 5.0/5.1/6.0-6.3/7.0-8.1 kann Decrypt9 über eine                           
-    der folgenden URLS gestartet werden:                           
-    `http://www.reboot.ms/3ds/load.html?Launcher.dat`                       
-    `http://dukesrg.dynu.net/3ds/rop?GW17567.dat&Launcher.dat`                      
-    `http://go.gateway-3ds.com/`                    
-    Die Launcher.dat von Decrypt9 bekommt Ihr hier: [Decrypt9WIP](https://github.com/d0k3/Decrypt9/releases)              
-
-   - Hat deine Konsole Firmware 9.0 oder 9.2, kannst du BrowserHax                  
-     oder SoundHax einsetzen um Decrypt9 über den Homebrew Launcher             
-     zu starten.              
+* Der Browser oder SoundHax muss funktioniern              
                
 * Das Netzteil eurer Konsole    
 
