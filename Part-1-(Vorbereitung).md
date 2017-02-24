@@ -15,3 +15,5 @@ nicht richtig startet und Ihr es erneut probieren müsst.
    - Eine Theme einzustellen (es werden Daten geschrieben beim ersten öffnen)    
 2. Kopiert den Inhalt von `FUER-DIE-SPEICHERKARTE` in das Hauptverzeichnis der Speicherkarte.     
 3. Legt die Speicherkarte in eure Konsole ein   
+
+Weiter geht es mit Part 2: [Downgrade & A9LH](https://github.com/liomajor/Guide-v2/wiki/Part-2-(Downgrade%20&%20A9LH))
