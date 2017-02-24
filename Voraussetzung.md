@@ -16,8 +16,6 @@
 * Das A9LH/OTP Pack - 3.12: [MD5 - 06C34F7D076270028FC94D6BF5326CCA](https://mega.nz/#!LUlgTRKJ!bvUptLyJXmj4RbHcQFzXzk0VVTd-siXARUsa7E7MvaU)    
   (Es wird zum entpacken eine aktuelle RAR5 benötigt)               
 
-* Optional: [HardwareMod](https://boerse.to/thema/diskussionsthread-native_firm-3ds-downgrade-fuer-10-6-auf-9-2-via-hardmod-sd-karte.2177190/)    
-
 **Hinweis:**    
 
 **Lieber ein Backup zuviel als keins, Ihr entscheided selbst                
