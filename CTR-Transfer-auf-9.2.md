@@ -2,9 +2,13 @@ Solltet Ihr kein Backup vom NAND haben um auf die vorherige Firmware Version
 zurück zu kehren, lässt sich ein CTR Transfer auf 9.2 machen um wieder booten               
 zu können.              
 
-Ohne eigenes Backup wird nach CTR Transfer alle Daten die vorher existiert               
-haben inkompatibel sein und jegliche Käufe sowie NNID neu eingerichtet werden              
-müssen bzw. gedownloaded.               
+Sollte Ihr aus anderen Grund zurück auf Firmware 9.2 gehen wollen,               
+werden zwar noch alle Dateien aus dem Nintendo3DS Ordner vorhanden              
+sein, aber ohne die notwendigen Tickets wird der Inhalt nicht erkannt.            
+
+Um die zu re-aktivieren benötigt man ticket.db, nnidsave.bin, friendsave.bin              
+und seedsave.bin. Vor den Downgrade die Dateien exportieren um die nach den                  
+CTR Transfer wieder zu importieren wenn mindestens 1x gebootet wurde vorher!             
 
 ###CTR Transfer auf 9.2
 
@@ -19,4 +23,4 @@ müssen bzw. gedownloaded.
    (Name kann mit den Cursor Tasten angepasst werden)                 
 6. Wartet bis der ctrtransfer eingespielt wurde                 
 (Das kann einiges an Zeit dauern - SHA Prüfung und diverse Fixes!)                  
-Wenn er fertig ist, wurde die Konsole auf FW 9.2 geändert                  
+Wenn er fertig ist, wurde die Konsole auf FW 9.2 geändert.
