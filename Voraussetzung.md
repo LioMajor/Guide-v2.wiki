@@ -13,6 +13,8 @@
 
 * Internet muss konfiguriert und einsatzbereit sein
 
+* A9LH darf noch nicht installiert sein (z.B. von Gateway)                 
+
 * Das A9LH/OTP Pack - 3.12: [MD5 - 06C34F7D076270028FC94D6BF5326CCA](https://mega.nz/#!LUlgTRKJ!bvUptLyJXmj4RbHcQFzXzk0VVTd-siXARUsa7E7MvaU)    
   (Es wird zum entpacken eine aktuelle RAR5 benötigt)               
 
