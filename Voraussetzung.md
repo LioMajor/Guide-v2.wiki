@@ -11,7 +11,7 @@
   8 GB Speicherkarte zu verwenden (max. 32 GB SD***HC***) um Fehler                 
   beim arbeiten mit dem NAND zu vermeiden!                     
 
-* Internet muss konfiguriert und einsatzbereit sein
+* Internet muss konfiguriert und einsatzbereit sein (überprüfen!)
 
 * A9LH darf noch nicht installiert sein (z.B. von Gateway)                 
 
