@@ -1,4 +1,4 @@
-###Tutorial zum installieren von A9LH v2            
+### Tutorial zum installieren von A9LH v2
 
 **Nur für EUR**
 
@@ -12,7 +12,7 @@ und den emuNAND maximal bis Firmware ***11.2*** updaten.
 * 2/old3DS (mit OTP) ca. eine Stunde             
 * new3DS (mit OTP) ca. 1-2 Stunden               
          
-###Was bringt eine A9LH basierende CFW?             
+### Was bringt eine A9LH basierende CFW?             
 * Nach einschalten ist sign abgeschaltet (100% Laderate ohne Fehlboot)    
 * Alle CIA's funktionieren ohne starten von Gateway oder laden von zusätzlicher CFW    
 (.3ds/z kann nur verwendet werden mit Flashkarte oder Ihr wandelt es um zu einer .cia)    
