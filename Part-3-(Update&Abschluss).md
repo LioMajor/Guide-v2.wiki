@@ -4,7 +4,7 @@ obsolet. Die Tools haben alle entweder eine A9LH oder CIA Umsetzung!!!
 Nicht jede Software startet mehr über HBL bei A9LH, als            
 Alternative [SalfFW](https://github.com/RShadowhand/SaltFW/releases) suchen+starten bevor HBL genutzt wird. 
 
-##Was noch gemacht werden muss:           
+### Was noch gemacht werden muss:           
 
   1. Die Speicherkarte aufräumen (nicht benötigtes löschen)              
   2. Um den Abschluss zu machen, müsst Ihr euch entscheiden ob ein emuNAND             
@@ -14,7 +14,7 @@ Alternative [SalfFW](https://github.com/RShadowhand/SaltFW/releases) suchen+star
   4. FBI einsetzen in Health&Safety mit Spiele installiert werden können etc.             
   5. Die Konsole bootbar machen ohne Speicherkarte         
 
-###A.) Aufräumen der unbenötigten Daten:
+### A.) Aufräumen der unbenötigten Daten:
 
 **Wichtig**, es müssen auf den PC der Inhalt von `files9` und               
 die `otp.bin` aus dem `A9LH` Ordner gesichert werden. Diese                  
@@ -44,7 +44,7 @@ Aus dem a9lh Ordner kann entfernt werden:
 
 Wer Gateway nicht nutzt, kann den `GW Ordner` löschen.     
 
-###B.) emuNAND erstellen (z.B. für Gateway Nutzer):            
+### B.) emuNAND erstellen (z.B. für Gateway Nutzer):            
 
 **Wer keinen emuNAND einsetzen will, kann diesen Punkt überspringen!**
 
@@ -62,7 +62,7 @@ Wer Gateway nicht nutzt, kann den `GW Ordner` löschen.
   5. Schaltet die Konsole aus und kopiert die Dateien   
      vom PC zurück auf die Speicherkarte    
 
-###C.) Die Konsole updaten: (Luma3DS confen!)
+### C.) Die Konsole updaten: (Luma3DS confen!)
 
 Je nach dem ein emu oder sysNAND vewendet wird, muss                   
 das Update in dem jeweiligen NAND gemacht werden zum               
@@ -94,7 +94,7 @@ man noch auf ***FW 2.1*** ist! Wer keine aktuellere Firmware oder Backup davon
 besitzt, kann mit `9.2.0-20E_ctrtransfer` jeweils für 2/old3DS oder new3DS                
 den sysNAND auf FW 9.2 bringen genauso wie beim Downgrade erklärt.          
 
-###D.) FBI in die Health & Safety installieren:
+### D.) FBI in die Health & Safety installieren:
 
   1. Startet die Konsole mit gedrückter `START` Taste    
   2. Geht auf `SysNAND Options` > `Miscellaneous` > `Health&Safety Dump`    
@@ -121,7 +121,7 @@ erzeugen.
 Eine neue Firmware kann FBI wieder entfernen wenn das Update die                        
 Sicherheitsinformationen aktualisiert. GGF. erneut installieren!               
 
-###E.) Die Konsole bootbar machen ohne Speicherkarte           
+### E.) Die Konsole bootbar machen ohne Speicherkarte           
 
 1. Haltet `SELECT` beim einschalten gedrückt um das Bootmenü zu öffnen                 
 2. Startet `GodMode9`            
@@ -142,7 +142,7 @@ Sicherheitsinformationen aktualisiert. GGF. erneut installieren!
 Die Speicherkarte kann jetzt wieder eingelegt werden,              
 und ab jetzt kann mit oder ohne die Konsole booten!             
 
-##Die Installation ist somit abgeschlossen
+## Die Installation ist somit abgeschlossen
 
 Es wird bei A9LH immer als erstes **bootctr9.bin** geladen.         
 
@@ -151,7 +151,7 @@ BootCTR entscheidet was gebootet werden soll und CTR ist das Auswahlmenü.
 
 A9LH hat eine 100% Bootrate! Jetzt könnt Ihr CIA Spiele installieren und spielen.    
 
-###Vordefinierte Tastenbelegung (halten beim einschalten):
+### Vordefinierte Tastenbelegung (halten beim einschalten):
 ```
 Einschalten = Luma3DS (emuNAND)
 L           = Luma3DS (sysNAND)
@@ -174,7 +174,7 @@ wurde. Die zum NAND Luma3DS gehörige config.bin liegt in:
 
 Alle Erklärungen und Features zu `Luma3DS` gibt es hier: [Luma3DS](http://gbatemp.net/threads/411110/)
 
-###Für Gateway Nutzer:       
+### Für Gateway Nutzer:       
 
 Wenn Ihr wollt das Gateway immer als erstes ladet, könnt ihr die            
 Default Einstellung in der Config von BootCTR ändern/tauschen.           
