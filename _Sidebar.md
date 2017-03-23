@@ -9,7 +9,7 @@
 >[Part 1 - Vorbereitung](https://github.com/liomajor/Guide-v2/wiki/Part-1-(Vorbereitung))    
 
 >**2/3DS & new3DS:** (mit OTP)     
-[Part 2 - Downgrade & A9LH](https://github.com/liomajor/Guide-v2/wiki/Part-2-(Downgrade & A9LH))    
+[Part 2 - Downgrade & A9LH](https://github.com/liomajor/Guide-v2/wiki/Part-2-(Downgrade%20&%20A9LH))    
 
 >[Part 3 - Update & Abschluss](https://github.com/liomajor/Guide-v2/wiki/Part-3-(Update&Abschluss))    
 
