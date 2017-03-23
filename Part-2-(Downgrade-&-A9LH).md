@@ -70,6 +70,11 @@ Eine OTP.BIN wird in dem Vorgang ***nur*** auf Firmware 2.1 erstellt!
    ***Es darf unter keinen Umstand von 2.1 die Konsolen geupdated werden über dessen             
    System!!!*** Das würde die Konsole bricken > HardwareMod notwendig zum beheben!!!         
 
+Wenn die Ausgangsfirmware 3.X - 4.X gewesen ist, kann die Konsole starten           
+mit der passenden Firmware.bin und CETK wenn diese im `/luma` Ordner liegen.         
+(Siehe `/luma/3.0-4.5` Ordner auf der Speicherkarte zum verschieben. Wurde          
+dann die Konsole geupdated, nicht vergessen die beiden Dateien zu löschen!)          
+
 Wer kein Backup hat von der Firmware bevor auf 2.1 gedowngraded wurde                    
 oder die Firmware war kleiner als 9.X, kann ein CTR Transfer passend für                      
 seine Konsole auf 9.2 machen <[CTR Transfer auf 9.2](https://github.com/LioMajor/Guide-v2/wiki/CTR-Transfer-auf-9.2)>          
