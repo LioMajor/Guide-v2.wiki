@@ -97,8 +97,8 @@ Wer kein Backup hat von der Firmware bevor auf 2.1 gedowngraded wurde kann ein
 CTR Transfer passend für seine Konsole auf 9.2 machen <[CTR Transfer auf 9.2](https://github.com/LioMajor/Guide-v2/wiki/CTR-Transfer-auf-9.2)>          
 
 Es ist besonders wichtig das die Daten die erstellt wurden gesichert werden,    
-dies betrifft den `files9` Ordner und die `otp.bin` im `a9lh` Ordner auf der    
-Speicherkarte!!!    
+dies betrifft den `ctrtransfer` Ordner und die `otp.bin` im `a9lh` Ordner auf    
+der Speicherkarte!!!    
 
 **Sichert JETZT die Daten an einen sicheren Ort!**
 
