@@ -49,7 +49,7 @@ wird eine Internetverbindung möglich und eingeschaltet ist.
 
 **WICHTIG:** Niemals auf FW 2.1 das System formatieren!                  
 Die 2.1 CTR Transferdatei ist unbrauchbar gemacht worden              
-wenn die Installation abgeschlossen abgeschlossen ist!!!                      
+wenn die Installation abgeschlossen ist!!!                      
 
 ### B.) arm9loaderhax installieren: (OTP.BIN wird erstellt)
 
