@@ -1,4 +1,4 @@
-###Icon Cache löschen
+### Icon Cache löschen
 
 Wenn das falsche Icon angezeigt wird, z.B. wenn
 FBI installiert wurde, macht folgendes:
