@@ -8,7 +8,7 @@ aufrechthalten der Firmware, installieren der Spiele oder
 für den Notfall das wiederherstellen    
 
 Mit das möglich ist wird grundlegende Software benötigt die teilweise    
-bereits vorgestellt wurde bei dem Punkt [Tools Vorstellung](https://github.com/liomajor/Guide/wiki/Tools-Vorstellung).    
+bereits vorgestellt wurde bei dem Punkt [Tools Vorstellung](https://github.com/liomajor/Guide-v2/wiki/Tools-Vorstellung).    
 
 **Spielstände:**    
 
