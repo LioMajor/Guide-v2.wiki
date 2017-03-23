@@ -1,4 +1,4 @@
-###Voraussetzung:               
+### Voraussetzung:               
 * Einen 2/(n)3DS(xl) bis maximal FW 11.2 (***EUR***)    
 
 * Ihr müsst Decrypt9 starten können ([Homebrew Launcher](https://github.com/liomajor/Guide-v2/wiki/HBL-starten))                                            
