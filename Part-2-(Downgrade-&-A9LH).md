@@ -47,7 +47,9 @@ wird eine Internetverbindung möglich und eingeschaltet ist.
    
 ***Ist kein Fehler aufgetreten, wurde Firmware 2.1 erfolgreich installiert!***
 
-**WICHTIG:** Niemals auf FW 2.1 das System formatieren!
+**WICHTIG:** Niemals auf FW 2.1 das System formatieren!                  
+Die 2.1 CTR Transferdatei ist unbrauchbar gemacht worden              
+wenn die Installation abgeschlossen abgeschlossen ist!!!                      
 
 ### B.) arm9loaderhax installieren: (OTP.BIN wird erstellt)
 
