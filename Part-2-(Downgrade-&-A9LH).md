@@ -28,7 +28,6 @@ wird eine Internetverbindung möglich und eingeschaltet ist.
         
 2. Nachdem `SafeCTRTransfer` gestartet ist, wird ein Check gemacht ob alle Daten       
    in Ordnung sind. Gebt zum .sha Check und starten die Tastenkombination ein.        
-   Gibt es eine Fehlermeldung, überprüft alle Dateien ob diese vorhanden sind.          
 
 3. Der Vorgang wird jetzt ein wenig dauern und ein Backup anlegen (serial_nand.bin).            
    Gibt es eine Fehlermeldung beim sha Check, ist die 2.1 Transfer Datei beschädigt.                
