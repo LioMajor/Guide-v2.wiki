@@ -20,7 +20,6 @@ wird eine Internetverbindung möglich und eingeschaltet ist.
    - Ist deine Konsole auf FW 9.0-9.2, startet [HBL](https://github.com/liomajor/Guide-v2/wiki/HBL-starten) und öffnet `Decrypt9`  
    - Ist deine Konsole über FW 9.2
      1. Startet HBL mit SoundHax wie hier beschrieben: [HBL starten](https://github.com/liomajor/Guide-v2/wiki/HBL-starten)                    
-        (Die Speicherkarte muss sich nach kopieren benötigter Dateien in der Konsole befinden)                 
      2. Startet FastHax und kehrt mit `START` zu HBL zurück
      3. Wenn FastHax funktioniert hat startet SafeHax (wenn nicht, startet die Konsole neu)              
         SafeHax lädt dann aus dem Hauptverzeichnis (Decrypt9) safehaxpayload.bin.                  
