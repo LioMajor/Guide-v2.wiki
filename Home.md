@@ -1,5 +1,9 @@
 ### Tutorial zum installieren von A9LH v2
 
+Eine Konsole mit Firmware 11.3 ist inkompatibel und            
+kann nicht gedowngraded werden wenn kein Backup von               
+vor 11.3 besteht!                
+
 **Nur für EUR**
 
 Will man A9LH verwenden, kann die Konsole auf FW 11.3 geupdated werden!         
