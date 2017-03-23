@@ -2,13 +2,13 @@ Decrypt9 lässt sich ohne A9LH über den Homebrew Launcher starten,
 oder wer bereits A9LH hat, kann Decrypt9Wip.bin direkt ausführen. Z.B.            
 über einen BootManager wie hier im Tutorial verwendet wird!             
 
-###Spielkarte über die Konsole zu CIA konvertieren:
+### Spielkarte über die Konsole zu CIA konvertieren:
 
 1. Aktuelle [Hourglass9](https://github.com/d0k3/Hourglass9/releases) oder [Decrypt9](https://github.com/d0k3/Decrypt9WIP/releases) starten           
 2. Spielkarte einlegen                
 3. Gamecart Dumper Options > Dump Cart to CIA                
 
-###3DS ROM über die Konsole zu CIA konvertieren:            
+### 3DS ROM über die Konsole zu CIA konvertieren:            
 
 Alles was sich im files9 Ordner befindet wird konvertiert. **Doppelter Speicherplatz** wird                   
 benötigt zum erstellen der Dateien! Die neue Datei heist dann <name>.3ds.cia im files9 Ordner.              
