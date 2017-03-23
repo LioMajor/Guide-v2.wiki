@@ -2,7 +2,7 @@
 
 ***Nennt den `Nintendo3DS` Ordner um, z.B. nach n3DS***
 
-###Fehlerquellen / Blackscreen unter 2.1                  
+### Fehlerquellen / Blackscreen unter 2.1                  
 
 Meist liegt es daran das die Dateien nicht da liegen wo sie hingehören,             
 falsch (um)benannt wurden, ein Fehler in der URL ist oder die Speicherkarte            
@@ -11,7 +11,7 @@ nicht geeignet ist!
 Alles zu überprüfen und ggf. den Cache des Browsers leeren                  
 oder eine andere Speicherkarte zu nutzen kann abhelfen.                     
 
-###SafeA9LHInstaller aktuellere Version benutzen
+### SafeA9LHInstaller aktuellere Version benutzen
 
 1. Ladet euch die aktuellste [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases) Version herunter                    
 2. Entpackt die Datei und benennt `arm9loaderhax.bin` um in `ina9.bin`     
@@ -19,7 +19,7 @@ oder eine andere Speicherkarte zu nutzen kann abhelfen.
 4. Versucht erneut A9LH zu aktivieren über                   
    `http://dukesrg.github.io/2xrsa.html?install.bin`
 
-###Alternative OTPHelper
+### Alternative OTPHelper
 
 1. Ladet die aktuelle Version von [OTPHelper](https://github.com/d0k3/OTPHelper/releases) herunter          
 2. Entpackt die Datei und kopiert `arm11.bin` und `arm9.bin` auf die Speicherkarte            
