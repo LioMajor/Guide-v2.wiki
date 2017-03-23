@@ -24,7 +24,7 @@ verwendeten Firmware.
    gestartet wird, nach kurzen einlesen auf SD klicken zur Auswahl.                 
 
 **WICHTIG:** Beim umbenennen im Windows muss die Dateiendung anzeigen                   
-aktiviert sein mit man nicht versehentlich die Datei z.B. otherapp.bin.bin nennt!             
+aktiviert sein mit man nicht versehentlich die Datei z.B. otherapp **.bin** .bin nennt!             
 
 Für FW 9.2 und 11.2 liegt bereits SoundHax im Pack dabei!            
  
