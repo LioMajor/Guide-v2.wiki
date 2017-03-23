@@ -51,12 +51,12 @@ Wer Gateway nicht nutzt, kann den `GW Ordner` löschen.
   3. Wählt emuNAND9 aus der Liste aus und startet es mit `A`  
   4. Setzt einen NAND ein in die Speicherkarte über `Complete 1'NAND Setup`    
 
-   1'**WER GATEWAY EINSETZEN WILL, SETZT EINEN EMU NAND EIN!   
-   ALLE ANDEREN VERWENDEN HIER EINEN RED NAND!**
+     1'**WER GATEWAY EINSETZEN WILL, SETZT EINEN EMU NAND EIN!   
+     ALLE ANDEREN VERWENDEN HIER EINEN RED NAND!**
 
-   (Kommt eine Fehlermeldung, kann die ignoriert und weiter gemacht werden!)      
+     (Kommt eine Fehlermeldung, kann die ignoriert und weiter gemacht werden!)      
 
-   **Ist das fertig, ist die Speicherkarte leer!!!**    
+     **Ist das fertig, ist die Speicherkarte leer!!!**    
   5. Schaltet die Konsole aus und kopiert die Dateien   
      vom PC zurück auf die Speicherkarte    
 
