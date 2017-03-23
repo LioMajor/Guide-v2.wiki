@@ -7,8 +7,8 @@
 
 * Eine Speicherkarte mit mindestens 5 GB freien Speicher                   
   (Bei einem new3DS kann der Platz sonst zu knapp werden)           
-  Es wird empfohlen mindestens eine ***leere*** frisch formatierte                    
-  8 GB Speicherkarte zu verwenden (max. 32 GB SD***HC***) um Fehler                 
+  Es wird empfohlen mindestens eine **leere** frisch formatierte                    
+  8 GB Speicherkarte zu verwenden (max. 32 GB SD**HC**) um Fehler                 
   beim arbeiten mit dem NAND zu vermeiden!                     
 
 * Internet muss konfiguriert und einsatzbereit sein (überprüfen!)
