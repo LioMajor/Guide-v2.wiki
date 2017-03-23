@@ -1,7 +1,7 @@
-Nintendo supported offiziell nur 32 GB SDHC, grössere SD***X***C können durchaus funktionieren          
+Nintendo supported offiziell nur 32 GB SDHC, grössere SD**X**C können durchaus funktionieren          
 wenn mit z.B. [GuiFormat](http://www.ridgecrop.demon.co.uk/index.htm?guiformat.htm) (32/64KB Clustersize) oder über emuNAND9 formatiert wird.        
 
-###Formatieren der Speicherkarte in der Konsole
+### Formatieren der Speicherkarte in der Konsole
 
 1. Über eine in der Konsole funktionierende Speicherkarte emuNAND9 starten
 2. Zum auswerfen der bisherigen Speicherkarte die `SELECT` Taste drücken
