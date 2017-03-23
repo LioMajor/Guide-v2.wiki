@@ -10,7 +10,7 @@ Um die zu re-aktivieren benötigt man ticket.db, nnidsave.bin, friendsave.bin
 und seedsave.bin. Vor den Downgrade die Dateien exportieren um die nach den                  
 CTR Transfer wieder zu importieren wenn mindestens 1x gebootet wurde vorher!             
 
-###CTR Transfer auf 9.2
+### CTR Transfer auf 9.2
 
 1. Kopiert die passende CTR Transfer Dateien für FW 9.2 in den `Files9` Ordner           
    z.B. 9.2.0-20`E`_ctrtransfer_`n3ds`.bin und 9.2.0-20`E`_ctrtransfer_`n3ds`.bin.sha             
