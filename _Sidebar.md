@@ -26,7 +26,7 @@
 [Installation als CIA sichern](https://github.com/LioMajor/Guide-v2/wiki/Installation-sichern)             
 
 [OTP Info](https://github.com/liomajor/Guide-v2/wiki/OTP-Info)    
-[NAND Größen](https://github.com/liomajor/Guide-v2/wiki/NAND Größen)    
-[Geräte Info](https://github.com/liomajor/Guide-v2/wiki/Geräte Info)    
+[NAND Größen](https://github.com/liomajor/Guide-v2/wiki/NAND%20Gr%C3%B6%C3%9Fen)    
+[Geräte Info](https://github.com/liomajor/Guide-v2/wiki/Ger%C3%A4te%20Info)    
 
 [Nachworte](https://github.com/liomajor/Guide-v2/wiki/Nachworte)    
