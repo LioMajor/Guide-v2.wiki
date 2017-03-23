@@ -4,10 +4,29 @@ wird eine Internetverbindung möglich und eingeschaltet ist.
 ### A.) Der Downgrade:
 
 1. Startet `Decrypt9`            
-   - Ist dein 2DS/old3DS auf FW 4.0-8.1 siehe hier: [Für Firmware 4.0 - 8.1](https://github.com/LioMajor/Guide-v2/wiki/F%C3%BCr-Firmware-4.0-bis-8.1)                            
-   - Ist deine Konsole auf FW 9.0-9.2, startet [HBL](https://github.com/liomajor/Guide-v2/wiki/HBL-starten) und öffnet `Decrypt9`  
-   - Ist deine Konsole über FW 9.2, siehe hier: [Für Firmware 9.3 - 11.2](https://github.com/LioMajor/Guide-v2/wiki/F%C3%BCr-Konsolen-h%C3%B6her-als-9.2-%28bis-11.2%29)                 
+   - Ist dein 2DS/old3DS auf FW 4.0-8.1 sich Decrypt 9             
+     über eine der folgenden URL's starten:                   
 
+     `https://dukesrg.github.io/?Decrypt9WIP.dat`                                  
+     `http://www.reboot.ms/3ds/load.html?Launcher.dat`                       
+     `http://dukesrg.dynu.net/3ds/rop?GW17567.dat&Launcher.dat`                      
+     `http://go.gateway-3ds.com/`                    
+
+     Die Launcher.dat von Decrypt9 bekommt Ihr hier: [Decrypt9WIP](https://github.com/d0k3/Decrypt9/releases)              
+
+     Die bestehende Launcher.dat von Gateway muss temporär dafür                    
+     umbenannt bzw. ausgetauscht werden auf der Speicherkarte!                 
+                    
+   - Ist deine Konsole auf FW 9.0-9.2, startet [HBL](https://github.com/liomajor/Guide-v2/wiki/HBL-starten) und öffnet `Decrypt9`  
+   - Ist deine Konsole über FW 9.2
+     1. Startet HBL mit SoundHax wie hier beschrieben: [HBL starten](https://github.com/liomajor/Guide-v2/wiki/HBL-starten)                    
+        (Die Speicherkarte muss sich nach kopieren benötigter Dateien in der Konsole befinden)                 
+     2. Startet FastHax und kehrt mit `START` zu HBL zurück
+     3. Wenn FastHax funktioniert hat startet SafeHax (wenn nicht, startet die Konsole neu)              
+        SafeHax lädt dann aus dem Hauptverzeichnis (Decrypt9) safehaxpayload.bin.                  
+   
+     Bei dem eine aktuelle FastHax + SafeHax nicht funktionieren will, kann an dessen            
+     Stelle versuchen direkt `SafeFast` zu starten. 
 
     Sollte D9 einen Blackscreen anzeigen, wartet ca. 30 Sekunden, sollte dann     
     D9 nicht geladen haben, startet die Konsole neu und probiert es erneut.     
