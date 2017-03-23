@@ -1,11 +1,11 @@
 Ladet sofern vorhanden die neue Luma3DS Version von:    
 `https://github.com/AuroraWright/Luma3DS/releases`
 
-###Luma3DS auf der Speicherkarte aktualisieren
+### Luma3DS auf der Speicherkarte aktualisieren
 
 1. Tauscht die arm9loaderhax.bin im luma Verzeichniss mit der neuen Datei aus
 
-###Luma3DS im NAND aktualisieren
+### Luma3DS im NAND aktualisieren
 
 1. Nach dem Ihr bereits auf der Speicherkarte Luma3DS geupdated habt,                  
    legt die Speicherkarte falls nicht bereits geschehen wieder ein.                
