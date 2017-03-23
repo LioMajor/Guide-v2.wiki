@@ -83,11 +83,11 @@ geht es hier weiter: [A9LH Installations Troubleshoot](https://github.com/LioMaj
 ### C. Das Backup einspielen (A9LH bleibt dabei erhalten)
                
  1. Haltet die `SELECT` Taste und schaltet die Konsole ein
- 2. Im BootManager GodMode9 auswählen zum starten
+ 2. Startet GodMode9 aus dem BootManager
  3. Öffnet `SDCARD` > `ctrtransfer`
  4. Drückt `A` auf dem Backup (serial_nand.bin) und dann `NAND image options...`             
- 5. Mit `Restore SysNAND (safe)` das wiederherstellen starten             
- 6. Um die Datei einzuspielen muss geunlockt werden (Bei Anfrage Tastenfolgen eingeben)           
+ 5. Wählt `Restore SysNAND (safe)` zum starten des wiederherstellen vom Backup            
+ 6. Um die Datei einzuspielen muss ge-unlockt werden (Bei Anfrage Tastenfolgen eingeben)           
  7. Der Vorgang dauert einige Zeit, wenn das abgeschlossen ist startet die Konsole neu 
 
    Wenn die Ausgangsfirmware 3.X - 4.X gewesen ist, kann die Konsole starten           
