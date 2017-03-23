@@ -1,7 +1,7 @@
 **ACHTUNG!!!** Es ist wichtig das bevor hier weiter gemacht    
 wird eine Internetverbindung möglich und eingeschaltet ist.    
 
-###A.) Der Downgrade:
+### A.) Der Downgrade:
 
 1. Startet `Decrypt9`            
    - Ist dein 2DS/old3DS auf FW 4.0-8.1 siehe hier: [Für Firmware 4.0 - 8.1](https://github.com/LioMajor/Guide-v2/wiki/F%C3%BCr-Firmware-4.0-bis-8.1)                            
@@ -27,11 +27,11 @@ wird eine Internetverbindung möglich und eingeschaltet ist.
 
 **WICHTIG:** Niemals auf FW 2.1 das System formatieren!
 
-###B.) arm9loaderhax installieren: (OTP.BIN wird erstellt)
+### B.) arm9loaderhax installieren: (OTP.BIN wird erstellt)
 
 >LASST NIEMALS BEI FIRMWARE 2.1 BIS A9LH INSTALLIERT WURDE DIE    
 KONSOLE IN DEN SCHLAFMODUS GEHEN, DIES KANN DIESE BRICKEN     
-######(Bestätigt bei New3DS, bisher noch nicht bekannt bei 2DS / old3DS)
+###### (Bestätigt bei New3DS, bisher noch nicht bekannt bei 2DS / old3DS)
 
 ***Es darf auf keinen Fall während man auf Firmware 11.2 ist A9LH aktiviert werden.***
 
@@ -58,7 +58,7 @@ seine Konsole auf 9.2 machen <[CTR Transfer auf 9.2](https://github.com/LioMajor
 Sollte SafeA9LHInstaller nicht funktionieren,           
 geht es hier weiter: [A9LH Installations Troubleshoot](https://github.com/LioMajor/Guide-v2/wiki/Troubleshoot-f%C3%BCr-A9LH-Installation)     
 
-###Es ist normal das auf 2.1 mit A9LH:
+### Es ist normal das auf 2.1 mit A9LH:
 
 1. Die Konsole nicht in die 2/3DS Software bootet           
 2. Ohne Speicherkarte die Konsole sich abschaltet        
