@@ -19,7 +19,7 @@ wird eine Internetverbindung möglich und eingeschaltet ist.
                     
    - Hat deine Konsole FW 9.0 - 11.2
      1. Startet HBL mit SoundHax wie hier beschrieben: [HBL starten](https://github.com/liomajor/Guide-v2/wiki/HBL-starten)                    
-     2. Startet FastHax und kehrt mit `START` zu HBL zurück
+     2. Startet FastHax und kehrt mit `START` zum HBL zurück
      3. Wenn FastHax funktioniert hat startet SafeHax (wenn nicht, startet die Konsole neu)              
         SafeHax lädt dann aus dem Hauptverzeichnis (SafeCTRTransfer) safehaxpayload.bin.                  
    
