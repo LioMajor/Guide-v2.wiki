@@ -6,7 +6,7 @@ nicht richtig startet und Ihr es erneut probieren müsst.
 
 **ERSTELLT FALLS NOTWENDIG SELBSTSTÄNDIG BACKUPS**    
 
-##Jetzt geht es los:    
+## Jetzt geht es los:    
    
 1. Entpackt das OTP Pack (RAR5!) nach 'C:\' (Siehe: [Voraussetzung](https://github.com/liomajor/Guide-v2/wiki/Voraussetzung))    
    Es wird empfohlen:    
