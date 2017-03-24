@@ -27,7 +27,7 @@ Alles ausser folgendes löschen auf der Spielkonsole:
   * files9 Ordner
   * luma Ordner
   * Launcher.dat (Wer keine Gateway nutzt, kann diese löschen)             
-  * ctrtransfer Ordner (Wenn ein Backup erstellt wurde!)
+  * ctrtransfer Ordner (Nur löschen wenn ein Backup gemacht wurde!)          
 
 Aus dem a9lh Ordner kann entfernt werden:
   * firm0.bin
