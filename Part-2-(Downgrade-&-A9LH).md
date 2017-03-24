@@ -39,7 +39,8 @@ wird eine Internetverbindung möglich und eingeschaltet ist.
      2. Konnte GodMode9 gestartet werden, öffnet `SDCARD` > `ctrtransfer`            
      3. Drückt `A` auf dem Backup (serial_nand.bin) und dann `NAND image options...`             
      4. Mit `Restore SysNAND (safe)` das wiederherstellen starten             
-     5. Um die Datei einzuspielen muss geunlockt werden (Bei Anfrage Tastenfolgen eingeben)           
+     5. Um die Datei einzuspielen muss ge-unlockt werden         
+        (Bei Aufforderung Tastenfolgen eingeben!)           
      6. Der Vorgang dauert einige Zeit, wenn das abgeschlossen ist startet die Konsole neu          
 
 4. Zum neustarten der Konsole die Speicherkarte entfernen      
