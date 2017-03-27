@@ -10,7 +10,7 @@ zurück im Menü landet, kann das an fehlenden Rechten des
 Exploits liegen, oder die Homebrew ist inkompatibel zur                 
 verwendeten Firmware.                  
               
-**Offline ohne Browser:** ist mit [Soundhax](https://github.com/nedwill/soundhax) möglich (FW 9.0.0-7 - 11.2)            
+**Offline ohne Browser:** ist mit [SoundHax](https://github.com/nedwill/soundhax) möglich (FW 9.0.0-7 - 11.2)            
 
 1. Die richtige `soundhax-eur- X 3ds.m4a` in das Hauptverzeichnis der       
    internen Speicherkarte kopieren (X > n für new3ds oder o für old3ds/2ds).                
@@ -27,6 +27,10 @@ verwendeten Firmware.
 aktiviert sein mit man nicht versehentlich die Datei z.B. otherapp **.bin** .bin nennt!             
 
 Für FW 9.2 und 11.2 liegt bereits SoundHax im Pack dabei!            
+
+-0E bei der Firmware bedeutet das die Konsole noch nicht online geupdated wurde,            
+dies kann zur Folge haben das Browser und SoundHax nicht funktioniert und ein Spiel              
+benötigt wird.              
  
 **Mit Browser:** kann BrowserHax verwendet werden
 
