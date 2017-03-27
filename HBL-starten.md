@@ -44,4 +44,4 @@ oder `http://3ds.mordor.space/3dsbrowserhax_auto.php`
 
 Für Zelda muss das Save extern integriert werden, d.H. entweder eine CFW Konsole,                  
 PowerSave oder ein DS zum injezieren des Savegames. Bei Freakyforms muss man ca.               
-~30min spielen um Scannen frei zu schalten.                
+~30min spielen um das Scannen frei zu schalten wenn kein Save injeziert werden kann.                
