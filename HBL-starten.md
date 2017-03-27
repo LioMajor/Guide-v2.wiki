@@ -10,7 +10,7 @@ zurück im Menü landet, kann das an fehlenden Rechten des
 Exploits liegen, oder die Homebrew ist inkompatibel zur                 
 verwendeten Firmware.                  
               
-**Offline ohne Browser:** ist mit [Soundhax](https://github.com/nedwill/soundhax) möglich (FW 9.0 - 11.2)            
+**Offline ohne Browser:** ist mit [Soundhax](https://github.com/nedwill/soundhax) möglich (FW 9.0.0-7 - 11.2)            
 
 1. Die richtige `soundhax-eur- X 3ds.m4a` in das Hauptverzeichnis der       
    internen Speicherkarte kopieren (X > n für new3ds oder o für old3ds/2ds).                
@@ -40,4 +40,8 @@ oder `http://3ds.mordor.space/3dsbrowserhax_auto.php`
     
 **Ohne SoundHax oder Browser:** ist mit einem Spiel möglich
 
- * _Cubic Ninja_/_Ocarina of Time_ (Karte oder Sky3DS+ROM).    
+ * _Cubic Ninja_/_Ocarina of Time_/_Freakyform Deluxe_ (Karte oder Sky3DS+ROM).    
+
+Für Zelda muss das Save extern integriert werden, d.H. entweder eine CFW Konsole,                  
+PowerSave oder ein DS zum injezieren des Savegames. Bei Freakyforms muss man ca.               
+~30min spielen um Scannen frei zu schalten.                
