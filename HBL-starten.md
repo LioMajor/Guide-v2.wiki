@@ -29,8 +29,7 @@ aktiviert sein mit man nicht versehentlich die Datei z.B. otherapp **.bin** .bin
 Für FW 9.2 und 11.2 liegt bereits SoundHax im Pack dabei!            
 
 -0E bei der Firmware bedeutet das die Konsole nicht online geupdated wurde,             
-sollte SoundHax nicht funktionieren und kein Browser zur Verfügung stehen,     
-wird ein Spiel benötigt.             
+sollte SoundHax und der Browser nicht funktionieren, wird ein Spiel benötigt.             
  
 **Mit Browser:** kann BrowserHax verwendet werden
 
