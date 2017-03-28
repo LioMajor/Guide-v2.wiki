@@ -9,6 +9,9 @@ Wenn HBL nach starten einer Homebrew mit roten Bild wieder
 zurück im Menü landet, kann das an fehlenden Rechten des                   
 Exploits liegen, oder die Homebrew ist inkompatibel zur                 
 verwendeten Firmware.                  
+
+-0E bei der Firmware bedeutet das die Konsole nicht online geupdated wurde,             
+sollte SoundHax und der Browser nicht funktionieren, wird ein Spiel benötigt.   
               
 **Offline ohne Browser:** ist mit [SoundHax](https://github.com/nedwill/soundhax) möglich (FW 9.0 - 11.2)            
 
@@ -28,9 +31,6 @@ aktiviert sein mit man nicht versehentlich die Datei z.B. otherapp **.bin** .bin
 
 Für FW 9.2 und 11.2 liegt bereits SoundHax im Pack dabei!            
 
--0E bei der Firmware bedeutet das die Konsole nicht online geupdated wurde,             
-sollte SoundHax und der Browser nicht funktionieren, wird ein Spiel benötigt.             
- 
 **Mit Browser:** kann BrowserHax verwendet werden
 
 z.B. `http://yls8.mtheall.com/3dsbrowserhax_auto.php` aufrufen                    
