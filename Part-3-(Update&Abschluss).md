@@ -62,6 +62,10 @@ Wer Gateway nicht nutzt, kann den `GW Ordner` löschen.
 
 ### C.) Die Konsole updaten: (Luma3DS confen!)
 
+Aktuell ist Gateway nur bis FW 11.2 kompatibel wenn              
+die FW nicht gepatcht wird. Bei Interesse im Forum               
+anfragen.               
+
 Je nach dem ein emu oder sysNAND vewendet wird, muss                   
 das Update in dem jeweiligen NAND gemacht werden zum               
 aktualisieren der Konsole!              
