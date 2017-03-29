@@ -95,7 +95,7 @@ geht es hier weiter: [A9LH Installations Troubleshoot](https://github.com/LioMaj
    (Siehe `/luma/3.0-4.5` Ordner auf der Speicherkarte zum verschieben. Wurde          
    dann die Konsole geupdated, nicht vergessen die beiden Dateien zu löschen!)          
 
-Wer kein Backup hat von der Firmware bevor auf 2.1 gedowngraded wurde kann ein                    
+Wenn die Firmware Version unter 9.X gewesen ist bevor man gestartet hat, kann ein               
 CTR Transfer passend für seine Konsole auf 9.2 machen <[CTR Transfer auf 9.2](https://github.com/LioMajor/Guide-v2/wiki/CTR-Transfer-auf-9.2)>          
 
 Es ist besonders wichtig das die Daten die erstellt wurden gesichert werden,    
