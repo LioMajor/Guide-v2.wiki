@@ -65,7 +65,7 @@ Eine OTP.BIN wird in dem Vorgang ***nur*** auf Firmware 2.1 erstellt!
 2. Startet den Browser und ruft `http://dukesrg.github.io/2xrsa.html?install.bin` auf           
 3. Im `SafeA9LHinstaller` mit `SELECT` A9LH installieren lassen und per Tastendruck     
    die Konsole dann abschalten.         
-   (Sollte das Bild verpixelt sein, 2. so durchführen, Aurora ist dies bekannt - [issue #16](https://github.com/AuroraWright/SafeA9LHInstaller/issues/16))                   
+   (Sollte das Bild verpixelt sein, 3. so durchführen, Aurora ist dies bekannt - [issue #16](https://github.com/AuroraWright/SafeA9LHInstaller/issues/16))                   
    Eine `OTP.BIN` wird jetzt im Ordner A9LH während man auf FW 2.1 ist erstellt.              
    Es darf sich ***KEINE*** fremde OTP.BIN dabei auf der Speicherkarte befinden!                  
 
