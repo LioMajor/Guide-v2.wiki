@@ -12,8 +12,8 @@ CTR Transfer wieder zu importieren wenn mindestens 1x gebootet wurde vorher!
 
 ### CTR Transfer auf 9.2
 
-1. Kopiert die passende CTR Transfer Dateien für FW 9.2 in den `Files9` Ordner           
-   aus dem Pack `Tools\9.2E CTR-Transfer` (entpacken). z.B.                  
+1. Kopiert die passende CTR Transfer Dateien für FW 9.2 in den `Files9`            
+   Ordner aus dem Pack `Tools\9.2E CTR-Transfer` (entpacken). z.B.                  
    9.2.0-20`E`_ctrtransfer_`n3ds`.bin und 9.2.0-20`E`_ctrtransfer_`n3ds`.bin.sha             
    n3ds = new3DS | o3ds = 2DS / old3DS | E = Europe               
 2. Startet `Decrypt9`                 
