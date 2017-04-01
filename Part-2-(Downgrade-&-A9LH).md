@@ -1,6 +1,10 @@
 **ACHTUNG!!!** Es ist wichtig das bevor hier weiter gemacht    
 wird eine Internetverbindung möglich und eingeschaltet ist.    
 
+**Aktiviert WLAN und Tested Internet auf Funktion!**            
+Startet erst wenn beides funktioniert, spätestens                
+auf Firmware 2.1 wird Internet zwingend benötigt!!!  
+
 ### A.) Der Downgrade:
 
 1. Startet `Safe CTR Transfer`            
