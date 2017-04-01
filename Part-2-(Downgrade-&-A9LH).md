@@ -63,6 +63,8 @@ Eine OTP.BIN wird in dem Vorgang ***nur*** auf Firmware 2.1 erstellt!
 
 1. Nachdem die Konsole gestartet ist, legt die Speicherkarte ein
 2. Startet den Browser und ruft `http://dukesrg.github.io/2xrsa.html?install.bin` auf           
+   (Geht Browser/Internet nicht, prüft die Einstellungen und entfernt falls notwendig            
+   den Akku für ca. 1-2 Minuten.)           
 3. Im `SafeA9LHinstaller` mit `SELECT` A9LH installieren lassen und per Tastendruck     
    die Konsole dann abschalten.         
    (Sollte das Bild verpixelt sein, 3. so durchführen, Aurora ist dies bekannt - [issue #16](https://github.com/AuroraWright/SafeA9LHInstaller/issues/16))                   
