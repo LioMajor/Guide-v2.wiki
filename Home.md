@@ -6,9 +6,9 @@ von vor 11.3 besteht (HardwareMod)!
 
 **Nur für EUR**
 
-Nutzt man A9LH, kann die Konsole auf FW 11.3 geupdated werden!         
-Wer ***Gateway*** einsetzen möche, bitte die aktuellste Launcher.DAT verwenden      
-und den emuNAND maximal bis Firmware ***11.2*** updaten.           
+Ist A9LH installiert, kann die Konsole auf FW 11.3 geupdated werden!         
+Wer ***Gateway*** einsetzen möche, bitte die aktuellste Launcher.DAT      
+verwenden und den emuNAND maximal bis Firmware ***11.2*** updaten.           
 
 **Einleitung:** ([Beachtet die Vorraussetzungen](https://github.com/liomajor/Guide-v2/wiki/Voraussetzung)!)    
 
