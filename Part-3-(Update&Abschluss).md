@@ -49,13 +49,9 @@ Wer Gateway nicht nutzt, kann den `GW Ordner` löschen.
   1. Sichert den Inhalt der Speicherkarte auf den PC          
   2. Startet die Konsole mit gedrückter `SELECT` Taste    
   3. Wählt emuNAND9 aus der Liste aus und startet es mit `A`  
-  4. Setzt einen NAND ein in die Speicherkarte über `Complete 1'NAND Setup`    
-
-     1'**WER GATEWAY EINSETZEN WILL, SETZT EINEN EMU NAND EIN!   
-     ALLE ANDEREN VERWENDEN HIER EINEN RED NAND!**
-
-     (Kommt eine Fehlermeldung, kann die ignoriert und weiter gemacht werden!)      
-
+  4. Setzt einen NAND ein in die Speicherkarte über `Complete XX NAND Setup`    
+     XX = emu (**für Gateway Nutzer!**) oder red (wenn nur eine CFW laufen soll).        
+     Kommt eine Fehlermeldung, kann die ignoriert und weiter gemacht werden!      
      **Ist das fertig, ist die Speicherkarte leer!!!**    
   5. Schaltet die Konsole aus und kopiert die Dateien   
      vom PC zurück auf die Speicherkarte    
