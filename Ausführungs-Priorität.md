@@ -14,6 +14,10 @@ aus dem FAT16 vom NAND.
 1 & 2 starten ohne Screen Init, 3 ist mit Screen Init             
 und nicht mit Gateway kompatibel > Konsole friert ein!                
 
+Somit bleibt man transparent und ist kompatibel selbst wenn man         
+aus fremder Anleitung arm9loaderhax.bin aus dem Hauptverzeichnis               
+laden muss (ohne BootManager aus dem OTP-Pack).               
+
 **BootCTR9** startet einen BootManager der im Hintergrund läuft                   
 und lediglich vordefinierte Tasten überwacht beim einschalten                    
 der Konsole (siehe `\a9lh\bootmanager\bootctr9.ini`)
