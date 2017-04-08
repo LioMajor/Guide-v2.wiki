@@ -12,6 +12,6 @@ Wenn die Konsole mit Speicherkarte eingeschaltet wird, immer `SELECT` dabei halt
    auf die Speicherkarte kopiert wurde und probiert es erneut!                 
 
 4. Kopiert aus `a9lh\bootmanager` die `bootctr9.bin` in das Hauptverzeichnis                  
-   und nennt dann die Datei um nach `arm9loaderhax_si.bin`               
+   und nennt dann die Datei um nach `arm9loaderhax.bin`               
    (Im Windows müssen Dateiendungen angezeigt werden, oder es kommt zu Fehler!)             
 
