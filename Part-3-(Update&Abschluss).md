@@ -162,6 +162,8 @@ Select      = CTR BootManager
 Y           = Gateway Menu/GW starten
 X           = Hourglass 9
 ````
+Eine Erläugerung welche Prioritäten es gibt beim Starten gibt es [hier](https://github.com/LioMajor/Guide-v2/wiki/Ausf%C3%BChrungs-Priorit%C3%A4t).            
+
 Luma3DS Config öffnen = Mit `SELECT` in den CTR BootManager starten,    
 `SELECT` drücken und halten, mit `A` starten zum einstellen der Config.    
 (Alternativ Config Datei im Ordner `Luma` löschen.)    
