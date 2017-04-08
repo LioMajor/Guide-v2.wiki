@@ -20,7 +20,7 @@ laden muss (ohne BootManager aus dem OTP-Pack).
 
 **BootCTR9** startet einen BootManager der im Hintergrund läuft                   
 und lediglich vordefinierte Tasten überwacht beim einschalten                    
-der Konsole (siehe `\a9lh\bootmanager\bootctr9.ini`)
+der Konsole (siehe `\a9lh\bootmanager\bootctr9.ini`).
 
 Es ist voreingestellt das bei `Einschalten` + `SELECT` Taste der                 
 **CTR BootManager** startet mit einem Auswahlmenü der auch neben               
