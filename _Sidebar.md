@@ -13,6 +13,7 @@
 
 >[Part 3 - Update & Abschluss](https://github.com/liomajor/Guide-v2/wiki/Part-3-(Update&Abschluss))    
 
+[Ausführungs Priorität](https://github.com/LioMajor/Guide-v2/wiki/Ausf%C3%BChrungs-Priorit%C3%A4t)          
 [Der Alltagsgebrauch](https://github.com/liomajor/Guide-v2/wiki/Alltagsgebrauch)    
 [Software - Was ist was?](https://github.com/liomajor/Guide-v2/wiki/Software-Was-ist-was)    
 [NAND voneinander trennen](https://github.com/liomajor/Guide-v2/wiki/NAND-Trennen)    
