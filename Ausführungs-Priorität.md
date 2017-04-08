@@ -9,7 +9,7 @@ Dieses ist abhängig von der Payload die in meinem Pack installiert wird!
 D.H. wird 1 nicht gefunden, prüft er ob 2 vorhanden ist und           
 dann 3. Ist keine der dreien auf der Speicherkarte oder diese           
 wurde entfernt, lädt sofern integriert die arm9loaderhax.bin              
-aus dem FAT16 vom NAND.           
+aus dem FAT16 vom NAND (Erklärung dazu gibt es: >[hier](https://github.com/liomajor/Guide-v2/wiki/Part-3-(Update&Abschluss)#e-die-konsole-bootbar-machen-ohne-speicherkarte)<)           
 
 1 & 2 starten ohne Screen Init, 3 ist mit Screen Init             
 und nicht mit Gateway kompatibel > Konsole friert ein!                
