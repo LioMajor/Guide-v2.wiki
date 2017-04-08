@@ -76,6 +76,7 @@ Verwendung mit emu/redNAND:
   2. Luma3DS startet beim ersten mal in sein Config Menu    
   3. Macht bei folgenden Punkten Haken rein:    
      `(X) Use custom Path`            
+     Optional (nicht zwingend):            
      `(X) Show NAND or user string in System Settings`           
      `New 3DS CPU Clock+L2(X)` (Nur bei einem new3DS!)    
      `Splash Before(X)`    
@@ -135,7 +136,7 @@ Sicherheitsinformationen aktualisiert. GGF. erneut installieren!
 8. Haltet den `R` Trigger fest und drückt `START` (Konsole schaltet sich ab)            
 9. Entfernt die Speicherkarte und schaltet die Konsole mit gedrückter `SELECT`                 
    wieder Taste ein (Luma's Konfigurationsmenü öffnet sich)                                 
-10. Legt folgende Konfiguration fest:             
+10. Optional (nicht zwingend): Legt folgende Konfiguration fest:             
     `(X) Enable game patching`          
     `(X) Show NAND or user string in System Settings`              
     `New 3DS CPU Clock+L2(X) (Nur bei einem new3DS!)`                  
