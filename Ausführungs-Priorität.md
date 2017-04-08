@@ -30,8 +30,8 @@ Sofern keine Taste gehalten wird beim einschalten, startet Luma3DS
 von der eingelegten Speicherkarte aus `\luma\arm9loaderhax.bin`.              
 
 Die Einstellungen was wie geladen wird, lässt sich in den jeweiligen                           
-Configurationsdateien der BootManager anpassen (bootctr9.ini / ctr.cfg).                    
+Konfigurationsdateien der BootManager anpassen (bootctr9.ini / ctr.cfg).                    
 
 Wenn Software dem Auswahlmenü entfernt oder hinzugeführt werden                    
-soll, muss dazu die Config Datei vom CTR BootManager (ctr.cfg)              
+soll, muss dazu die Konfigdatei vom CTR BootManager (ctr.cfg)              
 angepasst werden.              
