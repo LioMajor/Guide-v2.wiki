@@ -23,7 +23,7 @@ auf Firmware 2.1 wird Internet zwingend benötigt!!!
                     
    - Hat deine Konsole FW 9.0 - 11.3
      1. Startet HBL mit SoundHax wie hier beschrieben: [HBL starten](https://github.com/liomajor/Guide-v2/wiki/HBL-starten)                    
-     2. Startet udsploit und kehrt zum HBL zurück
+     2. Startet udsploit und kehrt zum HBL zurück               
         **Hinweis:** FastHax ist nur bis Firmware 11.2 kompatibel          
      3. Wenn udsploit funktioniert hat startet SafeHax (wenn nicht, startet die Konsole neu)              
         SafeHax lädt dann aus dem Hauptverzeichnis (SafeCTRTransfer) safehaxpayload.bin.                  
