@@ -1,12 +1,12 @@
 ### Tutorial zum installieren von A9LH v2
 
-Eine Konsole mit Firmware 11.3 ist inkompatibel und            
+Eine Konsole mit Firmware 11.4 ist inkompatibel und            
 kann nicht gedowngraded werden wenn kein Backup               
-von vor 11.3 besteht (HardwareMod)!                
+von vor 11.4 besteht (HardwareMod)!                
 
 **Nur für EUR**
 
-Ist A9LH installiert, kann die Konsole auf FW 11.3 geupdated werden!         
+Ist A9LH installiert, kann die Konsole auf FW 11.4 geupdated werden!         
 Wer ***Gateway*** einsetzen möche, bitte die aktuellste Launcher.DAT      
 verwenden und den emuNAND maximal bis Firmware ***11.2*** updaten.           
 
