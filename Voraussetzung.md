@@ -1,5 +1,5 @@
 ### Voraussetzung:               
-* Einen 2/(n)3DS(xl) bis maximal FW 11.2 (***EUR***)    
+* Einen 2/(n)3DS(xl) bis maximal FW 11.3 (***EUR***)    
 
 * Ihr müsst SafeCTRTransfer starten können ([Homebrew Launcher](https://github.com/liomajor/Guide-v2/wiki/HBL-starten))                                            
                
