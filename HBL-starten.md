@@ -29,7 +29,7 @@ sollte SoundHax und der Browser nicht funktionieren, wird ein Spiel benötigt.
 **WICHTIG:** Beim umbenennen im Windows muss die Dateiendung anzeigen                   
 aktiviert sein mit man nicht versehentlich die Datei z.B. otherapp **.bin** .bin nennt!             
 
-Für FW 9.2 und 11.3 liegt bereits SoundHax im Pack dabei!            
+Für FW 9.2, 11.2 und 11.3 liegt bereits SoundHax im Pack dabei!            
 
 **Mit Browser:** kann BrowserHax verwendet werden
 
