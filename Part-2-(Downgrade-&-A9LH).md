@@ -58,9 +58,7 @@ wenn die Installation abgeschlossen ist!!!
 KONSOLE IN DEN SCHLAFMODUS GEHEN, DIES KANN DIESE BRICKEN     
 ###### (Bestätigt bei New3DS, bisher noch nicht bekannt bei 2DS / old3DS)
 
-***Es darf auf keinen Fall während man auf Firmware 11.2 ist A9LH aktiviert werden.***
-
-Eine OTP.BIN wird in dem Vorgang ***nur*** auf Firmware 2.1 erstellt!             
+Hinweis: Eine OTP.BIN wird in dem Vorgang ***nur*** auf Firmware 2.1 erstellt!             
 
 1. Nachdem die Konsole gestartet ist, legt die Speicherkarte ein
 2. Startet den Browser und ruft `http://dukesrg.github.io/2xrsa.html?install.bin` auf           
