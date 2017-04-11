@@ -21,15 +21,12 @@ auf Firmware 2.1 wird Internet zwingend benötigt!!!
      Die bestehende Launcher.dat von Gateway muss temporär dafür                    
      umbenannt bzw. ausgetauscht werden auf der Speicherkarte!                 
                     
-   - Hat deine Konsole FW 9.0 - 11.2
+   - Hat deine Konsole FW 9.0 - 11.3
      1. Startet HBL mit SoundHax wie hier beschrieben: [HBL starten](https://github.com/liomajor/Guide-v2/wiki/HBL-starten)                    
-     2. Startet FastHax und kehrt mit `START` zum HBL zurück
-     3. Wenn FastHax funktioniert hat startet SafeHax (wenn nicht, startet die Konsole neu)              
+     2. Startet udsploit und kehrt zum HBL zurück
+     3. Wenn udsploit funktioniert hat startet SafeHax (wenn nicht, startet die Konsole neu)              
         SafeHax lädt dann aus dem Hauptverzeichnis (SafeCTRTransfer) safehaxpayload.bin.                  
-   
-     Bei dem eine aktuelle FastHax + SafeHax nicht funktionieren will, kann an dessen            
-     Stelle versuchen direkt `SafeFast` zu starten. 
-        
+         
 2. Nachdem `SafeCTRTransfer` gestartet ist, wird ein Check gemacht ob alle Daten       
    in Ordnung sind. Gebt zum .sha Check und starten die Tastenkombination ein.        
 
