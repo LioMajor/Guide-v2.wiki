@@ -13,7 +13,7 @@ verwendeten Firmware.
 -0E bei der Firmware bedeutet das die Konsole nicht online geupdated wurde,             
 sollte SoundHax und der Browser nicht funktionieren, wird ein Spiel benötigt.   
               
-**Offline ohne Browser:** ist mit [SoundHax](https://github.com/nedwill/soundhax) möglich (FW 9.0 - 11.2)            
+**Offline ohne Browser:** ist mit [SoundHax](https://github.com/nedwill/soundhax) möglich (FW 9.0 - 11.3)            
 
 1. Die richtige `soundhax-eur- X 3ds.m4a` in das Hauptverzeichnis der       
    internen Speicherkarte kopieren (X > n für new3ds oder o für old3ds/2ds).                
@@ -22,14 +22,14 @@ sollte SoundHax und der Browser nicht funktionieren, wird ein Spiel benötigt.
    (Die geladene .bin muss nach `otherapp.bin` umbenannt werden.                     
     D.h. die .m4a und otherapp.bin liegen im Hauptverzeichnis!)                             
 3. Zum öffnen von Homebrew Launcher die Soundapp starten und die m4a            
-   abspielen von der Speicherkarte. (<3 nedwill 2016)   
+   abspielen von der Speicherkarte. (<3 nedwill 20...)   
    Dazu die Hinweise bestätigen wenn die Soundapp zum ersten mal               
    gestartet wird, nach kurzen einlesen auf SD klicken zur Auswahl.                 
 
 **WICHTIG:** Beim umbenennen im Windows muss die Dateiendung anzeigen                   
 aktiviert sein mit man nicht versehentlich die Datei z.B. otherapp **.bin** .bin nennt!             
 
-Für FW 9.2 und 11.2 liegt bereits SoundHax im Pack dabei!            
+Für FW 9.2 und 11.3 liegt bereits SoundHax im Pack dabei!            
 
 **Mit Browser:** kann BrowserHax verwendet werden
 
