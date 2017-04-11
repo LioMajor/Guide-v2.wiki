@@ -15,7 +15,7 @@
 
 * A9LH darf noch nicht installiert sein (z.B. von Gateway)                 
 
-* Das A9LH/OTP Pack - 3.15: [MD5 - not-known-yet](https://upload-in-progress)    
+* Das A9LH/OTP Pack - 3.15: [MD5 - 8CEF351F47DA41F87DA2A697095E7FA2](https://upload-in-progress)    
   (Es wird zum entpacken ein aktuelles RAR5 benötigt)               
 
 **Hinweis:**    
