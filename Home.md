@@ -24,7 +24,7 @@ verwenden und den emuNAND maximal bis Firmware ***11.2*** updaten.
 * Kein 3D / Headtracking Fehler wie bei Gateway    
 * MSET muss nicht Downgegradet werden (Gateway kann mit einer .bin gestartet werden)    
 * Decrypt9 / emuNAND9 und diverse andere Tools beim einschalten (a9lh basierend)
-* NTR kann direkt nachgeladen werden (bis FIRM 11.3)    
+* NTR kann direkt nachgeladen werden (bis FIRM 11.4)    
 * FIRM0/1 Schutz durch Luma3DS    
 * Die Konsole kann Software aller Regionen abspielen      
 * UVM.    
