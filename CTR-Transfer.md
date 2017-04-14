@@ -11,7 +11,7 @@ CTR Transfer wieder zu importieren wenn mindestens 1x gebootet wurde vorher!
 
 ### Der CTR Transfer mit Decrypt9
 
-CTR 9.2 für old oder new3DS liegt im OTP Pack in `Tools\9.2E CTR-Transfer`                    
+CTR 9.2 für old oder new3DS liegt im [OTP-Pack](https://github.com/liomajor/Guide-v2/wiki/Voraussetzung) in `Tools\9.2E CTR-Transfer`                    
 CTR 11.2 für den new3DS gibt es hier: [11.2](https://mega.nz/#!6cUBTB7J!phzGwMquC-SOohUzbX8vll_GLTktNEGSc8t9gBZNf54)          
 CTR 11.4 für den new3DS gibt es hier: [11.4](https://mega.nz/#!jZEwGLJJ!-pXNZD0ziLQ81-qljXfhltVbFmozw1D8dp_AdvxEHhA)           
 
