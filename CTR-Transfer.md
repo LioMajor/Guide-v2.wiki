@@ -11,9 +11,9 @@ CTR Transfer wieder zu importieren wenn mindestens 1x gebootet wurde vorher!
 
 ### Der CTR Transfer mit Decrypt9
 
-FW 9.2 für old oder new3DS liegt im OTP Pack in `Tools\9.2E CTR-Transfer`                    
-FW 11.2 für den new3DS gibt es hier: [11.2](https://mega.nz/#!6cUBTB7J!phzGwMquC-SOohUzbX8vll_GLTktNEGSc8t9gBZNf54)          
-FW 11.4 für den new3DS gibt es hier: [11.4]()           
+CTR 9.2 für old oder new3DS liegt im OTP Pack in `Tools\9.2E CTR-Transfer`                    
+CTR 11.2 für den new3DS gibt es hier: [11.2](https://mega.nz/#!6cUBTB7J!phzGwMquC-SOohUzbX8vll_GLTktNEGSc8t9gBZNf54)          
+CTR 11.4 für den new3DS gibt es hier: [11.4]()           
 
 1. Kopiert die passende CTR Transfer Dateien entpackt nach `Files9` auf die            
    Speicherkarte. z.B. `Firmware Version` `Region` `_ctrtransfer_` `Konsoltentyp`                 
