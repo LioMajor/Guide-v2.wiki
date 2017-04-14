@@ -95,27 +95,19 @@ den sysNAND auf FW 9.2 bringen genauso wie beim Downgrade erklärt.
 
 ### D.) FBI in die Health & Safety installieren:
 
-  1. Startet die Konsole mit gedrückter `START` Taste    
-  2. Geht auf `SysNAND Options` > `Miscellaneous` > `Health&Safety Dump`    
-  3. Speichert die `hs.app` durch drücken der `A` Taste   
-  4. Drückt `B` und dann `SELECT` zum unmounten der Speicherkarte   
-  5. Kopiert die `hs.app` aus dem `files9` Ordner auf den PC    
-     nach `Tools\Universal-Inject-Generator\input`    
-     (Eine aktuelle FBI.CIA kann immer von hier bezogen werden: [FBI](https://github.com/Steveice10/FBI/releases))            
-  6. Führt die `go.bat` aus und kopiert die erstellte    
-     `FBI_inject_with_banner.app` in den `files9` Ordner    
-     auf der Speicherkarte    
-  7. Legt die Speicherkarte wieder in die Konsole und drückt `B`    
-  8. Injected mit `Health&Safety Inject` die `FBI_inject_with_banner.app`   
-     in den SysNAND. (Hoch / Runter zur Auswahl der Datei)
-  9. Wer einen emuNAND hat, injected die Datei ebenfalls da rein    
-     (`B > B > B > EmuNAND Options > Miscellaneous > Health&Safety Injekt`)    
+  1. Startet die Konsole mit gehaltener `SELECT` Taste          
+  2. Öffnet aus der Liste `GodMode9`           
+  3. Geht auf `SDCARD` und wechselt in den `CIA` Ordner            
+  4. Drückt `A` auf der `FBI.CIA` und wählt            
+     `CIA image options > Mount image to drive`            
+  5. Bei der `.app` `A` drücken und            
+     `NCCH Image Options > Inject to H&S` auswählen             
+     Wird eine Auswahl angezeigt ob in sys oder emuNAND            
+     installiert werden soll, wählt aus in welchen NAND          
+     FBI jetzt injeziert werden soll!           
+  6. Entsperrt `(LVL1)` (`A` drücken und Code eingeben)           
 
 Ist das abgeschlossen, wurden die Sicherheitsinformationen (Dreieck) mit FBI getauscht.
-
-Sichert euch die `hs.app`!!! sollte ein FBI Update bestehen, könnt Ihr              
-mit der aktuellen FBI.CIA eine neue `FBI_inject_with_banner.app`                  
-erzeugen.                  
 
 Eine neue Firmware kann FBI wieder entfernen wenn das Update die                        
 Sicherheitsinformationen aktualisiert. GGF. erneut installieren!               
