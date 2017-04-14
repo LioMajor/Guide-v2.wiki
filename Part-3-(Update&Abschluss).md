@@ -90,8 +90,7 @@ Verwendung mit sysNAND: (Es wird kein emuNAND genutzt)
 
 **Hinweis:** Ein Update online über Nintendo darf nicht gemacht werden wenn              
 man noch auf ***FW 2.1*** ist! Wer keine aktuellere Firmware oder Backup davon               
-besitzt, kann mit `9.2.0-20E_ctrtransfer` jeweils für 2/old3DS oder new3DS                
-den sysNAND auf FW 9.2 bringen genauso wie beim Downgrade erklärt.          
+besitzt, kann einen [CTR Transfer](https://github.com/LioMajor/Guide-v2/wiki/CTR-Transfer) passend zu seiner Konsole machen.          
 
 ### D.) FBI in die Health & Safety installieren:
 
