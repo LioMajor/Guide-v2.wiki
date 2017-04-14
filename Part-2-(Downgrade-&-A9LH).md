@@ -98,7 +98,7 @@ geht es hier weiter: [A9LH Installations Troubleshoot](https://github.com/LioMaj
    dann die Konsole geupdated, nicht vergessen die beiden Dateien zu löschen!)          
 
 Wenn die Firmware Version unter 9.X gewesen ist bevor man gestartet hat, kann ein               
-CTR Transfer passend für seine Konsole auf 9.2 machen <[CTR Transfer auf 9.2](https://github.com/LioMajor/Guide-v2/wiki/CTR-Transfer-auf-9.2)>          
+CTR Transfer passend für seine Konsole machen. Siehe: <[CTR Transfer](https://github.com/LioMajor/Guide-v2/wiki/CTR-Transfer)>          
 
 Es ist besonders wichtig das die Daten die erstellt wurden gesichert werden,    
 dies betrifft den `ctrtransfer` Ordner und die `otp.bin` im `a9lh` Ordner auf    
