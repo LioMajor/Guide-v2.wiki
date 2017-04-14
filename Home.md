@@ -9,6 +9,7 @@ von vor 11.4 besteht (HardwareMod)!
 Ist A9LH installiert, kann die Konsole auf FW 11.4 geupdated werden!         
 Wer ***Gateway*** einsetzen möche, bitte die aktuellste Launcher.DAT      
 verwenden und den emuNAND maximal bis Firmware ***11.2*** updaten.           
+Siehe CTR Transfer wenn A9LH installiert wurde.            
 
 **Einleitung:** ([Beachtet die Vorraussetzungen](https://github.com/liomajor/Guide-v2/wiki/Voraussetzung)!)    
 
