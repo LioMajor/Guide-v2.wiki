@@ -15,8 +15,8 @@ CTR 9.2 für old oder new3DS liegt im OTP Pack in `Tools\9.2E CTR-Transfer`
 CTR 11.2 für den new3DS gibt es hier: [11.2](https://mega.nz/#!6cUBTB7J!phzGwMquC-SOohUzbX8vll_GLTktNEGSc8t9gBZNf54)          
 CTR 11.4 für den new3DS gibt es hier: [11.4]()           
 
-1. Kopiert die passende CTR Transfer Dateien entpackt nach `Files9` auf die            
-   Speicherkarte. `Firmware Version` `Region` `_ctrtransfer_` `Konsoltentyp`                 
+1. Kopiert die passende CTR Transfer Dateien entpackt in den `Files9` Ordner auf             
+   der Speicherkarte. `Firmware Version` `Region` `_ctrtransfer_` `Konsoltentyp`                 
    z.B. `9.2.0-20E_ctrtransfer_n3ds.bin` und `9.2.0-20E_ctrtransfer_n3ds.bin.sha`             
    E = Europe | n3ds = new3DS | o3ds = 2DS / old3DS                
 2. Startet `Decrypt9`                 
