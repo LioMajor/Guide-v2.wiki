@@ -103,8 +103,8 @@ den sysNAND auf FW 9.2 bringen genauso wie beim Downgrade erklärt.
   5. Bei der `.app` `A` drücken und            
      `NCCH Image Options > Inject to H&S` auswählen             
      Wird eine Auswahl angezeigt ob in sys oder emuNAND            
-     installiert werden soll, wählt aus in welchen NAND          
-     FBI jetzt injeziert werden soll!           
+     installiert werden soll, wählt aus in welchen NAND FBI          
+     jetzt injeziert werden soll!           
   6. Entsperrt `(LVL1)` (`A` drücken und Code eingeben)           
 
 Ist das abgeschlossen, wurden die Sicherheitsinformationen (Dreieck) mit FBI getauscht.
