@@ -39,6 +39,7 @@ Solange der sysNAND nicht formatiert wird, können bestehende Daten nachher weit
 verwendet werden ohne zu exportieren, dennoch empfehle ich eine Sicherung zu machen!   
 
 Wurde im Nintendo3DS Ordner eine neue ID1/ID2 ausgewürfelt (Unterordner), lässt sich          
-nachträglich die Daten exportieren wenn ein Backup z.B. als emuNAND gebootet wird.          
+nachträglich die Daten exportieren wenn das Backup z.B. als emuNAND gebootet wird.          
+(Funktioniert nur wenn das Backup mit der ID1/ID2 gearbeitet hat!!!)        
 
 Weiter geht es mit: [Part1 - Vorbereitungen](https://github.com/liomajor/Guide-v2/wiki/Part-1-(Vorbereitung))
