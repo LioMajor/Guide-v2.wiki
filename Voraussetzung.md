@@ -38,4 +38,7 @@ Alle Daten sind weiter verwendbar nach A9LH Installation!!!
 Solange der sysNAND nicht formatiert wird, können bestehende Daten nachher weiter    
 verwendet werden ohne zu exportieren, dennoch empfehle ich eine Sicherung zu machen!   
 
+Wurde im Nintendo3DS Ordner eine neue ID1/ID2 ausgewürfelt (Unterordner), lässt sich          
+nachträglich die Daten exportieren wenn ein Backup z.B. als emuNAND gebootet wird.          
+
 Weiter geht es mit: [Part1 - Vorbereitungen](https://github.com/liomajor/Guide-v2/wiki/Part-1-(Vorbereitung))
