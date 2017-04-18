@@ -9,7 +9,7 @@ auf Firmware 2.1 wird Internet zwingend benötigt!!!
 
 1. Startet `Safe CTR Transfer`            
    - Ist dein 2DS/old3DS auf FW 4.0 - 8.1 startet             
-     SafeCTRTransfer über eine der folgenden URL's:                   
+     [SafeCTRTransfer](https://github.com/d0k3/SafeCTRTransfer/releases) über eine der folgenden URL's:                   
 
      `https://dukesrg.github.io/?SafeCtrTransfer.dat`                                  
      `http://www.reboot.ms/3ds/load.html?Launcher.dat`                       
@@ -28,7 +28,7 @@ auf Firmware 2.1 wird Internet zwingend benötigt!!!
      3. Wenn udsploit funktioniert hat startet SafeHax (wenn nicht, startet die Konsole neu)              
         SafeHax lädt dann aus dem Hauptverzeichnis (SafeCTRTransfer) safehaxpayload.bin.                  
          
-2. Nachdem `SafeCTRTransfer` gestartet ist, wird ein Check gemacht ob alle Daten       
+2. Nachdem [SafeCTRTransfer](https://github.com/d0k3/SafeCTRTransfer/releases) gestartet ist, wird ein Check gemacht ob alle Daten       
    in Ordnung sind. Gebt zum .sha Check und starten die Tastenkombination ein.        
 
 3. Der Vorgang wird jetzt ein wenig dauern und ein Backup anlegen (serial_nand.bin).            
