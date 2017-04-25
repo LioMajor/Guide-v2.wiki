@@ -62,6 +62,9 @@ Aktuell ist Gateway nur bis FW 11.2 kompatibel wenn
 die FW nicht gepatcht wird. Bei Interesse im Forum               
 anfragen.               
 
+**NIEMALS WENN GATEWAY ODER EZFLASH)               
+GESTARTET WURDE DEN SYSNAND UPDATEN!**
+
 Je nach dem ein emu oder sysNAND vewendet wird, muss                   
 das Update in dem jeweiligen NAND gemacht werden zum               
 aktualisieren der Konsole!              
