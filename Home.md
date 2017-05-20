@@ -8,6 +8,8 @@ Ein Update von A9LH auf SigHax kann gemacht werden.
 Ob und wann dieses Tutorial geupdated wird kann ich           
 derzeit noch nicht bekannt geben.                 
 
+Letzte Version von Luma3DS kompatibel zu A9LH ist 7.0.5!          
+
 ### Tutorial zum installieren von A9LH v2
 
 Eine Konsole mit Firmware 11.4 ist inkompatibel und            
