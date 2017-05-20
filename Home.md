@@ -1,3 +1,13 @@
+**SIGHAX ist raus, somit ist dieses A9LH Tutorial veraltet**
+
+Mit SigHax ist es möglich:         
+* Bis 11.3 über HBL zu installieren             
+* Bis aktuell 11.4 per DSiWare oder HardwareMod zu installieren                  
+
+Ein Update von A9LH auf SigHax kann gemacht werden.                   
+Ob und wann dieses Tutorial geupdated wird kann ich           
+derzeit noch nicht bekannt geben.                 
+
 ### Tutorial zum installieren von A9LH v2
 
 Eine Konsole mit Firmware 11.4 ist inkompatibel und            
