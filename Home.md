@@ -5,10 +5,12 @@ Mit SigHax ist es möglich:
 * Bis aktuell 11.4 per DSiWare oder HardwareMod zu installieren                  
 
 Ein Update von A9LH auf SigHax kann gemacht werden.                   
-Ob und wann dieses Tutorial geupdated wird kann ich           
-derzeit noch nicht bekannt geben.                 
-
+           
 Letzte Version von Luma3DS kompatibel zu A9LH ist 7.0.5!          
+
+**Zu dem Tutorial für BS9 (SigHax) geht es:** [>>> HIER <<<](https://github.com/liomajor/Guide-v3/wiki/Home)
+
+--------------------------------------------------
 
 ### Tutorial zum installieren von A9LH v2
 
